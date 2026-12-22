@@ -1,0 +1,3 @@
+m=12 pool=361 orbits=186 symmetry D1
+  n=24 2T=484 rho=0.877 excess_val/n=-2.83 D=56 (n/2=12) steps=507k
+  n=26 2T=504 rho=0.775 excess_val/n=-5.62 D=61 (n/2=13) steps=500k

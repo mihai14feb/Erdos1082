@@ -1,0 +1,30 @@
+rigid 57 comp=0 seq_no=0: q=7 K=54 Z0=6 perfect_pts=0 directions=24 class_sizes={1: 12, 4: 6, 5: 6} parallelograms=54 latin_classes=12 mirrors_per_class={1: 15, 3: 9}
+    deletions (q, directions, class sizes): [((7, 21, ((1, 9), (3, 3), (4, 8), (5, 1))), 6), ((7, 22, ((1, 10), (3, 4), (4, 7), (5, 1))), 3), ((7, 24, ((1, 12), (3, 6), (4, 5), (5, 1))), 3)]
+rigid 340 comp=1 seq_no=0: q=7 K=36 Z0=12 perfect_pts=6 directions=30 class_sizes={1: 18, 3: 6, 5: 6} parallelograms=54 latin_classes=18 mirrors_per_class={1: 21, 3: 9}
+    deletions (q, directions, class sizes): [((7, 26, ((1, 14), (2, 2), (3, 4), (4, 5), (5, 1))), 6), ((7, 28, ((1, 16), (2, 4), (3, 2), (4, 5), (5, 1))), 6)]
+rigid 439 comp=0 seq_no=0: q=7 K=45 Z0=11 perfect_pts=11 directions=24 class_sizes={1: 11, 4: 10, 5: 3} parallelograms=0 latin_classes=24 mirrors_per_class={1: 24}
+    deletions (q, directions, class sizes): [((6, 13, ((4, 10), (5, 3))), 1), ((7, 23, ((1, 10), (3, 7), (4, 6))), 8), ((7, 23, ((1, 10), (3, 8), (4, 4), (5, 1))), 3)]
+rigid 439 comp=0 seq_no=15: q=6 K=0 Z0=6 perfect_pts=12 directions=13 class_sizes={5: 12, 6: 1} parallelograms=0 latin_classes=13 mirrors_per_class={1: 13}
+    deletions (q, directions, class sizes): [((6, 13, ((4, 10), (5, 3))), 12)]
+rigid 816 comp=0 seq_no=0: q=6 K=55 Z0=11 perfect_pts=11 directions=22 class_sizes={1: 11, 5: 11} parallelograms=0 latin_classes=22 mirrors_per_class={1: 22}
+    deletions (q, directions, class sizes): [((5, 11, ((5, 11),)), 1), ((6, 21, ((1, 10), (4, 10), (5, 1))), 11)]
+rigid 883 comp=0 seq_no=0: q=7 K=42 Z0=0 perfect_pts=0 directions=24 class_sizes={1: 6, 2: 6, 3: 6, 5: 6} parallelograms=54 latin_classes=12 mirrors_per_class={1: 15, 3: 9}
+    deletions (q, directions, class sizes): [((7, 22, ((1, 6), (2, 6), (3, 4), (4, 5), (5, 1))), 6), ((7, 24, ((1, 8), (2, 8), (3, 2), (4, 5), (5, 1))), 6)]
+rigid 1211 comp=0 seq_no=0: q=6 K=30 Z0=36 perfect_pts=12 directions=12 class_sizes={5: 6, 6: 6} parallelograms=30 latin_classes=0 mirrors_per_class={1: 12}
+    deletions (q, directions, class sizes): [((6, 12, ((4, 5), (5, 7))), 12)]
+rigid 2531 comp=0 seq_no=0: q=7 K=30 Z0=0 perfect_pts=0 directions=30 class_sizes={1: 18, 3: 6, 5: 6} parallelograms=54 latin_classes=18 mirrors_per_class={1: 21, 3: 9}
+    deletions (q, directions, class sizes): [((7, 26, ((1, 14), (2, 2), (3, 4), (4, 5), (5, 1))), 6), ((7, 28, ((1, 16), (2, 4), (3, 2), (4, 5), (5, 1))), 6)]
+rigid 2731 comp=0 seq_no=0: q=7 K=21 Z0=35 perfect_pts=12 directions=14 class_sizes={4: 4, 5: 10} parallelograms=20 latin_classes=0 mirrors_per_class={1: 14}
+    deletions (q, directions, class sizes): [((7, 14, ((3, 1), (4, 13))), 2), ((7, 14, ((3, 2), (4, 11), (5, 1))), 3), ((7, 14, ((3, 3), (4, 9), (5, 2))), 4), ((7, 14, ((3, 4), (4, 7), (5, 3))), 3)]
+rigid 2731 comp=0 seq_no=1: q=7 K=20 Z0=36 perfect_pts=12 directions=14 class_sizes={4: 5, 5: 8, 6: 1} parallelograms=20 latin_classes=0 mirrors_per_class={1: 14}
+    deletions (q, directions, class sizes): [((7, 14, ((3, 3), (4, 9), (5, 2))), 8), ((7, 14, ((3, 4), (4, 7), (5, 3))), 4)]
+family 4408 g=1,-4,-4,1,1 seq_no=0: q=7 K=0 Z0=15 perfect_pts=12 directions=15 class_sizes={4: 9, 5: 6} parallelograms=0 latin_classes=15 mirrors_per_class={1: 15}
+    deletions (q, directions, class sizes): [((7, 15, ((3, 5), (4, 10))), 3), ((7, 15, ((3, 6), (4, 8), (5, 1))), 7), ((7, 15, ((3, 7), (4, 6), (5, 2))), 1), ((7, 15, ((3, 8), (4, 4), (5, 3))), 1)]
+family 4408 g=1,-4,-4,1,1 seq_no=6: q=7 K=0 Z0=16 perfect_pts=12 directions=15 class_sizes={4: 10, 5: 4, 6: 1} parallelograms=0 latin_classes=15 mirrors_per_class={1: 15}
+    deletions (q, directions, class sizes): [((7, 15, ((3, 6), (4, 8), (5, 1))), 10), ((7, 15, ((3, 10), (5, 5))), 2)]
+no_seed polygon=14: q=7 K=24 Z0=42 perfect_pts=12 directions=14 class_sizes={4: 6, 5: 6, 6: 2} parallelograms=30 latin_classes=0 mirrors_per_class={1: 14}
+    deletions (q, directions, class sizes): [((7, 14, ((3, 4), (4, 7), (5, 3))), 12)]
+no_seed polygon=15: q=7 K=0 Z0=18 perfect_pts=12 directions=15 class_sizes={4: 12, 6: 3} parallelograms=0 latin_classes=15 mirrors_per_class={1: 15}
+    deletions (q, directions, class sizes): [((7, 15, ((3, 8), (4, 4), (5, 3))), 12)]
+fingerprints: 14 {(7, 54, 6, 24): 61, (7, 36, 12, 30): 34, (7, 45, 11, 24): 231, (6, 0, 6, 13): 84, (6, 55, 11, 22): 10, (7, 42, 0, 24): 35, (6, 30, 36, 12): 28, (7, 30, 0, 30): 22, (7, 21, 35, 14): 44, (7, 20, 36, 14): 40, (7, 0, 15, 15): 44, (7, 0, 16, 15): 12, (7, 24, 42, 14): 1, (7, 0, 18, 15): 1}
+deletions with 11 points (q, directions): count [((5, 11), 10), ((6, 12), 336), ((6, 13), 1239), ((6, 21), 110), ((7, 14), 1020), ((7, 15), 684), ((7, 21), 366), ((7, 22), 393), ((7, 23), 2541), ((7, 24), 393), ((7, 26), 336), ((7, 28), 336)]

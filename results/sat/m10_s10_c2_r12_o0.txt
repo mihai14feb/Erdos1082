@@ -1,0 +1,2 @@
+m=10 s=10 coef=2 norm_in_t<=12.0 orbits=97 points=970 distances=664 collinear_clauses=23170 [19.1s]
+  t=2 n>=20 D<=9: engine tau=unsat (13.2s, LRAT verified_flag=True)  cadical=UNSAT (10.1s)

@@ -1,0 +1,2 @@
+two pentagons: 8 colours generically
+pentagons10 q=8 b=0 generic_count=0 generic_subsets=None descriptions=632 roots=972 roots_with_enough_points=0 max_points=0 components_with_tables=0 table_list=0 sec=325

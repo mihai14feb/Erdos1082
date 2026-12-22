@@ -1,0 +1,14 @@
+lattice_mode   1 R=4 n= 8: min total_sum v_p=  32  n^2/2=  32.0  ratio=0.500  D=6 (n/2=4.0)  bipartition=True subsets_with_bipartition=True
+lattice_mode   1 R=4 n=12: min total_sum v_p=  95  n^2/2=  72.0  ratio=0.660  D=18 (n/2=6.0)  bipartition=True subsets_with_bipartition=True
+lattice_mode   2 R=4 n= 8: min total_sum v_p=  40  n^2/2=  32.0  ratio=0.625  D=8 (n/2=4.0)  bipartition=True subsets_with_bipartition=True
+lattice_mode   2 R=4 n=12: min total_sum v_p= 110  n^2/2=  72.0  ratio=0.764  D=23 (n/2=6.0)  bipartition=True subsets_with_bipartition=True
+lattice_mode   5 R=4 n= 8: min total_sum v_p=  42  n^2/2=  32.0  ratio=0.656  D=12 (n/2=4.0)  bipartition=True subsets_with_bipartition=True
+lattice_mode   5 R=4 n=12: min total_sum v_p= 102  n^2/2=  72.0  ratio=0.708  D=23 (n/2=6.0)  bipartition=True subsets_with_bipartition=True
+lattice_mode   6 R=4 n= 8: min total_sum v_p=  44  n^2/2=  32.0  ratio=0.688  D=15 (n/2=4.0)  bipartition=True subsets_with_bipartition=True
+lattice_mode   6 R=4 n=12: min total_sum v_p= 110  n^2/2=  72.0  ratio=0.764  D=22 (n/2=6.0)  bipartition=True subsets_with_bipartition=True
+lattice_mode   3 R=4 n= 8: min total_sum v_p=  28  n^2/2=  32.0  ratio=0.438  D=6 (n/2=4.0)  bipartition=False subsets_with_bipartition=False
+lattice_mode   3 R=4 n=12: min total_sum v_p=  77  n^2/2=  72.0  ratio=0.535  D=13 (n/2=6.0)  bipartition=False subsets_with_bipartition=False
+lattice_mode   7 R=4 n= 8: min total_sum v_p=  40  n^2/2=  32.0  ratio=0.625  D=10 (n/2=4.0)  bipartition=False subsets_with_bipartition=False
+lattice_mode   7 R=4 n=12: min total_sum v_p= 106  n^2/2=  72.0  ratio=0.736  D=27 (n/2=6.0)  bipartition=True subsets_with_bipartition=False
+lattice_mode  11 R=4 n= 8: min total_sum v_p=  40  n^2/2=  32.0  ratio=0.625  D=11 (n/2=4.0)  bipartition=True subsets_with_bipartition=True
+lattice_mode  11 R=4 n=12: min total_sum v_p= 113  n^2/2=  72.0  ratio=0.785  D=23 (n/2=6.0)  bipartition=True subsets_with_bipartition=True

@@ -1,0 +1,6 @@
+m=5 pool=79 points, circle cap 0.70 n
+  n=8 sum_s/pairs=0.500 T/pairs=1.000 D=7 (n/2=4) max_circle=4 steps=21.43M
+  n=10 sum_s/pairs=0.444 T/pairs=0.889 D=6 (n/2=5) max_circle=5 steps=17.18M
+  n=12 sum_s/pairs=0.379 T/pairs=0.788 D=16 (n/2=6) max_circle=5 steps=11.97M
+  n=14 sum_s/pairs=0.319 T/pairs=0.769 D=25 (n/2=7) max_circle=4 steps=9.43M
+  n=16 sum_s/pairs=0.300 T/pairs=0.617 D=32 (n/2=8) max_circle=5 steps=10.78M

@@ -1,0 +1,7 @@
+RESULT N=15 mirror=1 W=60 cap=0 expanded=85 complete_in_beam=0 t=20.8s | n:D-n/2  15:+0 16:+0 30:+0 45:+0 46:+0 60:+0 61:+41 75:+29 76:+42 90:+21
+  EQUAL n=15 D=7 max_on_circle=15 rep: (1,0)
+  EQUAL n=16 D=8 max_on_circle=15 rep: (1,0) (0,0)
+  EQUAL n=30 D=15 max_on_circle=30 rep: (0.994521895368,0.104528463268)
+  EQUAL n=45 D=22 max_on_circle=45 rep: (1,0) (0.990268068742,0.13917310096)
+  EQUAL n=46 D=23 max_on_circle=45 rep: (1,0) (0.990268068742,0.13917310096) (0,0)
+  EQUAL n=60 D=30 max_on_circle=60 rep: (1,0) (0.994521895368,0.104528463268) (0.978147600734,0.207911690818)

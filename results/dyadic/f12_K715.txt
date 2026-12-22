@@ -1,0 +1,267 @@
+715 family over Q[u]/(x^3 + x^2 + (-2)*x + (-1)); the Gram minors vanish identically
+715 q=6 generic_count=1 descriptions=2195 roots=473 to_search=244 degree_sum=1881
+  R 715 h=[43, -18, -149, 73, -228, -388, 273, 352, -36, -88, -8, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-38)*x^9+89*x^8+174*x^7+(-168)*x^6+(-169)*x^5+271*x^4+(-3)*x^3+(-130)*x^2+37*x+1 fdegree=12 descriptions=13 candidates=1 tables12=0
+  R 715 h=[-41, 33, 39, -22, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+15*x^2+8*x+1 fdegree=6 descriptions=15 candidates=1 tables12=0
+  R 715 h=[-83, -753, 2616, 1977, -767, -2691, -413, 1080, 160, -144, -22, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-24)*x^9+110*x^8+76*x^7+(-217)*x^6+(-71)*x^5+(-23)*x^4+95*x^3+150*x^2+(-33)*x+1 fdegree=12 descriptions=13 candidates=1 tables12=0
+  R 715 h=[29, 68, 18, -36, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-20)*x^3+22*x^2+29*x+(-13) fdegree=6 descriptions=10 candidates=1 tables12=0
+  R 715 h=[1, -16, 46, -15, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+x^3+29*x^2+x+(-13) fdegree=6 descriptions=12 candidates=1 tables12=0
+  R 715 h=[-83, 54, 109, -36, -19, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+43*x^2+(-6)*x+(-13) fdegree=6 descriptions=10 candidates=1 tables12=0
+  R 715 h=[-13, 143, 243, -11, -200, -199, 91, 114, -50, -53, -1, 6, 1] elem_key=x^12+2*x^11+(-11)*x^10+(-31)*x^9+12*x^8+104*x^7+91*x^6+(-8)*x^5+(-107)*x^4+(-192)*x^3+(-123)*x^2+(-68)*x+(-13) fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[71, 255, -282, -221, 269, -108, -140, 156, 34, -39, -1, 6, 1] elem_key=x^12+2*x^11+(-11)*x^10+(-17)*x^9+19*x^8+20*x^7+7*x^6+6*x^5+54*x^4+18*x^3+(-123)*x^2+86*x+(-13) fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[1, -44, 39, -1, -12, 3, 1] elem_key=x^6+x^5+(-6)*x^4+x^3+(-6)*x^2+x+1 fdegree=6 descriptions=12 candidates=1 tables12=0
+  R 715 h=[43, 131, 60, -29, -12, 3, 1] elem_key=x^6+x^5+(-6)*x^4+x^3+15*x^2+(-6)*x+(-13) fdegree=6 descriptions=20 candidates=1 tables12=0
+  R 715 h=[1, -2, -24, -8, 2, 3, 1] elem_key=x^6+x^5+x^4+8*x^3+x^2+(-6)*x+1 fdegree=6 descriptions=8 candidates=1 tables12=0
+  R 715 h=[-13, 19, 60, -29, -12, 3, 1] elem_key=x^6+x^5+(-6)*x^4+(-13)*x^3+x^2+8*x+1 fdegree=6 descriptions=16 candidates=1 tables12=0
+  R 715 h=[-937, -53, 7271, -60, -8355, 529, 3486, -145, -582, -25, 27, 6, 1] elem_key=x^12+2*x^11+24*x^10+32*x^9+(-268)*x^8+(-141)*x^7+497*x^6+104*x^5+(-240)*x^4+32*x^3+24*x^2+(-19)*x+1 fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[29, 54, -129, -64, 16, 10, 1] elem_key=x^6+8*x^5+15*x^4+(-6)*x^3+(-20)*x^2+(-6)*x+1 fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[29, -30, -24, 34, -5, -4, 1] elem_key=x^6+(-6)*x^5+8*x^4+8*x^3+(-13)*x^2+(-6)*x+1 fdegree=6 descriptions=63 candidates=7 tables12=0
+  R 715 h=[-13, 201, 88, -50, -19, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-20)*x^3+106*x^2+64*x+(-181) fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-97, 47, 102, -36, -19, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-6)*x^3+113*x^2+x+(-181) fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[29, 138, 144, -57, -26, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-13)*x^3+120*x^2+36*x+(-181) fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-461, -809, -947, -2083, -1943, 347, 1400, 520, -148, -116, -8, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-38)*x^9+61*x^8+90*x^7+(-119)*x^6+(-22)*x^5+124*x^4+(-3)*x^3+(-81)*x^2+65*x+(-13) fdegree=12 descriptions=10 candidates=1 tables12=0
+  R 715 h=[1, -2, -10, -22, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+8*x^3+22*x^2+(-13)*x+(-13) fdegree=6 descriptions=10 candidates=1 tables12=0
+  R 715 h=[1807, 6408, 3393, -6087, -10119, -3783, 2163, 1668, -8, -186, -22, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-38)*x^9+82*x^8+216*x^7+7*x^6+(-239)*x^5+(-289)*x^4+(-269)*x^3+(-53)*x^2+(-26)*x+(-13) fdegree=12 descriptions=10 candidates=1 tables12=0
+  R 715 h=[113, 152, 18, -43, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-13)*x^3+29*x^2+15*x+(-13) fdegree=6 descriptions=20 candidates=1 tables12=0
+  R 715 h=[8, 40, 18, -29, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+x^3+43*x^2+(-27)*x+(-13) fdegree=6 descriptions=20 candidates=1 tables12=0
+  R 715 h=[29, -15, -2, 1] elem_key=x^3+(-3)*x^2+(-4)*x+13 fdegree=3 descriptions=20 candidates=1 tables12=0
+  R 715 h=[8, -16, -66, -15, 2, 3, 1] elem_key=x^6+x^5+x^4+15*x^3+(-13)*x^2+(-41)*x+29 fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[43, 152, 67, -57, -12, 3, 1] elem_key=x^6+x^5+(-6)*x^4+(-27)*x^3+(-6)*x^2+57*x+29 fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[281, 2859, 740, -20738, -15117, 7487, 6867, -551, -932, -53, 27, 6, 1] elem_key=x^12+2*x^11+24*x^10+32*x^9+(-492)*x^8+(-365)*x^7+2065*x^6+1182*x^5+(-2592)*x^4+(-997)*x^3+563*x^2+(-89)*x+29 fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[1, -16, 11, 20, -5, -4, 1] elem_key=x^6+(-6)*x^5+8*x^4+8*x^3+(-13)*x^2+(-6)*x+1 fdegree=6 descriptions=63 candidates=7 tables12=0
+  R 715 h=[169, -627, 845, -32, -4141, -2558, 1085, 1038, -15, -137, -15, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-31)*x^9+243*x^8+104*x^7+(-1071)*x^6+251*x^5+1867*x^4+(-1291)*x^3+(-746)*x^2+1038*x+(-293) fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[239, 1788, 2147, -2062, -4344, -682, 2037, 1038, -99, -151, -15, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-45)*x^9+236*x^8+370*x^7+(-1050)*x^6+(-1394)*x^5+2133*x^4+2405*x^3+(-1446)*x^2+(-1531)*x+(-293) fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-223, -2118, -6736, -10056, -6353, 1278, 4487, 2172, -22, -228, -29, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-52)*x^9+208*x^8+468*x^7+(-609)*x^6+(-1590)*x^5+271*x^4+1572*x^3+864*x^2+604*x+(-293) fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[197, 194, 4, -50, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+22*x^2+15*x+29 fdegree=6 descriptions=10 candidates=1 tables12=0
+  R 715 h=[43, 40, -24, -43, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+x^3+43*x^2+(-55)*x+29 fdegree=6 descriptions=10 candidates=1 tables12=0
+  R 715 h=[127, 180, -17, -78, -19, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-20)*x^3+29*x^2+64*x+29 fdegree=6 descriptions=10 candidates=1 tables12=0
+  R 715 h=[1, 26, 18, -29, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+x^3+43*x^2+(-27)*x+(-13) fdegree=6 descriptions=20 candidates=1 tables12=0
+  R 715 h=[8, -8, -2, 1] elem_key=x^3+(-3)*x^2+(-4)*x+13 fdegree=3 descriptions=20 candidates=1 tables12=0
+  R 715 h=[1, -9, -45, -57, -19, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-13)*x^3+29*x^2+15*x+(-13) fdegree=6 descriptions=20 candidates=1 tables12=0
+  R 715 h=[-41, -93, -73, -22, 2, 3, 1] elem_key=x^6+x^5+x^4+8*x^3+(-6)*x^2+(-27)*x+(-27) fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-13, 40, 53, -43, -12, 3, 1] elem_key=x^6+x^5+(-6)*x^4+(-13)*x^3+15*x^2+36*x+(-27) fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-83, -2272, -9151, -9587, 4574, 11960, 4487, -1174, -869, -60, 27, 6, 1] elem_key=x^12+2*x^11+24*x^10+25*x^9+(-359)*x^8+(-435)*x^7+1400*x^6+1644*x^5+(-1885)*x^4+(-2005)*x^3+591*x^2+387*x+(-27) fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[1, -2, -10, 20, -5, -4, 1] elem_key=x^6+(-6)*x^5+8*x^4+8*x^3+(-13)*x^2+(-6)*x+1 fdegree=6 descriptions=63 candidates=7 tables12=0
+  R 715 h=[-13, -39, 68, -151, 73, 137, -189, 184, 34, -74, -8, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-38)*x^9+117*x^8+230*x^7+(-385)*x^6+(-631)*x^5+446*x^4+221*x^3+(-641)*x^2+(-12)*x+71 fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[1, -2, 4, 6, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+22*x^2+(-13)*x+1 fdegree=6 descriptions=14 candidates=1 tables12=0
+  R 715 h=[1, -2, -10, -22, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-20)*x^3+15*x^2+22*x+(-13) fdegree=6 descriptions=10 candidates=1 tables12=0
+  R 715 h=[1, -9, -10, -1, 2, 3, 1] elem_key=x^6+x^5+(-6)*x^4+(-13)*x^3+(-27)*x^2+(-34)*x+(-13) fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-13, -669, -23, 52, 1522, 1754, -581, -1188, -393, 38, 55, 13, 1] elem_key=x^12+9*x^11+17*x^10+(-87)*x^9+(-366)*x^8+(-78)*x^7+1036*x^6+692*x^5+(-296)*x^4+529*x^3+143*x^2+(-166)*x+(-13) fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[1, -1, -2, 1] elem_key=x^3+(-3)*x^2+(-4)*x+13 fdegree=3 descriptions=20 candidates=1 tables12=0
+  R 715 h=[1, -2, -3, -1, 2, 3, 1] elem_key=x^6+x^5+(-6)*x^4+x^3+(-6)*x^2+x+1 fdegree=6 descriptions=12 candidates=1 tables12=0
+  R 715 h=[-1091, -1887, -4349, -928, 6226, 4841, -532, -1776, -624, 10, 55, 13, 1] elem_key=x^12+9*x^11+17*x^10+(-87)*x^9+(-380)*x^8+(-337)*x^7+203*x^6+55*x^5+(-198)*x^4+88*x^3+(-4)*x^2+(-5)*x+1 fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-41, 33, 39, -22, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+36*x^2+(-13)*x+1 fdegree=6 descriptions=24 candidates=1 tables12=0
+  R 715 h=[29, -16, -17, -1, 2, 3, 1] elem_key=x^6+x^5+(-6)*x^4+x^3+(-41)*x^2+(-6)*x+1 fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[197, -200, -2662, -2615, 1515, 2993, 469, -908, -400, 31, 55, 13, 1] elem_key=x^12+9*x^11+17*x^10+(-66)*x^9+(-198)*x^8+125*x^7+420*x^6+(-71)*x^5+(-226)*x^4+(-38)*x^3+94*x^2+(-19)*x+1 fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[1, -4, 3, 1] elem_key=x^3+x^2+(-2)*x+(-1) fdegree=3 descriptions=48 candidates=4 tables12=0
+  R 715 h=[-1, -11, 4, 1] elem_key=x^3+2*x^2+(-1)*x+(-1) fdegree=3 descriptions=40 candidates=4 tables12=0
+  R 715 h=[7, -7, 0, 1] elem_key=x^3+(-2)*x^2+(-1)*x+1 fdegree=3 descriptions=13 candidates=3 tables12=0
+  R 715 h=[13, -11, -10, 1] elem_key=x^3+(-11)*x^2+(-4)*x+1 fdegree=3 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-97, 920, -1171, -417, 1536, -486, -609, 366, 76, -74, -8, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-38)*x^9+96*x^8+300*x^7+28*x^6+(-561)*x^5+(-611)*x^4+(-199)*x^3+115*x^2+177*x+71 fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-13, 26, 18, 6, 2, 3, 1] elem_key=x^6+x^5+x^4+(-6)*x^3+(-13)*x^2+(-20)*x+(-13) fdegree=6 descriptions=10 candidates=1 tables12=0
+  R 715 h=[1, 12, -24, 13, 2, -4, 1] elem_key=x^6+(-6)*x^5+8*x^4+8*x^3+(-20)*x^2+15*x+(-13) fdegree=6 descriptions=10 candidates=1 tables12=0
+  R 715 h=[29, 33, -10, 20, 30, 10, 1] elem_key=x^6+8*x^5+22*x^4+29*x^3+22*x^2+8*x+1 fdegree=6 descriptions=16 candidates=1 tables12=0
+  R 715 h=[71, 124, 67, 34, 30, 10, 1] elem_key=x^6+8*x^5+22*x^4+29*x^3+22*x^2+(-13)*x+(-13) fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[8, -44, 60, -15, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-13)*x^3+29*x^2+15*x+(-13) fdegree=6 descriptions=20 candidates=1 tables12=0
+  R 715 h=[-13, -16, 32, -8, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+8*x^3+x^2+8*x+1 fdegree=6 descriptions=12 candidates=1 tables12=0
+  R 715 h=[1, 5, -17, -8, 2, 3, 1] elem_key=x^6+x^5+x^4+(-6)*x^3+(-6)*x^2+x+1 fdegree=6 descriptions=22 candidates=3 tables12=0
+  R 715 h=[1, 5, 4, -8, -5, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+36*x^2+(-13)*x+1 fdegree=6 descriptions=24 candidates=1 tables12=0
+  R 715 h=[-29, -16, 1, 1] elem_key=x^3+(-1)*x^2+(-2)*x+1 fdegree=3 descriptions=28 candidates=3 tables12=0
+  R 715 h=[-13, -4, 3, 1] elem_key=x^3+x^2+(-2)*x+(-1) fdegree=3 descriptions=42 candidates=4 tables12=0
+  R 715 h=[7, 14, 7, 1] elem_key=x^3+5*x^2+6*x+1 fdegree=3 descriptions=10 candidates=1 tables12=0
+  R 715 h=[-1, 3, 4, 1] elem_key=x+1 fdegree=3 descriptions=75 candidates=8 tables12=21 ext(colors,candidates)=7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213234451012324354220413536024153631506453504635600115544102202
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213234451012324356220413534024153651506454504633600125543101220
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213234451012324366220413636024163541605463604534500126643102211
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213234551012324346220413564024153351506434504653600125543121021
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213234561012324345220413565024153341506433504654600125543122010
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213234561012324365220413545024153541506443504634600225533112210
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213234551012324546220413364024156351506534504353601125443021201
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213234561012324545220413365024156341506533504354601125443022210
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213234561012324565220413345024156541506543504334601225433012010
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213234451012326654220613564026143461405363406436501224633212100
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213244551012323546220415364024136351504534506353601125443202201
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213244561012323545220415365024136341504533506354601125443201210
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213244561012323565220415345024136541504543506334601225433221010
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213245561012323465220415645024133541504343506534601225433021100
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213245561012325465220413645024163541505343503534611224433201100
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213344551012343546220435364024536351564534546353001121021202201
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213344561012343545220435365024536341564533546354001121022201210
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213344561012343565220435345024536541564543546334001221012221010
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213345561012343465220435645024533541564343546534001221212021100
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213345561012345465220433645024563541565343543534011220212201100
+  T 715 h=[-1, 3, 4, 1] words_by_id=001213445561012335465220453645024363541545343563534011222021201100
+  R 715 h=[-1063, 717, -436, 2565, -767, -192, -1246, 639, 258, -123, -22, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-17)*x^9+138*x^8+(-43)*x^7+(-364)*x^6+468*x^5+(-317)*x^4+389*x^3+(-200)*x^2+(-61)*x+71 fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-13, 12, 11, 6, -19, 3, 1] elem_key=x^6+x^5+(-13)*x^4+8*x^3+x^2+8*x+1 fdegree=6 descriptions=14 candidates=1 tables12=0
+  R 715 h=[1583, -2657, 1027, -3448, 1025, 4939, -2443, -1034, 531, 80, -36, -1, 1] elem_key=x^12+(-5)*x^11+(-4)*x^10+81*x^9+(-114)*x^8+(-323)*x^7+791*x^6+(-141)*x^5+(-821)*x^4+1138*x^3+(-760)*x^2+219*x+(-13) fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[197, -2664, -2088, 1998, 3405, -1725, -1757, 849, 272, -123, -22, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-17)*x^9+110*x^8+(-29)*x^7+(-189)*x^6+251*x^5+(-191)*x^4+172*x^3+(-74)*x^2+44*x+(-13) fdegree=12 descriptions=10 candidates=1 tables12=0
+  R 715 h=[1, -51, 81, -15, -19, 3, 1] elem_key=x^6+x^5+(-13)*x^4+x^3+43*x^2+(-27)*x+(-13) fdegree=6 descriptions=20 candidates=1 tables12=0
+  R 715 h=[-923, -1817, -1115, 2019, 5869, -682, -3304, -61, 580, 38, -36, -1, 1] elem_key=x^12+(-5)*x^11+(-4)*x^10+67*x^9+(-58)*x^8+(-169)*x^7+28*x^6+272*x^5+(-163)*x^4+81*x^3+10*x^2+(-12)*x+1 fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[71, 110, -3, -43, -12, 3, 1] elem_key=x^6+x^5+(-6)*x^4+x^3+(-6)*x^2+x+1 fdegree=6 descriptions=12 candidates=1 tables12=0
+  R 715 h=[-251, 75, 130, -36, -19, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+22*x^2+(-13)*x+1 fdegree=6 descriptions=12 candidates=1 tables12=0
+  R 715 h=[-181, 1011, 40, -2601, 1389, 781, -1281, 170, 510, 31, -36, -1, 1] elem_key=x^12+(-5)*x^11+(-4)*x^10+60*x^9+(-16)*x^8+(-204)*x^7+140*x^6+237*x^5+(-296)*x^4+(-248)*x^3+(-18)*x^2+9*x+1 fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[71, 68, -45, -57, -12, 3, 1] elem_key=x^6+x^5+(-6)*x^4+(-13)*x^3+x^2+8*x+1 fdegree=6 descriptions=14 candidates=1 tables12=0
+  R 715 h=[43, 292, 130, -64, -26, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+36*x^2+(-13)*x+1 fdegree=6 descriptions=24 candidates=1 tables12=0
+  R 715 h=[13, -16, 1, 1] elem_key=x^3+(-1)*x^2+(-2)*x+1 fdegree=3 descriptions=21 candidates=3 tables12=0
+  R 715 h=[-7, -7, 0, 1] elem_key=x^3+(-2)*x^2+(-1)*x+1 fdegree=3 descriptions=16 candidates=3 tables12=0
+  R 715 h=[-1, -11, 4, 1] elem_key=x^3+3*x^2+(-4)*x+1 fdegree=3 descriptions=10 candidates=1 tables12=0
+  R 715 h=[-43, -11, 4, 1] elem_key=x^3+2*x^2+(-1)*x+(-1) fdegree=3 descriptions=37 candidates=4 tables12=0
+  R 715 h=[-27, -18, 3, 1] elem_key=x^3+x^2+(-2)*x+(-1) fdegree=3 descriptions=42 candidates=4 tables12=0
+  R 715 h=[1, -10, 23, -6, -10, 2, 1] elem_key=x^6+(-7)*x^4+14*x^2+(-7) fdegree=6 descriptions=20 candidates=2 tables12=0
+  R 715 h=[8, 32, 16, -20, -10, 2, 1] elem_key=x^6+(-7)*x^4+14*x^2+(-7) fdegree=6 descriptions=20 candidates=2 tables12=0
+  R 715 h=[1, 4, -5, -20, -10, 2, 1] elem_key=x^6+(-7)*x^4+14*x^2+(-7) fdegree=6 descriptions=20 candidates=2 tables12=0
+  R 715 h=[-1, 3, 4, 1] elem_key=x^3+2*x^2+(-1)*x+(-1) fdegree=3 descriptions=43 candidates=4 tables12=0
+  R 715 h=[8, 152, 116, -36, -40, -4, 1] elem_key=x^6+(-6)*x^5+(-13)*x^4+8*x^3+8*x^2+(-6)*x+1 fdegree=6 descriptions=14 candidates=3 tables12=0
+  R 715 h=[-7, -21, 0, 1] elem_key=x^3+(-2)*x^2+(-1)*x+1 fdegree=3 descriptions=19 candidates=3 tables12=0
+  R 715 h=[1, -16, -10, 27, 30, 10, 1] elem_key=x^6+8*x^5+8*x^4+(-6)*x^3+(-6)*x^2+x+1 fdegree=6 descriptions=18 candidates=3 tables12=0
+  R 715 h=[-13, -16, 4, 6, 2, 3, 1] elem_key=x^6+x^5+x^4+(-6)*x^3+(-6)*x^2+x+1 fdegree=6 descriptions=24 candidates=3 tables12=0
+  R 715 h=[1, 12, 25, 6, -12, -4, 1] elem_key=x^6+(-6)*x^5+(-13)*x^4+8*x^3+8*x^2+(-6)*x+1 fdegree=6 descriptions=8 candidates=3 tables12=0
+  R 715 h=[-1, -2, 1, 1] elem_key=x^3+(-1)*x^2+(-2)*x+1 fdegree=3 descriptions=17 candidates=3 tables12=0
+  R 715 h=[1, 33, -10, -36, -5, 3, 1] elem_key=x^6+x^5+x^4+(-6)*x^3+(-6)*x^2+x+1 fdegree=6 descriptions=20 candidates=3 tables12=0
+  R 715 h=[1, 5, -31, -36, 9, 10, 1] elem_key=x^6+8*x^5+8*x^4+(-6)*x^3+(-6)*x^2+x+1 fdegree=6 descriptions=12 candidates=3 tables12=0
+  R 715 h=[1261, 10433, 13564, -1523, -10616, -3720, 2086, 1318, -57, -151, -15, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-31)*x^9+243*x^8+118*x^7+(-1001)*x^6+(-120)*x^5+1594*x^4+298*x^3+(-529)*x^2+(-754)*x+(-433) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-139, 1200, 1300, -2678, -3553, 774, 2751, 1108, -134, -158, -15, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-38)*x^9+257*x^8+244*x^7+(-1316)*x^6+(-435)*x^5+3141*x^4+(-899)*x^3+(-2405)*x^2+1955*x+(-433) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[1597, 3090, -4027, -14172, -10567, 2454, 6741, 2676, -92, -249, -29, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-59)*x^9+208*x^8+608*x^7+(-511)*x^6+(-2276)*x^5+(-23)*x^4+3238*x^3+871*x^2+(-1552)*x+(-433) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[1, -9, 25, -22, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-20)*x^3+29*x^2+64*x+29 fdegree=6 descriptions=8 candidates=1 tables12=0
+  R 715 h=[-181, -277, 362, 731, -270, -745, 105, 338, -1, -74, -8, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-38)*x^9+82*x^8+216*x^7+7*x^6+(-239)*x^5+(-289)*x^4+(-269)*x^3+(-53)*x^2+(-26)*x+(-13) fdegree=12 descriptions=8 candidates=1 tables12=0
+  R 715 h=[1, -2, -3, -1, 2, 3, 1] elem_key=x^6+x^5+(-6)*x^4+x^3+15*x^2+(-6)*x+(-13) fdegree=6 descriptions=12 candidates=1 tables12=0
+  R 715 h=[-13, 12, 4, 27, 30, 10, 1] elem_key=x^6+8*x^5+22*x^4+22*x^3+(-6)*x^2+(-27)*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[43, -93, 67, -8, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+22*x^2+15*x+29 fdegree=6 descriptions=8 candidates=1 tables12=0
+  R 715 h=[-27, -9, -3, -8, 2, 3, 1] elem_key=x^6+x^5+x^4+(-6)*x^3+(-13)*x^2+(-20)*x+(-13) fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[29, 143, -338, 367, 213, -535, -168, 324, 41, -74, -8, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-38)*x^9+61*x^8+90*x^7+(-119)*x^6+(-22)*x^5+124*x^4+(-3)*x^3+(-81)*x^2+65*x+(-13) fdegree=12 descriptions=8 candidates=1 tables12=0
+  R 715 h=[-13, 1417, 3568, -2587, -5093, 1166, 2163, -257, -386, 66, 69, 13, 1] elem_key=x^12+9*x^11+45*x^10+67*x^9+(-93)*x^8+(-225)*x^7+(-140)*x^6+(-386)*x^5+(-296)*x^4+305*x^3+136*x^2+(-47)*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-41, -93, 123, -15, -19, 3, 1] elem_key=x^6+x^5+(-13)*x^4+x^3+43*x^2+(-55)*x+29 fdegree=6 descriptions=8 candidates=1 tables12=0
+  R 715 h=[-83, 75, 53, -15, -5, 3, 1] elem_key=x^6+x^5+x^4+x^3+x^2+x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-419, -6262, 6256, 6324, -6871, -1025, 2282, -180, -274, 31, -1, -1, 1] elem_key=x^12+(-5)*x^11+17*x^10+46*x^9+(-254)*x^8+139*x^7+371*x^6+(-659)*x^5+670*x^4+(-234)*x^3+(-116)*x^2+86*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-251, 33, 165, -22, -26, 3, 1] elem_key=x^6+x^5+(-13)*x^4+8*x^3+22*x^2+(-13)*x+(-13) fdegree=6 descriptions=8 candidates=1 tables12=0
+  R 715 h=[-13, -37, 25, 20, -5, -4, 1] elem_key=x^6+(-6)*x^5+8*x^4+8*x^3+(-20)*x^2+15*x+(-13) fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-41, -65, 4, 55, 37, 10, 1] elem_key=x^6+8*x^5+22*x^4+29*x^3+22*x^2+8*x+1 fdegree=6 descriptions=8 candidates=1 tables12=0
+  R 715 h=[29, 500, 614, -200, -809, -59, 595, 219, -162, -109, -8, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-17)*x^9+110*x^8+(-29)*x^7+(-189)*x^6+251*x^5+(-191)*x^4+172*x^3+(-74)*x^2+44*x+(-13) fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-97, 341, 81, -92, -26, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-20)*x^3+15*x^2+22*x+(-13) fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[169, 299, 60, -64, -19, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-6)*x^3+92*x^2+22*x+(-97) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-27, 117, 18, -64, -19, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-6)*x^3+113*x^2+(-41)*x+(-97) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[197, 264, 4, -99, -26, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-27)*x^3+92*x^2+106*x+(-97) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-41, 89, 81, -43, -19, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-27)*x^3+92*x^2+106*x+(-97) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-13, 689, 3379, 1613, -4540, -3377, 959, 1122, 6, -137, -15, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-59)*x^9+208*x^8+608*x^7+(-511)*x^6+(-2276)*x^5+(-23)*x^4+3238*x^3+871*x^2+(-1552)*x+(-433) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[29, -16, -17, -1, 2, 3, 1] elem_key=x^6+x^5+(-6)*x^4+15*x^3+15*x^2+(-62)*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[43, -16, -73, 6, 30, 10, 1] elem_key=x^6+8*x^5+22*x^4+15*x^3+(-34)*x^2+(-55)*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-27, -72, 123, -22, -19, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-6)*x^3+92*x^2+22*x+(-97) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-139, 1389, -1850, -1229, 3545, -1368, -1050, 674, 132, -109, -15, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-31)*x^9+243*x^8+118*x^7+(-1001)*x^6+(-120)*x^5+1594*x^4+298*x^3+(-529)*x^2+(-754)*x+(-433) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[1, 26, -24, -22, 2, 3, 1] elem_key=x^6+x^5+x^4+(-6)*x^3+(-34)*x^2+(-41)*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-5347, 11119, 12906, -13906, -9356, 7095, 3878, -1419, -876, 24, 69, 13, 1] elem_key=x^12+9*x^11+45*x^10+53*x^9+(-310)*x^8+(-666)*x^7+399*x^6+937*x^5+(-247)*x^4+109*x^3+(-144)*x^2+(-124)*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-13, -51, 193, -36, -26, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-6)*x^3+113*x^2+(-41)*x+(-97) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-769, -9615, -12483, 15543, 10657, -9369, -2492, 2004, 335, -186, -29, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-38)*x^9+257*x^8+244*x^7+(-1316)*x^6+(-435)*x^5+3141*x^4+(-899)*x^3+(-2405)*x^2+1955*x+(-433) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-139, 138, 25, -36, -5, 3, 1] elem_key=x^6+x^5+x^4+(-6)*x^3+(-13)*x^2+22*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[659, -5128, 9399, 4973, -11078, -990, 3927, -89, -442, 17, -1, -1, 1] elem_key=x^12+(-5)*x^11+17*x^10+60*x^9+(-443)*x^8+167*x^7+1624*x^6+(-1856)*x^5+(-282)*x^4+1460*x^3+(-886)*x^2+205*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[1, -221, -191, -270, -564, -206, 301, 212, -36, -53, -1, 6, 1] elem_key=x^12+2*x^11+(-11)*x^10+(-17)*x^9+54*x^8+20*x^7+(-140)*x^6+104*x^5+103*x^4+(-129)*x^3+24*x^2+51*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[1, -2, -3, -1, 2, 3, 1] elem_key=x^6+x^5+(-6)*x^4+(-13)*x^3+x^2+8*x+1 fdegree=6 descriptions=12 candidates=1 tables12=0
+  R 715 h=[-377, -858, -142, 339, 801, 1131, 1351, 786, -1, -123, -15, 6, 1] elem_key=x^12+2*x^11+(-11)*x^10+(-17)*x^9+47*x^8+90*x^7+(-21)*x^6+(-169)*x^5+(-121)*x^4+39*x^3+94*x^2+128*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[64, 96, 4, -43, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+x^3+29*x^2+x+(-13) fdegree=6 descriptions=8 candidates=1 tables12=0
+  R 715 h=[1, 12, -38, -50, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+43*x^2+(-6)*x+(-13) fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[43, 33, -66, -78, -19, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-20)*x^3+22*x^2+29*x+(-13) fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[29, 47, -31, -50, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+8*x^3+x^2+8*x+1 fdegree=6 descriptions=10 candidates=1 tables12=0
+  R 715 h=[-13, -65, -101, -64, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+22*x^2+(-13)*x+1 fdegree=6 descriptions=10 candidates=1 tables12=0
+  R 715 h=[491, 1893, 1895, -732, -1943, -486, 567, 268, -85, -67, -1, 6, 1] elem_key=x^12+2*x^11+(-11)*x^10+(-17)*x^9+47*x^8+90*x^7+(-21)*x^6+(-169)*x^5+(-121)*x^4+39*x^3+94*x^2+128*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-83, -144, 439, 563, -718, -731, 371, 394, -43, -88, -8, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-24)*x^9+110*x^8+76*x^7+(-217)*x^6+(-71)*x^5+(-23)*x^4+95*x^3+150*x^2+(-33)*x+1 fdegree=12 descriptions=10 candidates=1 tables12=0
+  R 715 h=[1, -9, -10, -1, 2, 3, 1] elem_key=x^6+x^5+(-6)*x^4+15*x^3+x^2+(-6)*x+1 fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[43, -130, -51, 220, 24, -10, 203, 100, -99, -67, -1, 6, 1] elem_key=x^12+2*x^11+(-11)*x^10+(-17)*x^9+54*x^8+20*x^7+(-140)*x^6+104*x^5+103*x^4+(-129)*x^3+24*x^2+51*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[8, 12, -10, -15, 2, 3, 1] elem_key=x^6+x^5+x^4+x^3+(-13)*x^2+x+1 fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-41, 73, 383, -319, -1110, -290, 665, 380, -99, -102, -8, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-38)*x^9+89*x^8+174*x^7+(-168)*x^6+(-169)*x^5+271*x^4+(-3)*x^3+(-130)*x^2+37*x+1 fdegree=12 descriptions=10 candidates=1 tables12=0
+  R 715 h=[757, 647, -4230, -3833, 5092, 6864, 714, -1993, -813, 31, 69, 13, 1] elem_key=x^12+9*x^11+45*x^10+60*x^9+(-191)*x^8+(-414)*x^7+126*x^6+566*x^5+68*x^4+(-213)*x^3+(-32)*x^2+23*x+1 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-13, -44, 39, -15, -12, 3, 1] elem_key=x^6+x^5+(-6)*x^4+x^3+15*x^2+(-6)*x+(-13) fdegree=6 descriptions=16 candidates=1 tables12=0
+  R 715 h=[113, 381, -1122, -3994, -690, 4204, 2261, -446, -351, -4, -1, -1, 1] elem_key=x^12+(-5)*x^11+17*x^10+39*x^9+(-268)*x^8+(-190)*x^7+742*x^6+300*x^5+(-625)*x^4+(-108)*x^3+115*x^2+30*x+1 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-41, 26, 88, -50, -26, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+15*x^2+8*x+1 fdegree=6 descriptions=12 candidates=1 tables12=0
+  R 715 h=[-13, 5, 25, -8, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+43*x^2+(-6)*x+(-13) fdegree=6 descriptions=8 candidates=1 tables12=0
+  R 715 h=[1, 52, -51, -683, -347, 1019, 448, -523, -127, 80, 6, -1, 1] elem_key=x^12+(-5)*x^11+17*x^10+39*x^9+(-268)*x^8+(-190)*x^7+742*x^6+300*x^5+(-625)*x^4+(-108)*x^3+115*x^2+30*x+1 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[29, -58, 11, 13, -12, 3, 1] elem_key=x^6+x^5+(-6)*x^4+15*x^3+x^2+(-6)*x+1 fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-41, 248, -730, 164, 955, -892, -483, 520, 118, -102, -15, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-38)*x^9+257*x^8+244*x^7+(-1316)*x^6+(-435)*x^5+3141*x^4+(-899)*x^3+(-2405)*x^2+1955*x+(-433) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[8, -16, 18, -15, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+x^3+43*x^2+(-55)*x+29 fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[29, -116, -394, 570, 1851, 886, -609, -558, -36, 59, 6, -1, 1] elem_key=x^12+(-5)*x^11+17*x^10+46*x^9+(-254)*x^8+139*x^7+371*x^6+(-659)*x^5+670*x^4+(-234)*x^3+(-116)*x^2+86*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-83, 26, 81, -22, -19, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-6)*x^3+113*x^2+(-41)*x+(-97) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-97, -25, 40, 143, -25, -304, 154, 261, -36, -81, -8, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-17)*x^9+110*x^8+(-29)*x^7+(-189)*x^6+251*x^5+(-191)*x^4+172*x^3+(-74)*x^2+44*x+(-13) fdegree=12 descriptions=8 candidates=1 tables12=0
+  R 715 h=[29, -445, -2480, -2447, 1956, 3322, 252, -957, -190, 73, 6, -1, 1] elem_key=x^12+(-5)*x^11+17*x^10+60*x^9+(-443)*x^8+167*x^7+1624*x^6+(-1856)*x^5+(-282)*x^4+1460*x^3+(-886)*x^2+205*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-97, -149, 4, -1, -12, 3, 1] elem_key=x^6+x^5+(-6)*x^4+15*x^3+15*x^2+(-62)*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[1, -2, -17, -22, -5, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+15*x^2+8*x+1 fdegree=6 descriptions=9 candidates=1 tables12=0
+  R 715 h=[1, -9, 18, -8, -5, 3, 1] elem_key=x^6+x^5+(-13)*x^4+8*x^3+22*x^2+(-13)*x+(-13) fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[1, 5, -3, 20, 2, 3, 1] elem_key=x^6+x^5+x^4+(-6)*x^3+(-13)*x^2+22*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[8, 12, 4, 13, 2, 3, 1] elem_key=x^6+x^5+x^4+x^3+x^2+x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-1, 3, 4, 1] elem_key=x^3+3*x^2+(-4)*x+1 fdegree=3 descriptions=8 candidates=1 tables12=0
+  R 715 h=[43, -592, 1069, -5618, -2454, 7683, 693, -2742, 153, 213, -15, -1, 1] elem_key=x^12+(-5)*x^11+17*x^10+60*x^9+(-443)*x^8+167*x^7+1624*x^6+(-1856)*x^5+(-282)*x^4+1460*x^3+(-886)*x^2+205*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[5629, 4252, -15885, -10469, 13667, 8320, -3717, -2154, 335, 164, -15, -1, 1] elem_key=x^12+(-5)*x^11+17*x^10+39*x^9+(-268)*x^8+(-190)*x^7+742*x^6+300*x^5+(-625)*x^4+(-108)*x^3+115*x^2+30*x+1 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-97, -795, -975, 1956, 773, 1523, -511, -1398, 272, 171, -15, -1, 1] elem_key=x^12+(-5)*x^11+17*x^10+46*x^9+(-254)*x^8+139*x^7+371*x^6+(-659)*x^5+670*x^4+(-234)*x^3+(-116)*x^2+86*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[13/27, -2, -1, 1] elem_key=x+(-2/3) fdegree=3 descriptions=4 candidates=1 tables12=0
+  R 715 h=[43, 136, -107, -242, 409, -290, -119, 156, -22, -53, -1, 6, 1] elem_key=x^12+2*x^11+(-11)*x^10+(-17)*x^9+47*x^8+90*x^7+(-21)*x^6+(-169)*x^5+(-121)*x^4+39*x^3+94*x^2+128*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[1, 19, 39, -22, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-20)*x^3+22*x^2+29*x+(-13) fdegree=6 descriptions=8 candidates=1 tables12=0
+  R 715 h=[1, 24, 201, 801, 2054, 1425, -1246, -1643, -295, 171, 76, 13, 1] elem_key=x^12+9*x^11+45*x^10+60*x^9+(-191)*x^8+(-414)*x^7+126*x^6+566*x^5+68*x^4+(-213)*x^3+(-32)*x^2+23*x+1 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-139, -1068, 54, 3181, 507, -2593, -217, 870, 69, -123, -15, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-59)*x^9+208*x^8+608*x^7+(-511)*x^6+(-2276)*x^5+(-23)*x^4+3238*x^3+871*x^2+(-1552)*x+(-433) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[43, 68, 4, -36, -12, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-20)*x^3+29*x^2+64*x+29 fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-104, 444, 6746, 15669, 12890, 1166, -4550, -2840, -470, 150, 76, 13, 1] elem_key=x^12+9*x^11+45*x^10+67*x^9+(-93)*x^8+(-225)*x^7+(-140)*x^6+(-386)*x^5+(-296)*x^4+305*x^3+136*x^2+(-47)*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-97, -226, -150, -1, 30, 10, 1] elem_key=x^6+8*x^5+22*x^4+22*x^3+(-6)*x^2+(-27)*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-27, 117, 81, -43, -19, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-27)*x^3+92*x^2+106*x+(-97) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[29, 40, -3, -22, -5, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-20)*x^3+15*x^2+22*x+(-13) fdegree=6 descriptions=8 candidates=1 tables12=0
+  R 715 h=[1107, 8235, 24624, 37082, 27541, 5380, -5873, -4142, -764, 136, 76, 13, 1] elem_key=x^12+9*x^11+45*x^10+53*x^9+(-310)*x^8+(-666)*x^7+399*x^6+937*x^5+(-247)*x^4+109*x^3+(-144)*x^2+(-124)*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-223, -394, -213, -8, 30, 10, 1] elem_key=x^6+8*x^5+22*x^4+15*x^3+(-34)*x^2+(-55)*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[8, 40, 74, 69, 37, 10, 1] elem_key=x^6+8*x^5+22*x^4+15*x^3+(-34)*x^2+(-55)*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-13, -9, 39, 62, 37, 10, 1] elem_key=x^6+8*x^5+22*x^4+22*x^3+(-6)*x^2+(-27)*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-41, -102, 383, 759, -375, -633, 273, 282, -106, -102, -8, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-24)*x^9+110*x^8+76*x^7+(-217)*x^6+(-71)*x^5+(-23)*x^4+95*x^3+150*x^2+(-33)*x+1 fdegree=12 descriptions=7 candidates=1 tables12=0
+  R 715 h=[29, 241, 488, 339, -711, -451, 399, 170, -190, -116, -8, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-38)*x^9+82*x^8+216*x^7+7*x^6+(-239)*x^5+(-289)*x^4+(-269)*x^3+(-53)*x^2+(-26)*x+(-13) fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-7, 0, 7, 1] elem_key=x^3+5*x^2+6*x+1 fdegree=3 descriptions=6 candidates=1 tables12=0
+  R 715 h=[1, 96, 151, -1, -12, 3, 1] elem_key=x^6+x^5+(-6)*x^4+15*x^3+15*x^2+(-62)*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[29, 138, 95, -15, -12, 3, 1] elem_key=x^6+x^5+(-6)*x^4+15*x^3+x^2+(-6)*x+1 fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-125, -375, 1930, 1977, -1299, -1872, 56, 744, 48, -123, -15, 6, 1] elem_key=x^12+2*x^11+(-11)*x^10+(-17)*x^9+54*x^8+20*x^7+(-140)*x^6+104*x^5+103*x^4+(-129)*x^3+24*x^2+51*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[1, -9, 25, -15, -19, 3, 1] elem_key=x^6+x^5+(-13)*x^4+x^3+29*x^2+x+(-13) fdegree=6 descriptions=10 candidates=1 tables12=0
+  R 715 h=[71, -9, -45, -15, -5, 3, 1] elem_key=x^6+x^5+x^4+x^3+(-13)*x^2+x+1 fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[43, 108, -163, 234, -522, -780, -413, 1038, 265, -165, -29, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-31)*x^9+243*x^8+118*x^7+(-1001)*x^6+(-120)*x^5+1594*x^4+298*x^3+(-529)*x^2+(-754)*x+(-433) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[1, -9, -38, -36, -19, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-6)*x^3+22*x^2+15*x+29 fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[29, -72, -59, -36, -5, 3, 1] elem_key=x^6+x^5+x^4+(-6)*x^3+(-13)*x^2+(-20)*x+(-13) fdegree=6 descriptions=8 candidates=1 tables12=0
+  R 715 h=[-13, -44, -38, -15, 2, 3, 1] elem_key=x^6+x^5+x^4+x^3+x^2+x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-13, 12, 46, -36, -26, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-6)*x^3+92*x^2+22*x+(-97) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-13, 26, 4, 41, -12, -4, 1] elem_key=x^6+(-6)*x^5+8*x^4+8*x^3+(-20)*x^2+15*x+(-13) fdegree=6 descriptions=8 candidates=1 tables12=0
+  R 715 h=[-13, -23, 4, 34, 30, 10, 1] elem_key=x^6+8*x^5+22*x^4+29*x^3+22*x^2+8*x+1 fdegree=6 descriptions=12 candidates=1 tables12=0
+  R 715 h=[-13, -177, -122, -36, -5, 3, 1] elem_key=x^6+x^5+x^4+(-6)*x^3+(-34)*x^2+(-41)*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-27, -72, -66, -22, 2, 3, 1] elem_key=x^6+x^5+x^4+(-6)*x^3+(-13)*x^2+22*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[169, -431, -366, 409, 1620, 235, -2149, -530, 573, 332, 83, 13, 1] elem_key=x^12+9*x^11+45*x^10+53*x^9+(-310)*x^8+(-666)*x^7+399*x^6+937*x^5+(-247)*x^4+109*x^3+(-144)*x^2+(-124)*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[197, -1411, -2228, 3769, 5386, -1319, -3500, -859, 461, 311, 83, 13, 1] elem_key=x^12+9*x^11+45*x^10+60*x^9+(-191)*x^8+(-414)*x^7+126*x^6+566*x^5+68*x^4+(-213)*x^3+(-32)*x^2+23*x+1 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-13, 1256, 2273, -522, -2839, -3048, -2002, -159, 566, 318, 83, 13, 1] elem_key=x^12+9*x^11+45*x^10+67*x^9+(-93)*x^8+(-225)*x^7+(-140)*x^6+(-386)*x^5+(-296)*x^4+305*x^3+136*x^2+(-47)*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-49, 0, 7, 1] elem_key=x^3+5*x^2+6*x+1 fdegree=3 descriptions=8 candidates=1 tables12=0
+  R 715 h=[-27, -9, 39, 20, 2, 3, 1] elem_key=x^6+x^5+x^4+(-6)*x^3+(-34)*x^2+(-41)*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[1, 12, 32, 13, 2, 3, 1] elem_key=x^6+x^5+x^4+x^3+(-13)*x^2+x+1 fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[211, 4119, 9112, 3447, -5961, -4161, 1302, 1374, -43, -186, -22, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-38)*x^9+89*x^8+174*x^7+(-168)*x^6+(-169)*x^5+271*x^4+(-3)*x^3+(-130)*x^2+37*x+1 fdegree=12 descriptions=7 candidates=1 tables12=0
+  R 715 h=[-181, -837, -1619, -3021, -3364, -780, 1351, 786, -155, -186, -22, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-38)*x^9+61*x^8+90*x^7+(-119)*x^6+(-22)*x^5+124*x^4+(-3)*x^3+(-81)*x^2+65*x+(-13) fdegree=12 descriptions=6 candidates=1 tables12=0
+  R 715 h=[-8, -4, 4, 1] elem_key=x^3+3*x^2+(-4)*x+1 fdegree=3 descriptions=6 candidates=1 tables12=0
+  R 715 h=[8, -16, -24, 20, 30, 10, 1] elem_key=x^6+8*x^5+15*x^4+(-6)*x^3+(-20)*x^2+(-6)*x+1 fdegree=6 descriptions=5 candidates=1 tables12=0
+  R 715 h=[1, -16, 53, 20, -26, -4, 1] elem_key=x^6+(-6)*x^5+(-13)*x^4+8*x^3+8*x^2+(-6)*x+1 fdegree=6 descriptions=8 candidates=3 tables12=0
+  R 715 h=[43, 12, -80, -43, 16, 10, 1] elem_key=x^6+8*x^5+8*x^4+(-6)*x^3+(-6)*x^2+x+1 fdegree=6 descriptions=12 candidates=3 tables12=0
+  R 715 h=[71, -221, 362, 269, -1453, -682, 812, 555, -50, -95, -8, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-17)*x^9+138*x^8+(-43)*x^7+(-364)*x^6+468*x^5+(-317)*x^4+389*x^3+(-200)*x^2+(-61)*x+71 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-97, -1383, -4118, -4757, -1348, 2097, 2163, 604, -155, -116, -8, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-38)*x^9+117*x^8+230*x^7+(-385)*x^6+(-631)*x^5+446*x^4+221*x^3+(-641)*x^2+(-12)*x+71 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-13, -207, 243, 2271, 5309, 6423, 4438, 1416, -120, -186, -22, 6, 1] elem_key=x^12+2*x^11+(-18)*x^10+(-38)*x^9+96*x^8+300*x^7+28*x^6+(-561)*x^5+(-611)*x^4+(-199)*x^3+115*x^2+177*x+71 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[1, -74, -912, -1614, 199, 1852, 644, -621, -379, 24, 55, 13, 1] elem_key=x^12+9*x^11+17*x^10+(-87)*x^9+(-380)*x^8+(-337)*x^7+203*x^6+55*x^5+(-198)*x^4+88*x^3+(-4)*x^2+(-5)*x+1 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-27, -207, 75, 115, -11, 494, -168, -327, 76, 66, -22, -1, 1] elem_key=x^12+(-5)*x^11+(-4)*x^10+67*x^9+(-58)*x^8+(-169)*x^7+28*x^6+272*x^5+(-163)*x^4+81*x^3+10*x^2+(-12)*x+1 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[8, -32, -366, -361, 1319, 1964, 77, -992, -456, 17, 55, 13, 1] elem_key=x^12+9*x^11+17*x^10+(-66)*x^9+(-198)*x^8+125*x^7+420*x^6+(-71)*x^5+(-226)*x^4+(-38)*x^3+94*x^2+(-19)*x+1 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[71, 332, 236, -207, -347, -3, 287, 86, -113, -67, -1, 6, 1] elem_key=x^12+2*x^11+(-11)*x^10+(-31)*x^9+12*x^8+104*x^7+91*x^6+(-8)*x^5+(-107)*x^4+(-192)*x^3+(-123)*x^2+(-68)*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[1, 332, 1363, 1816, 507, -885, -840, -103, 181, 31, -22, -1, 1] elem_key=x^12+(-5)*x^11+(-4)*x^10+60*x^9+(-16)*x^8+(-204)*x^7+140*x^6+237*x^5+(-296)*x^4+(-248)*x^3+(-18)*x^2+9*x+1 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-97, -900, -2333, -1698, -858, 186, 791, 408, -71, -123, -15, 6, 1] elem_key=x^12+2*x^11+(-11)*x^10+(-17)*x^9+19*x^8+20*x^7+7*x^6+6*x^5+54*x^4+18*x^3+(-123)*x^2+86*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[43, 103, -80, -57, -12, 3, 1] elem_key=x^6+x^5+(-6)*x^4+x^3+(-41)*x^2+(-6)*x+1 fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-125, 75, 95, -29, -19, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-13)*x^3+120*x^2+36*x+(-181) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-797, 4861, 11779, 2201, -8019, -3965, 1498, 1220, -29, -144, -15, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-52)*x^9+208*x^8+468*x^7+(-609)*x^6+(-1590)*x^5+271*x^4+1572*x^3+864*x^2+604*x+(-293) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-1189, -5765, -8913, -2202, 6863, 6017, 252, -1678, -687, -4, 55, 13, 1] elem_key=x^12+9*x^11+17*x^10+(-87)*x^9+(-366)*x^8+(-78)*x^7+1036*x^6+692*x^5+(-296)*x^4+529*x^3+143*x^2+(-166)*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-167, -198, -73, 20, 30, 10, 1] elem_key=x^6+8*x^5+22*x^4+29*x^3+22*x^2+(-13)*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-97, 40, 109, -36, -19, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-20)*x^3+106*x^2+64*x+(-181) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[239, -1208, -275, 2516, 171, -2068, -91, 786, 48, -123, -15, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-31)*x^9+243*x^8+104*x^7+(-1071)*x^6+251*x^5+1867*x^4+(-1291)*x^3+(-746)*x^2+1038*x+(-293) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[8, -4, -212, -11, 1417, 921, -581, -411, 104, 52, -22, -1, 1] elem_key=x^12+(-5)*x^11+(-4)*x^10+81*x^9+(-114)*x^8+(-323)*x^7+791*x^6+(-141)*x^5+(-821)*x^4+1138*x^3+(-760)*x^2+219*x+(-13) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-13, -9, 109, -36, -26, 3, 1] elem_key=x^6+x^5+(-20)*x^4+(-6)*x^3+113*x^2+x+(-181) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-2561, -8229, 3148, 19491, -1845, -10482, -70, 2298, 202, -207, -29, 6, 1] elem_key=x^12+2*x^11+(-25)*x^10+(-45)*x^9+236*x^8+370*x^7+(-1050)*x^6+(-1394)*x^5+2133*x^4+2405*x^3+(-1446)*x^2+(-1531)*x+(-293) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[71, -16, -115, -71, -12, 3, 1] elem_key=x^6+x^5+(-6)*x^4+(-13)*x^3+(-27)*x^2+(-34)*x+(-13) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[29, -16, -17, -1, 2, 3, 1] elem_key=x^6+x^5+(-6)*x^4+(-27)*x^3+(-6)*x^2+57*x+29 fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[1, -9, -10, -1, 2, 3, 1] elem_key=x^6+x^5+(-6)*x^4+(-13)*x^3+15*x^2+36*x+(-27) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-4423, 10174, 1664, -15789, 3160, 9006, -2002, -2315, 223, 227, 27, 6, 1] elem_key=x^12+2*x^11+24*x^10+32*x^9+(-492)*x^8+(-365)*x^7+2065*x^6+1182*x^5+(-2592)*x^4+(-997)*x^3+563*x^2+(-89)*x+29 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[3809, 8256, -17747, -11890, 14913, 7501, -4137, -2112, 244, 192, 27, 6, 1] elem_key=x^12+2*x^11+24*x^10+25*x^9+(-359)*x^8+(-435)*x^7+1400*x^6+1644*x^5+(-1885)*x^4+(-2005)*x^3+591*x^2+387*x+(-27) fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[71, -102, -163, -942, 1837, 1558, -1953, -1167, 300, 199, 27, 6, 1] elem_key=x^12+2*x^11+24*x^10+32*x^9+(-268)*x^8+(-141)*x^7+497*x^6+104*x^5+(-240)*x^4+32*x^3+24*x^2+(-19)*x+1 fdegree=12 descriptions=4 candidates=1 tables12=0
+  R 715 h=[13, 3, -10, 1] elem_key=x^3+(-11)*x^2+(-4)*x+1 fdegree=3 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-97, -9, 109, 27, -5, 3, 1] elem_key=x^6+x^5+x^4+15*x^3+(-13)*x^2+(-41)*x+29 fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-223, 33, 102, 6, -5, 3, 1] elem_key=x^6+x^5+x^4+8*x^3+(-6)*x^2+(-27)*x+(-27) fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-13, 54, 67, 6, -5, 3, 1] elem_key=x^6+x^5+x^4+8*x^3+x^2+(-6)*x+1 fdegree=6 descriptions=6 candidates=1 tables12=0
+  R 715 h=[1, 89, 67, -29, -19, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-13)*x^3+15*x^2+15*x+1 fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[8, 12, -38, -71, -19, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-13)*x^3+15*x^2+15*x+1 fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-13, -23, -3, 6, 2, 3, 1] elem_key=x^6+x^5+x^4+8*x^3+x^2+(-6)*x+1 fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-13, 19, 11, -15, -5, 3, 1] elem_key=x^6+x^5+(-13)*x^4+(-13)*x^3+15*x^2+15*x+1 fdegree=6 descriptions=4 candidates=1 tables12=0
+  R 715 h=[-27, -72, -45, 20, 30, 10, 1] elem_key=x^6+8*x^5+15*x^4+(-6)*x^3+(-20)*x^2+(-6)*x+1 fdegree=6 descriptions=4 candidates=1 tables12=0

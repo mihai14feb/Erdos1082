@@ -1,0 +1,8 @@
+field_mode   2 R=1 n= 8: min total_sum v_p=  37  n^2/2=  32.0  ratio=0.578  D=9 (n/2=4.0)  bipartition=True subsets_with_bipartition=True
+field_mode   2 R=1 n=12: min total_sum v_p=  98  n^2/2=  72.0  ratio=0.681  D=28 (n/2=6.0)  bipartition=True subsets_with_bipartition=True
+field_mode   5 R=1 n= 8: min total_sum v_p=  36  n^2/2=  32.0  ratio=0.562  D=8 (n/2=4.0)  bipartition=True subsets_with_bipartition=True
+field_mode   5 R=1 n=12: min total_sum v_p=  96  n^2/2=  72.0  ratio=0.667  D=21 (n/2=6.0)  bipartition=True subsets_with_bipartition=True
+field_mode   6 R=1 n= 8: min total_sum v_p=  32  n^2/2=  32.0  ratio=0.500  D=6 (n/2=4.0)  bipartition=True subsets_with_bipartition=True
+field_mode   6 R=1 n=12: min total_sum v_p=  92  n^2/2=  72.0  ratio=0.639  D=11 (n/2=6.0)  bipartition=True subsets_with_bipartition=True
+field_mode   3 R=1 n= 8: min total_sum v_p=  24  n^2/2=  32.0  ratio=0.375  D=4 (n/2=4.0)  bipartition=False subsets_with_bipartition=False
+field_mode   3 R=1 n=12: min total_sum v_p=  92  n^2/2=  72.0  ratio=0.639  D=15 (n/2=6.0)  bipartition=True subsets_with_bipartition=False

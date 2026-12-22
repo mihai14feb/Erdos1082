@@ -1,0 +1,19 @@
+  !! (2,2) K=2: H=1, generic phase undetermined
+  !! (3,3) K=3: H=1, generic phase undetermined
+FREE A p=2 q=3 r=3 c=0
+  !! (3,3) K=3: H=1, generic phase undetermined
+  !! (3,3) K=4: H=1, generic phase undetermined
+  !! (4,4) K=5: H=1, generic phase undetermined
+  !! (5,5) K=6: H=1, generic phase undetermined
+  !! (5,5) K=7: H=1, generic phase undetermined
+  !! (6,6) K=8: H=1, generic phase undetermined
+  !! (7,7) K=9: H=1, generic phase undetermined
+  !! (7,7) K=10: H=1, generic phase undetermined
+  !! (8,8) K=11: H=1, generic phase undetermined
+  !! (9,9) K=12: H=1, generic phase undetermined
+  !! (9,9) K=13: H=1, generic phase undetermined
+  !! (11,11) K=15: H=1, generic phase undetermined
+  !! (11,11) K=16: H=1, generic phase undetermined
+  !! (10,10) K=14: H=1, generic phase undetermined
+  !! (12,12) K=17: H=1, generic phase undetermined
+r=2..12: case_tally=133 (closed by theory 0) without pair (q,r)=106 without pair (p,r)=9 combos=1201 free_count=1 BELOW THRESHOLD=0 min D-floor(n/2)=-2

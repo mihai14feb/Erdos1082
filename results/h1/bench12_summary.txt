@@ -1,0 +1,43 @@
+[0] x231  n=12 q=7 K=45 Z0=11 K-Z0=34 T=100 perfect_pts=11 refl=1 mirror_lines(|l∩S|:mu x how_many, mu>=2)=[1:5x2 2:4x10 2:5x1] || profiles: 2222111x10 2222210x1 11000000x1
+     example: rigid 439 comp=0 seq_no=0
+     deletions: {'q=7 K=33 Z0=10 perf=10': 8, 'q=6 K=0 Z0=10 perf=11': 1, 'q=7 K=32 Z0=10 perf=10': 3}
+[1] x84  n=12 q=6 K=0 Z0=6 K-Z0=-6 T=60 perfect_pts=12 refl=1 mirror_lines(|l∩S|:mu x how_many, mu>=2)=[0:6x1 1:5x12] || profiles: 222221x12
+     example: rigid 439 comp=0 seq_no=15
+     deletions: {'q=6 K=0 Z0=10 perf=11': 12}
+[2] x61  n=12 q=7 K=54 Z0=6 K-Z0=48 T=114 perfect_pts=0 refl=3 mirror_lines(|l∩S|:mu x how_many, mu>=2)=[2:2x12 2:5x3] || profiles: 3221111x6 4322000x3 5420000x3
+     example: rigid 57 comp=0 seq_no=0
+     deletions: {'q=7 K=26 Z0=6 perf=2': 3, 'q=7 K=42 Z0=6 perf=1': 6, 'q=7 K=34 Z0=4 perf=2': 3}
+[3] x44  n=12 q=7 K=21 Z0=35 K-Z0=-14 T=52 perfect_pts=12 refl=1 mirror_lines(|l∩S|:mu x how_many, mu>=2)=[0:5x7 1:5x2 2:4x4 2:5x1] || profiles: 2222111x8 2222210x4
+     example: rigid 2731 comp=0 seq_no=0
+     deletions: {'q=7 K=13 Z0=30 perf=11': 4, 'q=7 K=16 Z0=35 perf=11': 2, 'q=7 K=14 Z0=28 perf=11': 3, 'q=7 K=12 Z0=30 perf=11': 1, 'q=7 K=15 Z0=28 perf=11': 2}
+[4] x44  n=12 q=7 K=0 Z0=15 K-Z0=-15 T=51 perfect_pts=12 refl=0 mirror_lines(|l∩S|:mu x how_many, mu>=2)=[0:5x3 1:4x9 1:5x3] || profiles: 2222111x9 2222210x3
+     example: family 4408 g=1,-4,-4,1,1 seq_no=0
+     deletions: {'q=7 K=0 Z0=17 perf=11': 5, 'q=7 K=0 Z0=16 perf=11': 5, 'q=7 K=0 Z0=18 perf=11': 2}
+[5] x40  n=12 q=7 K=20 Z0=36 K-Z0=-16 T=50 perfect_pts=12 refl=1 mirror_lines(|l∩S|:mu x how_many, mu>=2)=[0:5x6 0:6x1 1:5x2 2:4x5] || profiles: 2222111x10 2222210x2
+     example: rigid 2731 comp=0 seq_no=1
+     deletions: {'q=7 K=13 Z0=30 perf=11': 8, 'q=7 K=12 Z0=30 perf=11': 2, 'q=7 K=16 Z0=35 perf=11': 2}
+[6] x35  n=12 q=7 K=42 Z0=0 K-Z0=42 T=108 perfect_pts=0 refl=3 mirror_lines(|l∩S|:mu x how_many, mu>=2)=[1:2x6 2:2x6 2:5x3] || profiles: 4211111x6 4322000x6
+     example: rigid 883 comp=0 seq_no=0
+     deletions: {'q=7 K=24 Z0=0 perf=0': 6, 'q=7 K=32 Z0=4 perf=0': 6}
+[7] x34  n=12 q=7 K=36 Z0=12 K-Z0=24 T=90 perfect_pts=6 refl=3 mirror_lines(|l∩S|:mu x how_many, mu>=2)=[2:2x6 2:5x3] || profiles: 2222111x6 4322000x6
+     example: rigid 340 comp=1 seq_no=0
+     deletions: {'q=7 K=20 Z0=12 perf=6': 3, 'q=7 K=28 Z0=12 perf=5': 6, 'q=7 K=20 Z0=10 perf=6': 3}
+[8] x28  n=12 q=6 K=30 Z0=36 K-Z0=-6 T=60 perfect_pts=12 refl=12 mirror_lines(|l∩S|:mu x how_many, mu>=2)=[0:6x6 2:5x6] || profiles: 222221x12
+     example: rigid 1211 comp=0 seq_no=0
+     deletions: {'q=6 K=20 Z0=30 perf=11': 12}
+[9] x22  n=12 q=7 K=30 Z0=0 K-Z0=30 T=96 perfect_pts=0 refl=3 mirror_lines(|l∩S|:mu x how_many, mu>=2)=[2:2x6 2:5x3] || profiles: 3221111x6 4322000x6
+     example: rigid 2531 comp=0 seq_no=0
+     deletions: {'q=7 K=16 Z0=2 perf=2': 6, 'q=7 K=24 Z0=4 perf=1': 6}
+[10] x12  n=12 q=7 K=0 Z0=16 K-Z0=-16 T=50 perfect_pts=12 refl=1 mirror_lines(|l∩S|:mu x how_many, mu>=2)=[0:5x2 0:6x1 1:4x10 1:5x2] || profiles: 2222111x10 2222210x2
+     example: family 4408 g=1,-4,-4,1,1 seq_no=6
+     deletions: {'q=7 K=0 Z0=17 perf=11': 6, 'q=7 K=0 Z0=18 perf=11': 6}
+[11] x10  n=12 q=6 K=55 Z0=11 K-Z0=44 T=110 perfect_pts=11 refl=11 mirror_lines(|l∩S|:mu x how_many, mu>=2)=[2:5x11] || profiles: 222221x11 1100000x1
+     example: rigid 816 comp=0 seq_no=0
+     deletions: {'q=6 K=40 Z0=10 perf=10': 11, 'q=5 K=0 Z0=0 perf=11': 1}
+[12] x1  n=12 q=7 K=24 Z0=42 K-Z0=-18 T=48 perfect_pts=12 refl=2 mirror_lines(|l∩S|:mu x how_many, mu>=2)=[0:5x6 0:6x2 2:4x6] || profiles: 2222111x12
+     example: no_seed polygon=14
+     deletions: {'q=7 K=16 Z0=35 perf=11': 12}
+[13] x1  n=12 q=7 K=0 Z0=18 K-Z0=-18 T=48 perfect_pts=12 refl=3 mirror_lines(|l∩S|:mu x how_many, mu>=2)=[0:6x3 1:4x12] || profiles: 2222111x12
+     example: no_seed polygon=15
+     deletions: {'q=7 K=0 Z0=19 perf=11': 12}
+fingerprints distinct_vals: 14

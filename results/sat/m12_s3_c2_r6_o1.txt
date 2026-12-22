@@ -1,0 +1,5 @@
+m=12 s=3 coef=2 norm_in_t<=6.0 orbits=162 points=487 distances=328 collinear_clauses=26703 [19.0s]
+  t=2 n>=7 D<=2: engine tau=unsat (1.6s, LRAT verified_flag=True)  cadical=UNSAT (1.0s)
+  t=3 n>=10 D<=4: engine tau=unsat (17.9s, LRAT verified_flag=True)  cadical=UNSAT (7.6s)
+  t=4 n>=13 D<=5: engine tau=unknown (25.5s, LRAT verified_flag=False)  cadical=UNSAT (38.6s)
+STOPPED/ERROR code 124

@@ -1,0 +1,21 @@
+a single class (Szemeredi, expected 1/3)            J=3: D/n >= 0.3333   k={(0, 0): np.float64(0.3333), (1, 0): np.float64(0.0), (0, 1): np.float64(0.0), (1, 1): np.float64(0.0)}
+a single class (Szemeredi, expected 1/3)            J=4: D/n >= 0.3333   k={(0, 0): np.float64(0.3333), (1, 0): np.float64(0.0), (0, 1): np.float64(0.0), (1, 1): np.float64(0.0)}
+a single class (Szemeredi, expected 1/3)            J=5: D/n >= 0.3333   k={(0, 0): np.float64(0.3333), (1, 0): np.float64(0.0), (0, 1): np.float64(0.0), (1, 1): np.float64(0.0)}
+2 classes, different alpha (bipartition, expected 1/2)    J=3: D/n >= 0.5000   k={(0, 0): np.float64(0.25), (1, 0): np.float64(0.0), (0, 1): np.float64(0.25), (1, 1): np.float64(0.0)}
+2 classes, different alpha (bipartition, expected 1/2)    J=4: D/n >= 0.5000   k={(0, 0): np.float64(0.25), (1, 0): np.float64(0.0), (0, 1): np.float64(0.25), (1, 1): np.float64(0.0)}
+2 classes, different alpha (bipartition, expected 1/2)    J=5: D/n >= 0.5000   k={(0, 0): np.float64(0.25), (1, 0): np.float64(0.0), (0, 1): np.float64(0.25), (1, 1): np.float64(0.0)}
+3 classes mod sqrt(-3) (expected 5/12=0.4167)          J=3: D/n >= 0.4167   k={(0, 0): np.float64(0.1667), (1, 0): np.float64(0.25), (0, 1): np.float64(0.0), (1, 1): np.float64(0.0)}
+3 classes mod sqrt(-3) (expected 5/12=0.4167)          J=4: D/n >= 0.4167   k={(0, 0): np.float64(0.1667), (1, 0): np.float64(0.25), (0, 1): np.float64(0.0), (1, 1): np.float64(0.0)}
+3 classes mod sqrt(-3) (expected 5/12=0.4167)          J=5: D/n >= 0.4167   k={(0, 0): np.float64(0.1667), (1, 0): np.float64(0.25), (0, 1): np.float64(0.0), (1, 1): np.float64(0.0)}
+4 classes mod 2 (expected 1/3)                         J=3: D/n >= 0.3333   k={(0, 0): np.float64(0.0833), (1, 0): np.float64(0.0), (0, 1): np.float64(0.25), (1, 1): np.float64(0.0)}
+4 classes mod 2 (expected 1/3)                         J=4: D/n >= 0.3333   k={(0, 0): np.float64(0.0833), (1, 0): np.float64(0.0), (0, 1): np.float64(0.25), (1, 1): np.float64(0.0)}
+4 classes mod 2 (expected 1/3)                         J=5: D/n >= 0.3333   k={(0, 0): np.float64(0.0833), (1, 0): np.float64(0.0), (0, 1): np.float64(0.25), (1, 1): np.float64(0.0)}
+3 classes mod 2                                        J=3: D/n >= 0.4167   k={(0, 0): np.float64(0.1667), (1, 0): np.float64(0.0), (0, 1): np.float64(0.25), (1, 1): np.float64(0.0)}
+3 classes mod 2                                        J=4: D/n >= 0.4167   k={(0, 0): np.float64(0.1667), (1, 0): np.float64(0.0), (0, 1): np.float64(0.25), (1, 1): np.float64(0.0)}
+3 classes mod 2                                        J=5: D/n >= 0.4167   k={(0, 0): np.float64(0.1667), (1, 0): np.float64(0.0), (0, 1): np.float64(0.25), (1, 1): np.float64(0.0)}
+3x3 = 9 classes                                        J=3: D/n >= 0.4185   k={(0, 0): np.float64(0.0556), (1, 0): np.float64(0.1074), (0, 1): np.float64(0.1074), (1, 1): np.float64(0.1481)}
+3x3 = 9 classes                                        J=4: D/n >= 0.4167   k={(0, 0): np.float64(0.0556), (1, 0): np.float64(0.1111), (0, 1): np.float64(0.1111), (1, 1): np.float64(0.1389)}
+3x3 = 9 classes                                        J=5: D/n >= 0.4167   k={(0, 0): np.float64(0.0556), (1, 0): np.float64(0.1111), (0, 1): np.float64(0.1111), (1, 1): np.float64(0.1389)}
+3x4 = 12 equal classes                                 J=3: D/n >= 0.4167   k={(0, 0): np.float64(0.0417), (1, 0): np.float64(0.0833), (0, 1): np.float64(0.125), (1, 1): np.float64(0.1667)}
+3x4 = 12 equal classes                                 J=4: D/n >= 0.4167   k={(0, 0): np.float64(0.0417), (1, 0): np.float64(0.0833), (0, 1): np.float64(0.125), (1, 1): np.float64(0.1667)}
+3x4 = 12 equal classes                                 J=5: D/n >= 0.4167   k={(0, 0): np.float64(0.0417), (1, 0): np.float64(0.0833), (0, 1): np.float64(0.125), (1, 1): np.float64(0.1667)}

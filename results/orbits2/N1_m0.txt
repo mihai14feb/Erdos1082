@@ -1,0 +1,1 @@
+RESULT N=1 mirror=0 W=250 cap=-1 expanded=1 complete_in_beam=1 t=0.0s | n:D-n/2 

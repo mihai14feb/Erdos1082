@@ -1,0 +1,8 @@
+factor over Q(t): (1, [(-t**2*x*y + t*x**2*y + t*y - x*y**2 + x*y - x, 1)])
+  t=3: nonzero_factors=[(3, 1)]
+  t=1/2: nonzero_factors=[(3, 1)]
+  t=sqrt(2): nonzero_factors=[(3, 1)]
+  t=1/2 + sqrt(5)/2: nonzero_factors=[(3, 1)]
+monomials: [(2, 1), (0, 1), (1, 2), (1, 0), (1, 1)] Newton area = 2 (square with diagonals (0,1)-(2,1) and (1,0)-(1,2), both of length 2)
+M0=60 M=2520: 1286 values of t; maximum number of torsion points in mu_M^2 on X_t = 26 (t, classes = (1.61803398875, 7))
+  distribution (points: number of t): [(1, 2), (2, 56), (4, 1082), (6, 112), (12, 12), (16, 18), (26, 4)]

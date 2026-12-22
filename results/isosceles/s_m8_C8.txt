@@ -1,0 +1,6 @@
+m=8 pool=281 orbits=36 symmetry C8
+  n=8 2T=48 rho=0.857 excess_val/n=-1.00 D=4 (n/2=4) steps=5239k
+  n=16 2T=224 rho=0.933 excess_val/n=-1.00 D=12 (n/2=8) steps=2197k
+  n=24 2T=336 rho=0.609 excess_val/n=-9.00 D=29 (n/2=12) steps=963k
+  n=32 2T=640 rho=0.645 excess_val/n=-11.00 D=37 (n/2=16) steps=528k
+  n=40 2T=560 rho=0.359 excess_val/n=-25.00 D=57 (n/2=20) steps=334k

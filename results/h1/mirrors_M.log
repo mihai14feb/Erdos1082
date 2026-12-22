@@ -1,0 +1,20 @@
+rigid 57 comp=0 seq_no=0: q=7 perfect_pts=0 equal_disjoint=312 mirror=78 rho=0.250 | deletions (q, total, mirror): {(7, 190, 52): 3, (7, 219, 50): 6, (7, 204, 56): 3}
+rigid 340 comp=1 seq_no=0: q=7 perfect_pts=6 equal_disjoint=264 mirror=66 rho=0.250 | deletions (q, total, mirror): {(7, 166, 48): 3, (7, 184, 40): 6, (7, 170, 48): 3}
+rigid 439 comp=0 seq_no=0: q=7 perfect_pts=11 equal_disjoint=180 mirror=180 rho=1.000 | deletions (q, total, mirror): {(7, 116, 116): 3, (7, 114, 114): 8, (6, 180, 180): 1}
+rigid 439 comp=0 seq_no=15: q=6 perfect_pts=12 equal_disjoint=270 mirror=270 rho=1.000 | deletions (q, total, mirror): {(6, 180, 180): 12}
+rigid 816 comp=0 seq_no=0: q=6 perfect_pts=11 equal_disjoint=220 mirror=220 rho=1.000 | deletions (q, total, mirror): {(6, 140, 140): 11, (5, 220, 220): 1}
+rigid 883 comp=0 seq_no=0: q=7 perfect_pts=0 equal_disjoint=318 mirror=78 rho=0.245 | deletions (q, total, mirror): {(7, 210, 56): 6, (7, 214, 48): 6}
+rigid 1211 comp=0 seq_no=0: q=6 perfect_pts=12 equal_disjoint=285 mirror=285 rho=1.000 | deletions (q, total, mirror): {(6, 190, 190): 12}
+rigid 2531 comp=0 seq_no=0: q=7 perfect_pts=0 equal_disjoint=294 mirror=66 rho=0.224 | deletions (q, total, mirror): {(7, 190, 48): 6, (7, 202, 40): 6}
+rigid 2731 comp=0 seq_no=0: q=7 perfect_pts=12 equal_disjoint=238 mirror=238 rho=1.000 | deletions (q, total, mirror): {(7, 158, 158): 5, (7, 156, 156): 2, (7, 160, 160): 4, (7, 162, 162): 1}
+rigid 2731 comp=0 seq_no=1: q=7 perfect_pts=12 equal_disjoint=240 mirror=240 rho=1.000 | deletions (q, total, mirror): {(7, 158, 158): 2, (7, 160, 160): 8, (7, 162, 162): 2}
+family 4408 g=1,-4,-4,1,1 seq_no=0: q=7 perfect_pts=12 equal_disjoint=228 mirror=228 rho=1.000 | deletions (q, total, mirror): {(7, 156, 156): 1, (7, 154, 154): 1, (7, 152, 152): 7, (7, 150, 150): 3}
+family 4408 g=1,-4,-4,1,1 seq_no=6: q=7 perfect_pts=12 equal_disjoint=230 mirror=230 rho=1.000 | deletions (q, total, mirror): {(7, 152, 152): 10, (7, 160, 160): 2}
+no_seed polygon=14: q=7 perfect_pts=12 equal_disjoint=237 mirror=237 rho=1.000 | deletions (q, total, mirror): {(7, 158, 158): 12}
+no_seed polygon=15: q=7 perfect_pts=12 equal_disjoint=234 mirror=234 rho=1.000 | deletions (q, total, mirror): {(7, 156, 156): 12}
+summary (q, rho): number of tables
+  (6, 1.0) 122
+  (7, 0.224) 22
+  (7, 0.245) 35
+  (7, 0.25) 95
+  (7, 1.0) 373

@@ -1,0 +1,7 @@
+m=12 pool=79 points, 63 distances
+  n=8 sum_v=24 mean_v=3.00 (n/2=4.0) gamma=1.143 D=4 max_circle=4 restarts=133
+  n=12 sum_v=63 mean_v=5.25 (n/2=6.0) gamma=1.045 D=7 max_circle=6 restarts=69
+  n=16 sum_v=144 mean_v=9.00 (n/2=8.0) gamma=0.800 D=15 max_circle=8 restarts=44
+  n=20 sum_v=264 mean_v=13.20 (n/2=10.0) gamma=0.611 D=28 max_circle=6 restarts=33
+  n=24 sum_v=553 mean_v=23.04 (n/2=12.0) gamma=-0.004 D=0 max_circle=0 restarts=26
+  n=30 sum_v=871 mean_v=29.03 (n/2=15.0) gamma=-0.002 D=0 max_circle=0 restarts=19

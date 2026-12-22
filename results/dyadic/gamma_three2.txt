@@ -1,0 +1,4 @@
+grid 1/300: gamma* ~ 0.41127; tightest case (a,b,c)=(0.3933,0.3933,0.2133), active bound T1
+   gamma=7/20=0.3500: minimum slack +0.00216 at (0.9967,0.0033,0.0000) [T7_1]
+   gamma=9/25=0.3600: minimum slack +0.00213 at (0.9967,0.0033,0.0000) [T7_1]
+   gamma=3/8=0.3750: minimum slack +0.00208 at (0.9967,0.0033,0.0000) [T7_1]

@@ -1,0 +1,8 @@
+p= 3 equal classes, G=6: D/n >= 0.4167   k by type = [np.float64(0.1667), np.float64(0.25)]
+p= 5 equal classes, G=6: D/n >= 0.4500   k by type = [np.float64(0.1), np.float64(0.2), np.float64(0.15)]
+p= 7 equal classes, G=6: D/n >= 0.4643   k by type = [np.float64(0.0714), np.float64(0.1429), np.float64(0.1071), np.float64(0.1429)]
+p=11 equal classes, G=6: D/n >= 0.4773   k by type = [np.float64(0.0455), np.float64(0.0909), np.float64(0.0909), np.float64(0.0909), np.float64(0.0682), np.float64(0.0909)]
+p=13 equal classes, G=6: D/n >= 0.4808   k by type = [np.float64(0.0385), np.float64(0.0769), np.float64(0.0577), np.float64(0.0769), np.float64(0.0769), np.float64(0.0769), np.float64(0.0769)]
+p= 3 equal classes, G=12: D/n >= 0.4167   k by type = [np.float64(0.1667), np.float64(0.25)]
+p= 5 equal classes, G=12: D/n >= 0.4500   k by type = [np.float64(0.1), np.float64(0.2), np.float64(0.15)]
+p= 7 equal classes, G=12: D/n >= 0.4643   k by type = [np.float64(0.0714), np.float64(0.1429), np.float64(0.1071), np.float64(0.1429)]

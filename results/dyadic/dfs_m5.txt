@@ -1,0 +1,2 @@
+m=5 pool=231 points, 236 distances, 2 valid symmetries, 122 orbits; searching n=5 with at most D=2 distances
+  D=2 n=5: complete search, 110716 nodes; equality configurations (with repetitions by symmetry): 3326, of which 3326 on a circle; smallest number of perfect points: 5; contradicting the hypothesis: 0

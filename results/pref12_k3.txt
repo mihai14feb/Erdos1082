@@ -1,0 +1,6 @@
+m=12 pool=79 points, 63 distances
+  n=7 max_k(prefix_k-k*n)=-6 at k=3 steps=6.7M
+  n=8 max_k(prefix_k-k*n)=-4 at k=4 steps=3.4M
+  n=9 max_k(prefix_k-k*n)=-6 at k=3 steps=1.5M
+  n=10 max_k(prefix_k-k*n)=-8 at k=3 steps=2.4M
+  n=12 max_k(prefix_k-k*n)=-10 at k=3 steps=2.7M

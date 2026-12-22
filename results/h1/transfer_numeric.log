@@ -1,0 +1,24 @@
+(a) h <= 150: maximum number of classes hit on chords = 7
+    h=60: 7 classes, t=-1.618034, eps=0.0
+    h=120: 7 classes, t=-1.618034, eps=0.0
+    for 60 <= h <= 150: maximum 7, frequencies {1: 14, 2: 57, 3: 11, 4: 4, 5: 3, 7: 2}
+(b) infinitesimal rigidity of the regular polygon (rank, 2N+D-4):
+    N=5: rank 8, maximum possible 8, isolated
+    N=7: rank 13, maximum possible 13, isolated
+    N=9: rank 18, maximum possible 18, isolated
+    N=11: rank 23, maximum possible 23, isolated
+    N=13: rank 28, maximum possible 28, isolated
+    N=15: rank 33, maximum possible 33, isolated
+    N=17: rank 38, maximum possible 38, isolated
+    N=19: rank 43, maximum possible 43, isolated
+    N=21: rank 48, maximum possible 48, isolated
+    N=23: rank 53, maximum possible 53, isolated
+    N=25: rank 58, maximum possible 58, isolated
+    N=27: rank 63, maximum possible 63, isolated
+    N=29: rank 68, maximum possible 68, isolated
+    N=31: rank 73, maximum possible 73, isolated
+    N=33: rank 78, maximum possible 78, isolated
+    N=35: rank 83, maximum possible 83, isolated
+    N=37: rank 88, maximum possible 88, isolated
+    N=39: rank 93, maximum possible 93, isolated
+    N=41: rank 98, maximum possible 98, isolated

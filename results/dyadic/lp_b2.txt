@@ -1,0 +1,8 @@
+  [0] new minimum: 0.9549 with 4 classes, maximum mass 0.669
+  [1] new minimum: 0.6706 with 6 classes, maximum mass 0.256
+  [3] new minimum: 0.5660 with 10 classes, maximum mass 0.217
+  [27] new minimum: 0.5099 with 10 classes, maximum mass 0.170
+  [81] new minimum: 0.5042 with 11 classes, maximum mass 0.179
+  [112] new minimum: 0.5028 with 9 classes, maximum mass 0.157
+rec_coef=0.4: smallest D/n found = 0.5028
+   masses: {(0, 0): 0.157, (0, 1): 0.131, (0, 2): 0.132, (1, 0): 0.06, (1, 1): 0.117, (1, 2): 0.069, (2, 0): 0.103, (2, 1): 0.143, (2, 2): 0.088}

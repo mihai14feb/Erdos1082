@@ -1,0 +1,2 @@
+n= 6: minimum slacks (all must be >= 0): A=12, B=2, FIN=9, T7=3, TB=24 | smallest 8D-3(n-1): classes [3, 3], D=3
+n= 9: minimum slacks (all must be >= 0): A=47, B=7, FIN=32, T7=6, TB=126 | smallest 8D-3(n-1): classes [6, 3], D=7

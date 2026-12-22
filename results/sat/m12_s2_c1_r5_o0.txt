@@ -1,0 +1,10 @@
+m=12 s=2 coef=1 norm_in_t<=5.0 orbits=33 points=66 distances=49 collinear_clauses=481 [0.0s]
+  t=2 n>=4 D<=1: engine tau=unsat (0.7s, LRAT verified_flag=True)  cadical=UNSAT (0.0s)
+  t=3 n>=6 D<=2: engine tau=unsat (0.0s, LRAT verified_flag=True)  cadical=UNSAT (0.0s)
+  t=4 n>=8 D<=3: engine tau=unsat (0.0s, LRAT verified_flag=True)  cadical=UNSAT (0.1s)
+  t=5 n>=10 D<=4: engine tau=unsat (0.1s, LRAT verified_flag=True)  cadical=UNSAT (0.1s)
+  t=6 n>=12 D<=5: engine tau=unsat (0.1s, LRAT verified_flag=True)  cadical=UNSAT (0.2s)
+  t=7 n>=14 D<=6: engine tau=unsat (0.1s, LRAT verified_flag=True)  cadical=UNSAT (0.1s)
+  t=8 n>=16 D<=7: engine tau=unsat (0.1s, LRAT verified_flag=True)  cadical=UNSAT (0.2s)
+  t=9 n>=18 D<=8: engine tau=unsat (0.1s, LRAT verified_flag=True)  cadical=UNSAT (0.1s)
+  t=10: there are no 10 orbits without a collinear triple -> STOP. Pool excluded COMPLETELY (steps without LRAT, CaDiCaL only: 0) [2.6s]

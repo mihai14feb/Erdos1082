@@ -1,0 +1,15 @@
+rigid 57 comp=0 seq_no=0: ok=True q=7 sum m^2=918 sum mu^2=150 T=114 G=2616 K=54 Z0=6
+rigid 340 comp=1 seq_no=0: ok=True q=7 sum m^2=774 sum mu^2=138 T=90 G=2184 K=36 Z0=12
+rigid 439 comp=0 seq_no=0: ok=True q=7 sum m^2=626 sum mu^2=246 T=100 G=1120 K=45 Z0=11
+rigid 439 comp=0 seq_no=15: ok=True q=6 sum m^2=726 sum mu^2=336 T=60 G=1320 K=0 Z0=6
+rigid 816 comp=0 seq_no=0: ok=True q=6 sum m^2=726 sum mu^2=286 T=110 G=1320 K=55 Z0=11
+rigid 883 comp=0 seq_no=0: ok=True q=7 sum m^2=918 sum mu^2=150 T=108 G=2640 K=42 Z0=0
+rigid 1211 comp=0 seq_no=0: ok=True q=6 sum m^2=756 sum mu^2=366 T=60 G=1320 K=30 Z0=36
+rigid 2531 comp=0 seq_no=0: ok=True q=7 sum m^2=846 sum mu^2=138 T=96 G=2448 K=30 Z0=0
+rigid 2731 comp=0 seq_no=0: ok=True q=7 sum m^2=646 sum mu^2=314 T=52 G=1120 K=21 Z0=35
+rigid 2731 comp=0 seq_no=1: ok=True q=7 sum m^2=646 sum mu^2=316 T=50 G=1120 K=20 Z0=36
+family 4408 g=1,-4,-4,1,1 seq_no=0: ok=True q=7 sum m^2=624 sum mu^2=294 T=51 G=1116 K=0 Z0=15
+family 4408 g=1,-4,-4,1,1 seq_no=6: ok=True q=7 sum m^2=626 sum mu^2=296 T=50 G=1120 K=0 Z0=16
+no_seed polygon=14: ok=True q=7 sum m^2=636 sum mu^2=318 T=48 G=1080 K=24 Z0=42
+no_seed polygon=15: ok=True q=7 sum m^2=630 sum mu^2=300 T=48 G=1128 K=0 Z0=18
+table_list: 647, identity_ok violated: 0

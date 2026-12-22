@@ -1,0 +1,9 @@
+n=7: 10/10 identities confirmed
+n=10: 10/10 identities confirmed
+n=13: 10/10 identities confirmed
+mean of |x-y|^4 over four directions: True ; mean of |x-y|^6: True
+relation (1): True
+quadratic for m<=19/20: 127*m**2/20 - 3729*m/500 + 44181/20000 ; discriminant -244053/500000 <0: True
+quadratic for m>=19/20: -607*m**2/100 + 807*m/50 - 9 ; values at 19/20 and 3/2: 34193/40000 621/400
+(n-4)^2 - 69/100 (n^2-1) at n=24: 13/4 ; derivative at 24: 172/25
+ALL CONFIRMED

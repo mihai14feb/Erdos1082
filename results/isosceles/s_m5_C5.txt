@@ -1,0 +1,6 @@
+m=5 pool=491 orbits=99 symmetry C5
+  n=10 2T=80 rho=0.889 excess_val/n=-1.00 D=7 (n/2=5) steps=2369k
+  n=15 2T=150 rho=0.714 excess_val/n=-4.00 D=12 (n/2=7) steps=1494k
+  n=20 2T=360 rho=0.947 excess_val/n=-1.00 D=15 (n/2=10) steps=804k
+  n=25 2T=440 rho=0.733 excess_val/n=-6.40 D=33 (n/2=12) steps=501k
+  n=30 2T=620 rho=0.713 excess_val/n=-8.33 D=40 (n/2=15) steps=340k

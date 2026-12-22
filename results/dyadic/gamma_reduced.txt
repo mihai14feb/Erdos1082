@@ -1,0 +1,4 @@
+gamma=0.3600, grid 1/60: minimum slack +0.00467 at (a,b,c)=(0.983,0.017,0.000)
+gamma=0.3800, grid 1/60: minimum slack +0.00400 at (a,b,c)=(0.983,0.017,0.000)
+gamma=0.4000, grid 1/60: minimum slack +0.00333 at (a,b,c)=(0.983,0.017,0.000)
+gamma=0.4167, grid 1/60: minimum slack -0.00003 at (a,b,c)=(0.333,0.333,0.333)

@@ -1,0 +1,2 @@
+m=9 pool=451 points, 709 distances, 7324 lines with at least 3 points
+  D=4 n=9: UNKNOWN, 0 solutions found, 0 on a circle, 0 others

@@ -1,0 +1,14 @@
+74 q=6 b=2 generic_count=3 generic_subsets=None descriptions=7595 roots=950 roots_with_enough_points=4 max_points=18 components_with_tables=0 table_list=0 sec=4
+502 q=6 b=2 generic_count=3 generic_subsets=None descriptions=7595 roots=932 roots_with_enough_points=20 max_points=11 components_with_tables=0 table_list=0 sec=4
+567 q=6 b=2 generic_count=3 generic_subsets=None descriptions=7595 roots=1036 roots_with_enough_points=16 max_points=10 components_with_tables=0 table_list=0 sec=4
+757 q=6 b=2 generic_count=12 generic_subsets=0 descriptions=7595 roots=1052 roots_with_enough_points=1052 max_points=18 components_with_tables=0 table_list=0 sec=23
+930 q=6 b=2 generic_count=5 generic_subsets=None descriptions=7595 roots=907 roots_with_enough_points=7 max_points=11 components_with_tables=0 table_list=0 sec=2
+1242 q=6 b=2 generic_count=8 generic_subsets=0 descriptions=7595 roots=1087 roots_with_enough_points=1082 max_points=13 components_with_tables=0 table_list=0 sec=16
+1460 q=6 b=2 generic_count=10 generic_subsets=0 descriptions=7595 roots=1146 roots_with_enough_points=1144 max_points=19 components_with_tables=0 table_list=0 sec=43
+1910 q=6 b=2 generic_count=7 generic_subsets=0 descriptions=7595 roots=1032 roots_with_enough_points=1030 max_points=14 components_with_tables=0 table_list=0 sec=17
+2258 q=6 b=2 generic_count=14 generic_subsets=0 descriptions=7595 roots=1132 roots_with_enough_points=1132 max_points=24 components_with_tables=0 table_list=0 sec=42
+3052 q=6 b=2 generic_count=12 generic_subsets=0 descriptions=7595 roots=1197 roots_with_enough_points=1197 max_points=22 components_with_tables=0 table_list=0 sec=26
+3753 q=6 b=2 generic_count=13 generic_subsets=0 descriptions=7595 roots=1189 roots_with_enough_points=1189 max_points=22 components_with_tables=0 table_list=0 sec=39
+4516 q=6 b=2 generic_count=4 generic_subsets=None descriptions=7595 roots=913 roots_with_enough_points=10 max_points=14 components_with_tables=2 table_list=37 sec=10
+  R 4516 elem_key=x^6+x^5+(-5)*x^4+(-4)*x^3+6*x^2+3*x+(-1) fdegree=6 point_list=7 table_list=1 ext(colors,candidates)=7:0
+  R 4516 elem_key=x^4+(-1)*x^3+(-4)*x^2+4*x+1 fdegree=4 point_list=11 table_list=36 ext(colors,candidates)=8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2

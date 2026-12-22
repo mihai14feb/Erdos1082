@@ -1,0 +1,10 @@
+check: margins from the paper, cases A and B (must be > 0): 7.1266139779043244e-06 0.0003571370526811854
+degree 4, 2 steps, 1 thresholds: gain ~ 0.000222 = 1/4502  thresholds=[np.float64(0.05)]  (0s)
+degree 4, 2 steps, 2 thresholds: gain ~ 0.000240 = 1/4174  thresholds=[np.float64(0.05500000000000001), 0.044]  (2s)
+degree 4, 2 steps, 4 thresholds: gain ~ 0.000240 = 1/4174  thresholds=[np.float64(0.052500000000000005), 0.0336, 0.0323]  (4s)
+degree 20, 2 steps, 1 thresholds: gain ~ 0.000222 = 1/4502  thresholds=[np.float64(0.05)]  (0s)
+degree 20, 2 steps, 2 thresholds: gain ~ 0.000241 = 1/4147  thresholds=[np.float64(0.05500000000000001), 0.0429]  (2s)
+degree 20, 2 steps, 4 thresholds: gain ~ 0.000243 = 1/4123  thresholds=[np.float64(0.05500000000000001), 0.0341, 0.0314]  (4s)
+degree 20, 2 or 3 steps, 1 thresholds: gain ~ 0.000222 = 1/4502  thresholds=[np.float64(0.05)]  (0s)
+degree 20, 2 or 3 steps, 2 thresholds: gain ~ 0.000241 = 1/4147  thresholds=[np.float64(0.05500000000000001), 0.0429]  (5s)
+degree 20, 2 or 3 steps, 4 thresholds: gain ~ 0.000243 = 1/4123  thresholds=[np.float64(0.05500000000000001), 0.0341, 0.0314]  (9s)

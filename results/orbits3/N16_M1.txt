@@ -1,0 +1,5 @@
+RESULT N=16 mirror=1 W=60 cap=0 expanded=83 complete_in_beam=0 t=18.8s | n:D-n/2  16:+0 32:+0 48:+0 64:+0 80:+30 96:+22
+  EQUAL n=16 D=8 max_on_circle=16 rep: (1,0)
+  EQUAL n=32 D=16 max_on_circle=32 rep: (0.995184726672,0.0980171403296)
+  EQUAL n=48 D=24 max_on_circle=48 rep: (1,0) (0.991444861374,0.13052619222)
+  EQUAL n=64 D=32 max_on_circle=64 rep: (1,0) (0.995184726672,0.0980171403296) (0.980785280403,0.195090322016)

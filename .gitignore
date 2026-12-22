@@ -1,0 +1,12 @@
+.lake/
+__pycache__/
+*.pyc
+*.exe
+*.o
+*.export
+external/
+# regenerated from external data or too large
+results/dyadic/t7_catalog.txt
+results/dyadic/patterns6_list.txt
+results/dyadic/t6_res_*.txt
+results/h1/tables12.txt

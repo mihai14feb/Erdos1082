@@ -1,0 +1,1 @@
+r=106..120: case_tally=631 (closed by theory 0) without pair (q,r)=524 without pair (p,r)=33 combos=253571 free_count=0 BELOW THRESHOLD=0 min D-floor(n/2)=47

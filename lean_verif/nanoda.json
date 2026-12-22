@@ -1,0 +1,22 @@
+{
+ "export_file_path": "erdos1082.export",
+ "use_stdin": false,
+ "num_threads": 2,
+ "stack_size_bytes": 33554432,
+ "permitted_axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "unpermitted_axiom_hard_error": true,
+ "nat_extension": true,
+ "string_extension": true,
+ "pp_declars": [
+  "Erdos1082.linear_bound",
+  "Erdos1082.deletion_reduction",
+  "Erdos1082.question1_iff_kites_even"
+ ],
+ "pp_output_path": "main_statements.txt",
+ "pp_to_stdout": false,
+ "print_success_message": true
+}

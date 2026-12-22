@@ -1,0 +1,11 @@
+m=5 s=1 coef=1 norm_in_t<=3.5 orbits=54 points=54 distances=53 collinear_clauses=792 [0.1s]
+  t=2 n>=2 D<=0: engine tau=unsat (3.8s, LRAT verified_flag=True)  cadical=UNSAT (0.0s)
+  t=3 n>=3 D<=0: engine tau=unsat (0.1s, LRAT verified_flag=True)  cadical=UNSAT (0.0s)
+  t=4 n>=4 D<=1: engine tau=unsat (0.6s, LRAT verified_flag=True)  cadical=UNSAT (0.8s)
+  t=5 n>=5 D<=1: engine tau=unsat (0.5s, LRAT verified_flag=True)  cadical=UNSAT (1.2s)
+  t=6 n>=6 D<=2: engine tau=unsat (1.8s, LRAT verified_flag=True)  cadical=UNSAT (0.7s)
+  t=7 n>=7 D<=2: engine tau=unsat (0.6s, LRAT verified_flag=True)  cadical=UNSAT (0.5s)
+  t=8 n>=8 D<=3: engine tau=unsat (1.9s, LRAT verified_flag=True)  cadical=UNSAT (1.7s)
+  t=9 n>=9 D<=3: engine tau=unsat (1.6s, LRAT verified_flag=True)  cadical=UNSAT (1.8s)
+  t=10 n>=10 D<=4: engine tau=unsat (13.7s, LRAT verified_flag=True)  cadical=UNSAT (7.6s)
+  t=11 n>=11 D<=4: engine tau=unsat (6.2s, LRAT verified_flag=True)  cadical=UNSAT (21.8s)

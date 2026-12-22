@@ -1,0 +1,1169 @@
+502 q=6 generic_count=2 descriptions=2195 roots=629 to_search=134 degree_sum=538
+  R 502 g=[8/3, 4, 2, 1] fdegree=3 descriptions=23 candidates=2 tables12=0
+  R 502 g=[8/3, 2, 1] fdegree=2 descriptions=51 candidates=5 tables12=1 ext(colors,candidates)=7:0
+  T 502 g=[8/3, 2, 1] words_by_id=001122003323245202126422520216532262002362020406102600125205025300
+  R 502 g=[16/9, 8/3, -8/3, 2, 1] fdegree=4 descriptions=20 candidates=2 tables12=0
+  R 502 g=[-4/3, -4, 1] fdegree=2 descriptions=43 candidates=6 tables12=0
+  R 502 g=[-32/9, -16/3, -4, 0, 1] fdegree=4 descriptions=16 candidates=2 tables12=0
+  R 502 g=[16/9, 0, -8, 0, 1] fdegree=4 descriptions=44 candidates=6 tables12=0
+  R 502 g=[-4/3, 4, 1] fdegree=2 descriptions=43 candidates=6 tables12=0
+  R 502 g=[-16/9, -16/3, 16/3, 4, 1] fdegree=4 descriptions=20 candidates=4 tables12=0
+  R 502 g=[-8/3, 2, 1] fdegree=2 descriptions=33 candidates=3 tables12=0
+  R 502 g=[-128/27, -128/9, 16/9, 32/3, -16/3, 0, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 502 g=[-32/9, -16/3, 16, 8, -2, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-64/27, 0, 80/9, 16, -4/3, -4, 1] fdegree=6 descriptions=8 candidates=2 tables12=0
+  R 502 g=[-16/9, 16/3, -16/3, -4, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-8/3, -4, -2, 1] fdegree=3 descriptions=42 candidates=2 tables12=0
+  R 502 g=[8, 20/3, -2, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 502 g=[8/3, -4, -6, 1] fdegree=3 descriptions=5 candidates=2 tables12=0
+  R 502 g=[8, 28/3, 2, 1] fdegree=3 descriptions=8 candidates=2 tables12=0
+  R 502 g=[2/3, 1, 1] fdegree=2 descriptions=51 candidates=5 tables12=1 ext(colors,candidates)=7:0
+  T 502 g=[2/3, 1, 1] words_by_id=001122233114253211226522312162342620122460221521016201611144312214
+  R 502 g=[8/3, 20/3, 2, 1] fdegree=3 descriptions=8 candidates=2 tables12=0
+  R 502 g=[6, 1] fdegree=1 descriptions=8 candidates=2 tables12=0
+  R 502 g=[32/9, 8, -4/3, -2, 1] fdegree=4 descriptions=21 candidates=2 tables12=0
+  R 502 g=[-32/9, -8, -20/3, 2, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 502 g=[-16/9, -16/3, 32/3, 12, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[128/27, 64/9, -112/9, -32/3, 0, 4, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 502 g=[32/9, -8, -20/3, 2, 1] fdegree=4 descriptions=10 candidates=2 tables12=0
+  R 502 g=[-16/3, 2, 1] fdegree=2 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-16/9, -16/3, -16/3, 4, 1] fdegree=4 descriptions=20 candidates=4 tables12=0
+  R 502 g=[16/9, -4/3, 0, 1] fdegree=3 descriptions=10 candidates=2 tables12=0
+  R 502 g=[-8/9, 4/3, 2, 1] fdegree=3 descriptions=42 candidates=2 tables12=0
+  R 502 g=[-2/3, -1, 1] fdegree=2 descriptions=33 candidates=3 tables12=0
+  R 502 g=[-16/9, -4/3, 0, 1] fdegree=3 descriptions=3 candidates=2 tables12=0
+  R 502 g=[16/45, 0, -8/3, 0, 1] fdegree=4 descriptions=5 candidates=2 tables12=0
+  R 502 g=[-8/3, -4, 0, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 502 g=[16/9, 8/3, -4/3, 0, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 502 g=[-16/9, 0, 4/3, 2, 1] fdegree=4 descriptions=5 candidates=2 tables12=0
+  R 502 g=[16/9, 0, -4/3, 2, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 502 g=[-8/9, 0, 2, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-16/9, -8/3, -4/3, 0, 1] fdegree=4 descriptions=5 candidates=2 tables12=0
+  R 502 g=[8/9, 4/3, 2, 1] fdegree=3 descriptions=23 candidates=2 tables12=0
+  R 502 g=[-8/9, 0, 2, 2, 1] fdegree=4 descriptions=16 candidates=2 tables12=0
+  R 502 g=[8/3, 4, 1] fdegree=2 descriptions=10 candidates=2 tables12=0
+  R 502 g=[2/3, 2, 1] fdegree=2 descriptions=10 candidates=2 tables12=0
+  R 502 g=[8/9, 8/3, 2/3, 0, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 502 g=[32/9, 0, 4/3, 4, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 502 g=[64/9, 112/9, 16/3, 8/3, 4, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 502 g=[16/27, 16/9, 8/9, 4/3, 7/3, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 502 g=[8/9, 4, 14/3, 3, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 502 g=[-8, -44/3, -6, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 502 g=[1/3, 3/2, 1] fdegree=2 descriptions=8 candidates=2 tables12=0
+  R 502 g=[-8/3, -20/3, -2, 1] fdegree=3 descriptions=8 candidates=2 tables12=0
+  R 502 g=[-16/9, -8, -20/3, 0, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 502 g=[-16/3, -32/3, -8/3, 4, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 502 g=[4/3, 0, -1, 1] fdegree=3 descriptions=10 candidates=2 tables12=0
+  R 502 g=[8/9, 4/3, -10/3, -3, 1] fdegree=4 descriptions=10 candidates=2 tables12=0
+  R 502 g=[32/9, 0, -32/3, -20/3, 2, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 502 g=[64/27, 32/9, -128/9, -80/3, -32/3, 2, 1] fdegree=6 descriptions=6 candidates=2 tables12=0
+  R 502 g=[-8/3, 0, 1] fdegree=2 descriptions=30 candidates=3 tables12=0
+  R 502 g=[32/27, 16/9, -40/9, -16/3, 0, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-2/3, 0, 1] fdegree=2 descriptions=30 candidates=3 tables12=0
+  R 502 g=[32/9, 8, 28/3, 6, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 502 g=[8/27, 4/9, 14/9, 1] fdegree=3 descriptions=8 candidates=2 tables12=0
+  R 502 g=[-16/9, 0, 20/3, 6, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 502 g=[16/3, 6, 1] fdegree=2 descriptions=8 candidates=2 tables12=0
+  R 502 g=[2/9, 1] fdegree=1 descriptions=8 candidates=2 tables12=0
+  R 502 g=[-16/27, -16/9, 8/9, 8/3, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 502 g=[-8/27, 4/3, 22/9, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 502 g=[8/9, 4/3, 10/3, 1] fdegree=3 descriptions=8 candidates=2 tables12=0
+  R 502 g=[-8/9, 4/3, 10/3, 1] fdegree=3 descriptions=8 candidates=2 tables12=0
+  R 502 g=[-32/9, 0, 20/3, 4, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-8/9, -8/3, -10/3, 0, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[64/27, 0, -64/9, 0, 0, 0, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-16/9, 0, 8, 4, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[64/27, 0, 0, 0, -16/3, 0, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-16/9, 16/3, 16/3, -4, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-32/27, 16/9, -16/3, -8, 2, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-16/9, -16/3, -8, 0, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[8/9, -4, -2, 1] fdegree=3 descriptions=5 candidates=2 tables12=0
+  R 502 g=[8/27, -4/9, 10/9, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 502 g=[8/3, 4/3, -2, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 502 g=[8/9, -4/3, 2/3, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 502 g=[8/9, -4/3, -2/3, 3, 1] fdegree=4 descriptions=21 candidates=2 tables12=0
+  R 502 g=[-8/9, -4/3, 10/3, 3, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 502 g=[-64/27, 64/9, 16/9, -16, -20/3, 0, 1] fdegree=6 descriptions=8 candidates=2 tables12=0
+  R 502 g=[32/9, -8/3, -20/3, -2, 1] fdegree=4 descriptions=14 candidates=4 tables12=0
+  R 502 g=[32/9, 16, 16/3, -8, 2, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 502 g=[80/9, 0, -40/3, 0, 1] fdegree=4 descriptions=5 candidates=2 tables12=0
+  R 502 g=[-64/27, 0, 16, 16/3, -20/3, 4, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 502 g=[32/27, 16/9, -16/3, 8/3, 6, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-4/9, 0, 3, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-64/27, -64/9, 80/9, -16/3, -12, 0, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-16/3, -12, 0, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 502 g=[8/9, -4/3, -10/3, -1, 1] fdegree=4 descriptions=14 candidates=4 tables12=0
+  R 502 g=[-16/9, -16, -32/3, 4, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[128/27, 0, -16, -16, -8/3, 4, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 502 g=[32/9, 8/3, -8/3, 0, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-32/9, -32/3, -16/3, 2, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-32/27, 0, 32/9, -16/3, -2/3, 4, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 502 g=[32/27, 32/9, 0, -16/3, -14/3, 2, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 502 g=[-1/3, -1/2, 1] fdegree=2 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-4/3, 0, 1, 1] fdegree=3 descriptions=3 candidates=2 tables12=0
+  R 502 g=[32/27, 32/9, -16/9, -8, -6, 0, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 502 g=[8/9, 0, -4/3, 1, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-8/9, -4/3, 8/3, 4, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[16/9, 8, 8, 6, 1] fdegree=4 descriptions=5 candidates=2 tables12=0
+  R 502 g=[64/27, -64/9, -16, 16/3, 20, 8, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-8/9, -4, -10/3, 1, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-16/9, -16/3, -16/3, 0, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-128/81, -128/27, 32/9, 80/9, 8/9, -8/3, -6, -1, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 502 g=[16/27, 8/9, -8/3, -8/3, 3, 7/2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-32/9, -8/3, 20/3, 6, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[8/3, 6, 1] fdegree=2 descriptions=6 candidates=2 tables12=0
+  R 502 g=[8/9, 4/3, 4/3, 2, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[32/27, -16/9, -4, 0, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[8/3, 0, -6, -2, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-16/99, -32/33, -8/33, 16/11, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-256/81, 0, 704/27, 160/9, -352/9, -48, -12, 2, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 502 g=[64/27, 32/3, 0, -24, -16, 0, 1] fdegree=6 descriptions=12 candidates=5 tables12=0
+  R 502 g=[64/27, 0, -64/3, -24, 0, 6, 1] fdegree=6 descriptions=12 candidates=5 tables12=0
+  R 502 g=[-256/81, -128/27, 64/3, 64, 352/9, -40/3, -44/3, 0, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-128/27, -64/9, 16, 64/3, 0, -4, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-176/9, -64/3, 8/3, 8, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-32/27, 32/9, 0, -32/3, -6, 2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-512/81, 128/27, 64/3, 64/9, -16/9, -40/3, -4, 4, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 502 g=[32/9, 16/3, 8/3, 2, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[256/27, 224/9, 16, -32/3, -8, 2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 502 g=[32/9, 16/9, -8, -16/3, 4, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 502 g=[64/27, 128/9, 80/3, 16/3, -12, -4, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 502 g=[32/27, 32/9, -32/9, -4, 2/3, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 502 g=[-16/9, 0, 16/3, 4, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 502 g=[2/3, 3, 1] fdegree=2 descriptions=6 candidates=2 tables12=0
+  R 502 g=[4/3, 3, 1] fdegree=2 descriptions=20 candidates=3 tables12=0
+  R 502 g=[-32/9, -16, -28/3, 0, 1] fdegree=4 descriptions=20 candidates=3 tables12=0
+  R 502 g=[16/9, 0, -16/3, 0, 1] fdegree=4 descriptions=20 candidates=3 tables12=0
+  R 502 g=[-8/9, 0, 14/3, 6, 1] fdegree=4 descriptions=20 candidates=3 tables12=0
+567 q=6 generic_count=2 descriptions=2195 roots=712 to_search=155 degree_sum=749
+  R 567 g=[-8/3, 0, 1] fdegree=2 descriptions=62 candidates=5 tables12=1 ext(colors,candidates)=7:0
+  T 567 g=[-8/3, 0, 1] words_by_id=001122003313455201126542510216235060215360201416010611004014104300
+  R 567 g=[-32/9, 32/3, -16/3, -2, 1] fdegree=4 descriptions=11 candidates=2 tables12=0
+  R 567 g=[8/3, -4, 1] fdegree=2 descriptions=50 candidates=6 tables12=1 ext(colors,candidates)=7:0
+  T 567 g=[8/3, -4, 1] words_by_id=001122003323455202126542520216235620205326200460012061022202022300
+  R 567 g=[-32/9, 0, 16/3, -4, 1] fdegree=4 descriptions=20 candidates=2 tables12=0
+  R 567 g=[2/3, -2, 1] fdegree=2 descriptions=76 candidates=8 tables12=1 ext(colors,candidates)=7:0
+  T 567 g=[2/3, -2, 1] words_by_id=001122222113455211226542512162235602215362012420161210161133212213
+  R 567 g=[-32/9, 16/3, -4, 0, 1] fdegree=4 descriptions=16 candidates=2 tables12=0
+  R 567 g=[-32/9, 32/3, -8, 0, 1] fdegree=4 descriptions=34 candidates=4 tables12=0
+  R 567 g=[-8/3, 8/3, -2, 1] fdegree=3 descriptions=42 candidates=2 tables12=0
+  R 567 g=[-16/9, 8/3, 8/3, -4, 1] fdegree=4 descriptions=26 candidates=2 tables12=0
+  R 567 g=[64/27, -32/3, 128/9, -40/3, 12, -6, 1] fdegree=6 descriptions=6 candidates=2 tables12=0
+  R 567 g=[64/27, -32/9, -80/9, 16, -16/3, -2, 1] fdegree=6 descriptions=7 candidates=2 tables12=0
+  R 567 g=[-32/9, 80/9, -16/3, 4/3, -2, 1] fdegree=5 descriptions=20 candidates=2 tables12=0
+  R 567 g=[128/27, 0, -160/9, 16, 0, -4, 1] fdegree=6 descriptions=8 candidates=2 tables12=0
+  R 567 g=[128/27, -64/9, 80/9, -16, 44/3, -6, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-64/27, 64/9, -64/9, 16/3, -4/3, -2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[8/9, 0, -2, 1] fdegree=3 descriptions=68 candidates=2 tables12=0
+  R 567 g=[16/9, -8/3, 4, -4, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-2/3, -1, 1] fdegree=2 descriptions=52 candidates=5 tables12=1 ext(colors,candidates)=7:0
+  T 567 g=[-2/3, -1, 1] words_by_id=001122133224355221216532522161245102265412062360121610122244312214
+  R 567 g=[-16/9, -8/3, 28/3, -6, 1] fdegree=4 descriptions=39 candidates=2 tables12=0
+  R 567 g=[-16/9, 8, -20/3, 0, 1] fdegree=4 descriptions=36 candidates=2 tables12=0
+  R 567 g=[-64/27, 64/3, -128/3, 88/3, -8/3, -4, 1] fdegree=6 descriptions=10 candidates=2 tables12=0
+  R 567 g=[16/9, -32/3, 40/3, -6, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[32/9, -128/9, 40/3, 0, -4, 1] fdegree=5 descriptions=6 candidates=2 tables12=0
+  R 567 g=[8/9, -4/3, 8/3, -3, 1] fdegree=4 descriptions=13 candidates=2 tables12=0
+  R 567 g=[16/9, -32/3, 16, -8, 1] fdegree=4 descriptions=3 candidates=2 tables12=0
+  R 567 g=[-64/9, 32/3, 128/9, -112/3, 80/3, -8, 1] fdegree=6 descriptions=6 candidates=2 tables12=0
+  R 567 g=[-8/9, 0, 4, -4, 1] fdegree=4 descriptions=13 candidates=2 tables12=0
+  R 567 g=[16/3, -16/3, 0, 1] fdegree=3 descriptions=14 candidates=2 tables12=0
+  R 567 g=[-16/3, 8, -4, 1] fdegree=3 descriptions=26 candidates=2 tables12=0
+  R 567 g=[-64/9, 32/3, -8/3, -2, 1] fdegree=4 descriptions=28 candidates=2 tables12=0
+  R 567 g=[-16/3, 8, -4/3, -2, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-64/9, 224/9, -256/9, 40/3, -4/3, -2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-16/3, 8, -4, 0, 1] fdegree=4 descriptions=10 candidates=2 tables12=0
+  R 567 g=[-64/27, 64/9, -160/9, 24, -12, 0, 1] fdegree=6 descriptions=8 candidates=2 tables12=0
+  R 567 g=[-16/9, 16/3, -8/3, -2, 1] fdegree=4 descriptions=10 candidates=2 tables12=0
+  R 567 g=[-16/3, 16/3, -2, 1] fdegree=3 descriptions=8 candidates=2 tables12=0
+  R 567 g=[128/9, -448/9, 544/9, -88/3, 16/3, -2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-64/9, 128/9, -16/3, -8/3, 0, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-16/3, 16, -40/3, 2, 1] fdegree=4 descriptions=11 candidates=3 tables12=0
+  R 567 g=[64/9, -256/9, 320/9, -16, 8/3, -2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[2, -2, 1] fdegree=2 descriptions=8 candidates=2 tables12=0
+  R 567 g=[8/3, -2, 1] fdegree=2 descriptions=8 candidates=2 tables12=0
+  R 567 g=[-16/9, 8/3, -2, 1] fdegree=3 descriptions=10 candidates=2 tables12=0
+  R 567 g=[16/9, -16/3, 4, -2, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 567 g=[-16/9, 8, -28/3, 2, 1] fdegree=4 descriptions=5 candidates=2 tables12=0
+  R 567 g=[-8/9, 4, -4, 1] fdegree=3 descriptions=9 candidates=2 tables12=0
+  R 567 g=[-4/9, 2/3, 4/3, -5/2, 1] fdegree=4 descriptions=3 candidates=2 tables12=0
+  R 567 g=[-64/9, 32/3, -64/9, 16/3, -4/3, -2, 1] fdegree=6 descriptions=8 candidates=2 tables12=0
+  R 567 g=[128/9, -896/27, 256/9, -160/9, 40/3, -4, -2, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-128/27, 0, 112/9, -40/3, 8, -4, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-256/81, 128/27, 128/9, -352/9, 80/3, 0, -8/3, -2, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-128/81, 0, 224/27, -160/9, 136/9, -8/3, -8/3, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 567 g=[64/9, -128/9, 8, 0, -2, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-32/27, 16/27, 8/9, 4/3, -8/3, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 567 g=[32/9, -16/3, 32/9, -8, 34/3, -6, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-8/9, -8/3, 22/3, -5, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-128/27, 32/3, -32/9, -16/3, 20/3, -4, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 567 g=[-256/81, 128/27, -128/9, 352/9, -112/3, 16/3, 32/3, -6, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 567 g=[32/27, -16/9, -16/9, 4, 2/3, -3, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[64/27, -32/3, 32/3, 0, -4/3, -2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-32/9, 16/3, -8/9, 0, -2, 1] fdegree=5 descriptions=14 candidates=2 tables12=0
+  R 567 g=[-704/27, 608/9, -64, 24, 4/3, -4, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-8/3, 2, 1] fdegree=2 descriptions=6 candidates=2 tables12=0
+  R 567 g=[-8/9, 4/3, -2, 1] fdegree=3 descriptions=8 candidates=2 tables12=0
+  R 567 g=[8/9, -4/3, 4/3, -2, 1] fdegree=4 descriptions=18 candidates=4 tables12=0
+  R 567 g=[-32/27, 16/3, -32/3, 12, -16/3, -1, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-16/9, 8/3, -4/3, 0, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-32/27, 16/9, 8/9, -8/3, 10/3, -3, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[2, 1] fdegree=1 descriptions=26 candidates=2 tables12=0
+  R 567 g=[-4/3, 2, -2, 1] fdegree=3 descriptions=28 candidates=2 tables12=0
+  R 567 g=[-8/9, 8/3, -26/9, 1] fdegree=3 descriptions=8 candidates=2 tables12=0
+  R 567 g=[-32/3, 16, -8, 0, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-128/9, 320/9, -304/9, 16, -8/3, -2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-4/3, 8/3, -8/3, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-64/9, 32/9, 112/9, -32/3, 8/3, -2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[16/3, -8, 4/3, 0, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-2, 0, 1] fdegree=2 descriptions=32 candidates=3 tables12=0
+  R 567 g=[-64/9, 160/9, -176/9, 16, -8, 0, 1] fdegree=6 descriptions=8 candidates=2 tables12=0
+  R 567 g=[8/3, 0, -2, -1, 1] fdegree=4 descriptions=30 candidates=3 tables12=0
+  R 567 g=[8/9, 4, -16/3, 0, 1] fdegree=4 descriptions=10 candidates=2 tables12=0
+  R 567 g=[32/9, -112/9, 112/9, -8/3, 0, -2, 1] fdegree=6 descriptions=6 candidates=2 tables12=0
+  R 567 g=[-64/9, 8, -4/3, -2, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[16/9, -16/9, -28/9, 10/3, 7/3, -7/2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[128/81, 64/27, -128/9, 128/9, -32/9, 4/3, -8/3, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 567 g=[64/9, -40/3, 28/3, -4, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 567 g=[-64/27, 64/3, -32, 32/3, 8, -6, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[16/3, -8/3, -8/3, 0, 1] fdegree=4 descriptions=12 candidates=2 tables12=0
+  R 567 g=[8/3, -8/3, -2/3, 1] fdegree=3 descriptions=24 candidates=2 tables12=0
+  R 567 g=[8/9, 4/3, -8/3, 1] fdegree=3 descriptions=14 candidates=2 tables12=0
+  R 567 g=[-32/9, 16/3, -8/3, 4, -4, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 567 g=[128/9, -64/3, 0, 32/3, 0, -4, 1] fdegree=6 descriptions=6 candidates=2 tables12=0
+  R 567 g=[32/9, 0, -8, 8, -4, 1] fdegree=5 descriptions=6 candidates=2 tables12=0
+  R 567 g=[-32/9, -16/9, 40/3, -28/3, 0, 1] fdegree=5 descriptions=10 candidates=2 tables12=0
+  R 567 g=[32/27, 32/9, -160/9, 20, -6, -2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-32/27, -32/9, 8, -8/3, -2, 1] fdegree=5 descriptions=3 candidates=2 tables12=0
+  R 567 g=[16/3, -40/3, 32/3, -4, 1] fdegree=4 descriptions=8 candidates=2 tables12=0
+  R 567 g=[-32/3, 160/9, -8, 4/3, -2, 1] fdegree=5 descriptions=3 candidates=2 tables12=0
+  R 567 g=[8/3, -8/3, 4/3, -2, 1] fdegree=4 descriptions=10 candidates=2 tables12=0
+  R 567 g=[-256/27, 0, 1088/27, -416/9, 128/9, 0, 4, -4, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-512/27, 0, 832/9, -1088/9, 160/3, -32/3, 28/3, -6, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-128/81, 64/9, -32/3, 208/27, -56/9, 64/9, -40/9, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 567 g=[128/9, -128/3, 448/9, -256/9, 8/3, 28/3, -6, 1] fdegree=7 descriptions=6 candidates=2 tables12=0
+  R 567 g=[-16/9, 40/3, -80/3, 62/3, -4, -5/2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[16/3, -8, 2, 1] fdegree=3 descriptions=10 candidates=2 tables12=0
+  R 567 g=[-64/9, 32/3, -8/3, 0, -2, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 567 g=[128/9, -256/9, 160/9, -112/9, 56/3, -32/3, 0, 1] fdegree=7 descriptions=6 candidates=2 tables12=0
+  R 567 g=[-64/9, 40/3, -16/3, -2, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-128/9, 64/3, 32/9, -224/9, 56/3, -4, -2, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 567 g=[128/9, -640/9, 128, -992/9, 48, -8, -2, 1] fdegree=7 descriptions=6 candidates=2 tables12=0
+  R 567 g=[-512/27, 256/9, 0, -32/9, -80/3, 88/3, -8, -2, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-16/9, 0, 16/3, -14/3, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 567 g=[-256/27, 512/27, -64/27, -224/27, -112/9, 64/3, -20/3, -2, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 567 g=[64/3, -416/9, 272/9, -8/3, -4/3, -2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[64/9, -32/3, 16/3, -32/3, 16, -8, 1] fdegree=6 descriptions=6 candidates=2 tables12=0
+  R 567 g=[64/27, -160/9, 272/9, -64/3, 28/3, -4, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-64/27, 128/9, -112/9, -32/3, 56/3, -8, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 567 g=[32/9, -16, 64/3, -28/3, -2/3, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 567 g=[32/3, -304/9, 104/3, -32/3, -2, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 567 g=[8/3, -8, 8, -4, 1] fdegree=4 descriptions=22 candidates=3 tables12=0
+  R 567 g=[-16/9, 8/3, 4/3, -3, 1] fdegree=4 descriptions=3 candidates=2 tables12=0
+  R 567 g=[-64/27, 0, 112/9, -16, 28/3, -4, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 567 g=[16/3, 8/3, -28/3, 2, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-4/3, -1, 1] fdegree=2 descriptions=4 candidates=2 tables12=0
+  R 567 g=[64/9, -56/3, 16, -6, 1] fdegree=4 descriptions=5 candidates=2 tables12=0
+  R 567 g=[-256/9, 640/9, -160/3, -16/9, 56/3, -16/3, -2, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 567 g=[512/27, -256/9, -320/9, 96, -176/3, -16/3, 20, -8, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-64/99, 64/33, -16/33, -56/11, 8, -52/11, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-128/9, 64, -1024/9, 800/9, -56/3, -28/3, 2, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 567 g=[32/3, -32/3, -8/3, 2, 1] fdegree=4 descriptions=16 candidates=2 tables12=0
+  R 567 g=[-128/9, 64, -640/9, -32/9, 112/3, -28/3, -4, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 567 g=[64/9, -32/9, -160/9, 88/9, 44/3, -34/3, 0, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-512/81, 1088/27, -1760/27, 272/9, 16/3, -8/3, -2/3, -2, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 567 g=[256/27, -128/9, -64/3, 256/3, -320/3, 176/3, -8, -4, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 567 g=[32/9, -80/9, 80/9, -28/9, -4/3, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-32/9, 16, -64/3, 8, 4, -4, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[128/9, -88/3, 68/3, -8, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-64/9, 32/3, 32/3, -88/3, 20, -6, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[64/9, 0, -32, 40, -16, 0, 1] fdegree=6 descriptions=12 candidates=5 tables12=0
+  R 567 g=[8/3, -3, 1] fdegree=2 descriptions=6 candidates=2 tables12=0
+  R 567 g=[20/3, -6, 1] fdegree=2 descriptions=6 candidates=2 tables12=0
+  R 567 g=[-4/9, -2/3, 1] fdegree=2 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-32/3, 32/3, 8, -20/3, -2, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-512/81, 1088/27, -736/9, 608/9, -184/9, 8/3, -2, -1, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-8/9, -4/3, 4/3, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 567 g=[16/9, 0, -4, 1, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[16/9, 8/3, -22/3, 2, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-16/27, 32/9, -4, 0, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-128/27, -64/9, 64/3, -32/3, 4, -4, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 567 g=[256/81, 256/27, -1280/27, 560/9, -376/9, 68/3, -28/3, 0, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-16/3, 8, 0, -4, 1] fdegree=4 descriptions=20 candidates=3 tables12=0
+  R 567 g=[-64/3, 32, -8, -4, 1] fdegree=4 descriptions=20 candidates=3 tables12=0
+  R 567 g=[8/3, 0, -6, 2, 1] fdegree=4 descriptions=20 candidates=3 tables12=0
+  R 567 g=[-8, 4, 0, 1] fdegree=3 descriptions=20 candidates=3 tables12=0
+  R 567 g=[8/9, -20/3, 32/3, -6, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 567 g=[-8/3, 1, 1] fdegree=2 descriptions=4 candidates=2 tables12=0
+4408 q=6 generic_count=3 descriptions=2195 roots=551 to_search=522 degree_sum=3834
+  R 4408 g=[-3, 0, 9, 0, -6, 0, 1] fdegree=6 descriptions=16 candidates=3 tables12=0
+  R 4408 g=[1, -3, 0, 1] fdegree=3 descriptions=29 candidates=3 tables12=0
+  R 4408 g=[1, 2, -17, 8, 36, -28, -19, 22, -1, -4, 1] fdegree=10 descriptions=3 candidates=3 tables12=0
+  R 4408 g=[-3, 12, -9, -12, 31, -14, -19, 18, 0, -4, 1] fdegree=10 descriptions=3 candidates=3 tables12=0
+  R 4408 g=[1, -3, 2, 5, -13, 2, 10, -4, -2, 1] fdegree=9 descriptions=3 candidates=3 tables12=0
+  R 4408 g=[1, -1, -5, 2, -2, 4, 5, -5, -1, 1] fdegree=9 descriptions=3 candidates=3 tables12=0
+  R 4408 g=[-3, -3, 0, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -4, -4, 1, 1] fdegree=4 descriptions=18 candidates=9 tables12=56 ext(colors,candidates)=7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4,7:4
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345015231325410256443300665314560604165602262051265061432344413
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345015241325410256443300662314560654165601262053265001435343421
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345015261325410253443300665314560624165600262056265011434342431
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345015261325410254443300662314560614165605262050265031433345412
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345015341325410266443300652314560054165621262013265601425343124
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345015361325410263443300655314560024165620262016265611424342135
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345015361325410264443300652314560014165625262010265631423345110
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345015461325410263443300625314560524165610262036265011454332230
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345015461325410264443300622314560514165615262030265031453335216
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345015661325410234443300652314560214165605262060265131443325314
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345012341325410566443300652314566054165021262513260601325443314
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345012361325410563443300655314566024165020262516260611324442315
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345012361325410564443300652314566014165025262510260631323445320
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345012461325410563443300625314566524165010262536260011354432110
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345012461325410564443300622314566514165015262530260031353435126
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345012661325410534443300652314566214165005262560260131343425124
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345013461325410663443300525314560524165210262136266011254432450
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345013461325410664443300522314560514165215262130266031253435406
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345013661325410634443300552314560214165205262160266131243425504
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345014661325410634443300252314565214165105262360260131543325064
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345052341325412566443306652314506054166021260513250604325412314
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345052361325412563443306655314506024166020260516250614324413315
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345052361325412564443306652314506014166025260510250634323411320
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345052461325412563443306625314506524166010260536250014354423110
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345052461325412564443306622314506514166015260530250034353421126
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345052661325412534443306652314506214166005260560250134343431124
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345053461325412663443306525314500524166210260136256014254123450
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345053461325412664443306522314500514166215260130256034253121406
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345053661325412634443306552314500214166205260160256134243131504
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345054661325412634443306252314505214166105260360250134543231064
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345023461325415663443306525314560524160210265136206013254311450
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345023461325415664443306522314560514160215265130206033253312406
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345023661325415634443306552314560214160205265160206133243312504
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345024661325415634443306252314565214160105265360200133543112064
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345034661325416634443305252314505214162105261360260132543450064
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345152341325402566443306652314606054156021220513650603443412314
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345152361325402563443306655314606024156020220516650613442413315
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345152361325402564443306652314606014156025220510650633445411320
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345152461325402563443306625314606524156010220536650013432423110
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345152461325402564443306622314606514156015220530650033435421126
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345152661325402534443306652314606214156005220560650133425431124
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345153461325402663443306525314600524156210220136656013432123450
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345153461325402664443306522314600514156215220130656033435121406
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345153661325402634443306552314600214156205220160656133425131504
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345154661325402634443306252314605214156105220360650133325231064
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345123461325405663443306525314660524150210225136606014432311450
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345123461325405664443306522314660514150215225130606034435312406
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345123661325405634443306552314660214150205225160606134425312504
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345124661325405634443306252314665214150105225360600134325112064
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345134661325406634443305252314605214152105221360660134325450064
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345523461325425663443366525314060524160210205136506014123311450
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345523461325425664443366522314060514160215205130506034121312406
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345523661325425634443366552314060214160205205160506134131312504
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345524661325425634443366252314065214160105205360500134231112064
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345534661325426634443365252314005214162105201360560131231450064
+  T 4408 g=[1, -4, -4, 1, 1] words_by_id=012345234661325456634443365252314605214102105251360060133112450064
+  R 4408 g=[-1, -1, 21, -28, -13, 23, -2, -4, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 18, 2, -31, 31, -7, -21, 18, 0, -4, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -11, 11, -9, -7, 13, -2, -3, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -4, -31, -10, 47, 43, -54, -24, 30, 0, -5, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 4, -10, -19, 26, 35, -27, -33, 18, 14, -7, -2, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, -3, -5, 7, 2, -5, 0, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -2, -7, 13, 10, -23, 2, 13, -5, -2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 4, -2, 1, 2, -15, 5, 11, -5, -2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, 1, -3, 0, 1] fdegree=4 descriptions=12 candidates=3 tables12=0
+  R 4408 g=[-3, -11/2, 9/2, 21/2, -5/2, -6, 1/2, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -9, 4, 15, -17, -13, 17, 6, -7, -1, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -3, -4, 7, 2, -5, 0, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1/2, -3/2, 5, 1/2, -5, 0, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 0, 5, -3, -1, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -1, 0, 1] fdegree=3 descriptions=12 candidates=3 tables12=0
+  R 4408 g=[-1, -1, 0, 1] fdegree=3 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[-1, -2, 1, 1] fdegree=3 descriptions=42 candidates=8 tables12=21 ext(colors,candidates)=7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345013521325435012443350506314260504105260262105106251243434134
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345013541325435016443350502314260554105261262103106201245433142
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345013561325435014443350502314260514105265262100106231244432153
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345013241325435026443350562314260054105201262153106501235443341
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345013261325435024443350562314260014105205262150106531234442351
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345013461325435064443350522314260514105215262130106031254432450
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345015241325435126443350062314265054105601262053102501435343421
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345015261325435124443350062314265014105605262050102531434342431
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345015461325435164443350022314265514105615262030102031454332230
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345012461325435264443350622314260514105015262530105031354432110
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345035241325430126443355062314205054102601261053162502435134421
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345035261325430124443355062314205014102605261050162532434135431
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345035461325430164443355022314205514102615261030162032454145230
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345032461325430264443355622314200514102015261530165032354345110
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345052461325431264443350622314250514106015260530125034354423110
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345135241325450126443305062314605054152601221053062504343134421
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345135261325450124443305062314605014152605221050062534342135431
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345135461325450164443305022314605514152615221030062034332145230
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345132461325450264443305622314600514152015221530065034432345110
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345152461325451264443300622314650514156015220530025033432423110
+  T 4408 g=[-1, -2, 1, 1] words_by_id=012345352461325401264443350622314050514126015210530625031345423110
+  R 4408 g=[3, -10, 0, 46, -40, -75, 84, 51, -72, -10, 28, -3, -4, 1] fdegree=13 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 8, 5, -18, 3, 12, -5, -2, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -1, -2, 1] fdegree=3 descriptions=12 candidates=3 tables12=0
+  R 4408 g=[-1, -3, 6, 4, -5, -1, 1] fdegree=6 descriptions=52 candidates=7 tables12=21 ext(colors,candidates)=7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,6:2,6:2,6:2,6:2,6:2,6:2
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345601231325464215443362005314610504165502260251635206666132443
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345601241325464210443362002314610554165501260253635206666135431
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345601251325464213443362005314610524165500260250635216666134434
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345601341325464250443362052314610054165521260213635006666125434
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345601351325464253443362055314610024165520260210635016666124431
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345601451325464203443362025314610524165510260230635016666154332
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345602341325464150443362052314615054165021260513632006666325314
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345602351325464153443362055314615024165020260510632016666324341
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345602451325464103443362025314615524165010260530632016666354142
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345603451325464503443362525314610524165210260130630016666254412
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345612341325462150443360052314605054165021262513652006666443314
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345612351325462153443360055314605024165020262510652016666443341
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345612451325462103443360025314605524165010262530652016666433142
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345613451325462503443360525314600524165210262130650016666433412
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345623451325461503443360525314650524160210265130620016666314412
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345012341325442150443320052314105054155021202513352001325443314
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345012351325442153443320055314105024155020202510352011324443341
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345012451325442103443320025314105524155010202530352011354433142
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345013451325442503443320525314100524155210202130350011254433412
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345023451325441503443320525314150524150210205130320013254314412
+  T 4408 g=[-1, -3, 6, 4, -5, -1, 1] words_by_id=012345123451325421503443300525314050524150210225130520014433314412
+  R 4408 g=[3, -1, -2, 1] fdegree=3 descriptions=12 candidates=3 tables12=0
+  R 4408 g=[-3, 4, 9, -11, -5, 10, -1, -3, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, 0, -29, -8, 61, 13, -57, -3, 25, -3, -4, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -2, -14, 21, 1, -56, 46, 52, -61, -13, 28, -3, -4, 1] fdegree=13 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 10, 4, -20, 4, 12, -5, -2, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 2, 7, -20, -34, 55, 41, -61, -12, 28, -3, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 2, 4, -4, -1, 1] fdegree=5 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[-3, 0, 23, -13, -53, 45, 49, -53, -14, 25, -2, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, -10, 12, 19, -23, -8, 17, -3, -3, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 0, 1] fdegree=2 descriptions=99 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 4408 g=[-3, 0, 1] words_by_id=012345123451325413254443305522314520514150215225130215034433314412
+  R 4408 g=[-5/2, 2, 9/2, -5/2, -2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -5, 4, 13, -17, -5, 15, -3, -3, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-5, -16, 21, 32, -37, -15, 24, -2, -4, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -5, 5, 5, -5, -1, 1] fdegree=6 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 10, 31, -34, -86, 59, 86, -60, -33, 30, 1, -5, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3/2, 3/2, 7/2, -2, -2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -2, 13, -10, -14, 28, -12, -17, 17, 0, -4, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -18, 6, 35, -27, -17, 21, -1, -4, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -1/2, -2, 0, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 4, -1, -3, 1, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -3, -18, 3, 39, 1, -39, 3, 18, -4, -3, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -1, -2, 1/2, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-2, 1, 4, 2, -4, -4, 1, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-2, -2, 6, 1, -5, 0, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, 1/2, -2, 1/2, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -1, -17, 8, 32, -13, -29, 12, 13, -6, -2, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 0, -4, 0, 1] fdegree=4 descriptions=30 candidates=3 tables12=0
+  R 4408 g=[-1/2, -3/2, 6, -5/2, -2, 1] fdegree=5 descriptions=12 candidates=3 tables12=0
+  R 4408 g=[-1, 3, -3, -1, 1] fdegree=4 descriptions=16 candidates=3 tables12=0
+  R 4408 g=[1, 4, -4, -1, 1] fdegree=4 descriptions=27 candidates=4 tables12=0
+  R 4408 g=[-5/2, -4, 51/2, 43/2, -159/2, -87/2, 219/2, 34, -80, -11/2, 29, -7/2, -4, 1] fdegree=13 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -2, -15, 26, 31, -44, -12, 24, -2, -4, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 1, -3, -1, 1] fdegree=4 descriptions=12 candidates=3 tables12=0
+  R 4408 g=[5, 3, -5, -1, 1] fdegree=4 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[1, 4, 0, -5, 0, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 8, 32, 32, -31, -45, 16, 20, -6, -3, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-5/2, -5, 12, 49/2, -35/2, -61/2, 13, 31/2, -6, -5/2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -4, 6, 5, -11/2, -1, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 2, 3, -16, -17, 16, 12, -7, -2, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[5, 0, -5, 0, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 2, -1, -4, 0, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 4, 18, 14, -26, -25, 18, 13, -7, -2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3/2, 13/2, -12, -13/2, 81/2, -3/2, -43, 15/2, 19, -5, -3, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 8, 5, -6, 13, -14, -12, 16, 0, -4, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 0, -2, -1, 1] fdegree=4 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[3, 2, -4, -1, 1] fdegree=4 descriptions=10 candidates=3 tables12=0
+  R 4408 g=[3, -1, -4, 0, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[3, 3, -2, -2, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[3/2, -1, -3, 25/2, -75/2, -24, 85, 25/2, -141/2, 4, 26, -5, -7/2, 1] fdegree=13 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 4, 27, -4, -29, -8, 14, 10, -6, -2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -4, -22, -24, 8, 23, 3, -8, -1, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, -4, 9, 5, -6, -1, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -3, -5, 1, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[3, 1, -3, -1, 1] fdegree=4 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[1, -2, -9, 9, 2, -4, 1] fdegree=6 descriptions=9 candidates=3 tables12=0
+  R 4408 g=[-1, 1/2, 9/2, -3, -3/2, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 1, -4, 0, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 3, -3, -1, 1] fdegree=4 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[-1, 3, 2, -4, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3/2, -1, 1] fdegree=2 descriptions=11 candidates=3 tables12=0
+  R 4408 g=[2, 0, -4, 0, 1] fdegree=4 descriptions=9 candidates=3 tables12=0
+  R 4408 g=[-1, -2, 9, -2, -3, 1] fdegree=5 descriptions=7 candidates=3 tables12=0
+  R 4408 g=[1, 2, -15, 9, 31, -28, -16, 21, -1, -4, 1] fdegree=10 descriptions=10 candidates=3 tables12=0
+  R 4408 g=[-1, 3, 5, -3, -2, 1] fdegree=5 descriptions=16 candidates=3 tables12=0
+  R 4408 g=[1, -4, -12, -3, 15, 5, -7, -1, 1] fdegree=8 descriptions=10 candidates=3 tables12=0
+  R 4408 g=[-7, 2, 31, 9, -34, -21, 20, 12, -7, -2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -4, 4, 1, -17, 8, 12, -6, -2, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-4, -12, 0, 19, 4, -8, -1, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[7, 12, -2, -7, 0, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -1, -4, 0, 1] fdegree=4 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[1, 2, -3, -6, -14, 21, 38, -42, -16, 25, -2, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 0, -4, 0, 1, 0, 8, 0, -6, 0, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -2, -1, 4, -19, 17, 38, -43, -13, 24, -2, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -3, 9/2, 5, -26, 31/2, 36, -38, -21/2, 22, -3, -7/2, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 0, 11, 0, -15, 0, 13, 0, -6, 0, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 4, -8, -8, 14, -2, -3, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1/2, 0, 1] fdegree=2 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[1, -2, -15, 19, 33, -41, -13, 24, -2, -4, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -8, 12, -1, -7, 7, -2, -2, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-7, 4, 30, -23, -50, 51, 40, -52, -11, 24, -2, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[4, -4, -24, 21, 42, -35, -24, 23, 2, -5, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[7, -4, -18, 9, 12, -6, -2, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -6, 1, 17, -16, -6, 29, -18, -15, 17, 0, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-7, -8, 48, 9, -99, 30, 82, -54, -22, 27, -2, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -2, 5, 4, -5, -1, 1] fdegree=6 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[-4, -4, 12, 19, -10, -29, 6, 18, -5, -3, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[7, -6, -17, 11, 11, -6, -2, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 2, 9, 5, -39, -31, 74, 33, -67, -7, 27, -3, -4, 1] fdegree=13 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 6, -1, -3, -9, -33, 45, 45, -59, -13, 28, -3, -4, 1] fdegree=13 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 4, -16, -31, 57, 59, -63, -46, 33, 16, -9, -2, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-7, 9, 9, -6, -2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 0, 8, 12, -2, -7, 0, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 5, -1, -5, 0, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, -1, 1] fdegree=2 descriptions=12 candidates=3 tables12=0
+  R 4408 g=[9, 16, 6, -8, -6, 1, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1/2, -1/2, 5/2, -1, -2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 1, -9, 4, 10, -5, -2, 1] fdegree=7 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[1, -4, 8, -3, -28, 30, 34, -43, -13, 24, -2, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-5, 6, 6, -6, -1, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-17, 42, 19, -110, 26, 102, -54, -36, 30, 1, -5, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1/2, -1/2, 23/2, -29/2, -47/2, 41, 27/2, -85/2, 5/2, 19, -9/2, -3, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[7, -16, -6, 34, -16, -19, 18, 0, -4, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -2, 1, 0, -2, 1] fdegree=5 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[-3, 5, 4, -5, -1, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-9, 20, 12, -64, 13, 73, -37, -32, 25, 2, -5, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, 1, -21/2, -3/2, 107/2, -32, -163/2, 147/2, 107/2, -131/2, -23/2, 53/2, -5/2, -4, 1] fdegree=14 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -4, 2, 5, -8, 1, 23, -19, -14, 17, 0, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -1, 13, -15, -7, 14, -2, -3, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 5, 7, -13, -9, 13, 5, -6, -1, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, 1, -21/2, -9/2, 64, -73/2, -189/2, 89, 51, -149/2, -9/2, 27, -9/2, -7/2, 1] fdegree=14 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -1, 6, 1, -5, 0, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -4, 2, -5, 17, 11, -23, -15, 13, 11, -6, -2, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 2, -13, -5, 56, -23, -53, 32, 15, -11, -1, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, -3, -3, 2, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-3, 7, 2, -18, 0, 17, 0, -7, 0, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 0, -10, 0, 30, 0, -37, 0, 24, 0, -8, 0, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -4, -4, 24, -12, -27, 42, -12, -23, 19, 0, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 0, -6, 0, 8, 0, 1, 0, -4, 0, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 0, -10, 4, 15, -7, 10, -13, -12, 16, 0, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, 2, -4, -14, 11, 61/2, -10, -35, 10, 17, -6, -5/2, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, 2, -14, -15/2, 32, 13/2, -69/2, 3/2, 35/2, -4, -3, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 4, 4, -27, 6, 43, -28, -20, 22, -1, -4, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[4, -4, -24, 25, 38, -42, -16, 25, -2, -4, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 4, 0, -17, 16, 0, -4, 1] fdegree=7 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[-1, -2, 1] fdegree=2 descriptions=36 candidates=3 tables12=0
+  R 4408 g=[-1, -4, 4, 27, -18, -26, 22, 2, -5, 1] fdegree=9 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[1/2, 0, -3, 0, 1] fdegree=4 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[-1, 2, 7, -4, -2, 1] fdegree=5 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[-1, 0, 8, -4, -2, 1] fdegree=5 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[2, 2, -18, -35/2, 45, 39, -97/2, -71/2, 27, 14, -8, -2, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[4, 4, -20, -19, 18, 12, -7, -2, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 3, -6, -12, 5, 11, -3, -3, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, 2, -18, -35/2, 48, 73/2, -55, -31, 63/2, 23/2, -9, -3/2, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 4, 0, -5, 0, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, -2, -4, 1/2, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 2, -7, -15, 7, 13, -4, -3, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -6, -3, 33, 25, -42, -31, 25, 14, -8, -2, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, 0, -3, 0, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1/2, -1/2, 9/2, -19/2, 1, 19/2, -4, -2, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 0, -4, 0, 9, 0, -6, 0, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3/2, 0, 1] fdegree=2 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[1/2, 0, -3, -3, 15/2, -1/2, -3, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -6, 3, 1, 12, 8, -19, -16, 13, 11, -6, -2, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-7/2, 1, 11/2, -5/2, -2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -2, 3, -15, 9, 33, -29, -16, 21, -1, -4, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-4, 8, -4, -9, 17, -10, -8, 13, -2, -3, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-7, 2, 9, -4, -2, 1] fdegree=5 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[1, -3, 3, 5, -5, -1, 1] fdegree=6 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, -1, 2, 1, -3, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 1, 7, -4, -2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 0, -3, 0, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -1, 8, -4, -2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -3, 9, -2, -3, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -2, 7, -13, 9, 2, -4, 1] fdegree=7 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[1, 0, 1] fdegree=2 descriptions=10 candidates=3 tables12=0
+  R 4408 g=[1, -3, -1, 1] fdegree=3 descriptions=18 candidates=3 tables12=0
+  R 4408 g=[-1, 6, -5, 11, -1, -22, 14, 4, -5, 1] fdegree=9 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[7/2, 3/2, -7/2, -1, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[4, 4, -4, -7, -8, -6, 10, 8, -5, -2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[7, 3, -5, -1, 1] fdegree=4 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[-1, -2, -3, 0, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, 4, 0, 7, 22, -15, -33, 11, 17, -5, -3, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[7/2, 1/2, -4, -1/2, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -4, -4, 9, 5, -6, -1, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[4, 4, -4, -23, -18, 17, 21, -3, -8, 0, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[7, 1, -6, 0, 1] fdegree=4 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[1, 0, -2, -21, -9, 24, 7, -9, -1, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 4, 0, 21, 25, -38, -32, 25, 14, -8, -2, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -2, -21, 27, 82, -93, -112, 136, 62, -96, -8, 32, -4, -4, 1] fdegree=14 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 0, 8, -4, -18, 9, 12, -6, -2, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -2, -13, 15, 30, -29, -20, 21, 2, -5, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-7, 4, 24, -14, -21, 15, 4, -5, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -1, -19/2, 31/2, 38, -99/2, -61, 149/2, 95/2, -64, -23/2, 53/2, -5/2, -4, 1] fdegree=14 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 0, -4, 9, -7, -10, 32, -17, -18, 18, 0, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -2, -11, 19, 20, -37, -2, 19, -4, -3, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -1, -3, 1, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1/2, 0, -2, -1, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 2, 5, 5, -20, -20, 18, 12, -7, -2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 0, 8, 4, -6, -1, 1] fdegree=6 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[5, 5, -4, -2, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1/2, 0, -11, -17/2, 33, 27, -39, -59/2, 47/2, 13, -15/2, -2, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -1, -1, -1, 1] fdegree=4 descriptions=10 candidates=3 tables12=0
+  R 4408 g=[7, 10, -3, -6, 0, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -1, -17/2, 21/2, 21, -25, -23/2, 18, -1/2, -4, 1] fdegree=10 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[1, 0, -2, -1, -7, 8, 2, -4, 1] fdegree=8 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[-1/2, 3/2, 9/2, -7/2, -3/2, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 2, 3, -4, -1, 1] fdegree=5 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[1, -4, 0, 1] fdegree=3 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[-1, -3, 1, 1] fdegree=3 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[1, -6, -5, 10, 5, -6, -1, 1] fdegree=7 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-9, 4, 12, -28, 17, 39, -41, -14, 24, -2, -4, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -2, 9, -2, -19, 9, 12, -6, -2, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 6, 3, -17, -13, 2, 34, 19, -43, -9, 23, -2, -4, 1] fdegree=13 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[7, 8, -42, -30, 82, 31, -74, -6, 30, -4, -4, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -3, -9/2, 55/2, 23, -157/2, -65/2, 201/2, 37/2, -141/2, 1, 51/2, -9/2, -7/2, 1] fdegree=14 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, -5, 2, 10, 0, -6, 0, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 4, -2, -9, 7, 5, 5, -16, -4, 15, -3, -3, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -2, -4, 3, 7, -9/2, -3/2, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -1, -5/2, -1/2, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-17/2, -20, -2, 21, 5, -8, -1, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 4, 8, -1, -6, 0, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 2, 9, 3, -6, -1, 1] fdegree=6 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[-5, -4, 1, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -2, -10, 9/2, 83/2, 21/2, -103/2, -19, 59/2, 19/2, -17/2, -3/2, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-9, -14, 1, 16, 4, -7, -1, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -3, -2, 0, 1] fdegree=4 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[3, 8, -1, -6, 0, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[7, 22, 3, -34, -17, 21, 11, -7, -2, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -3, -1/2, 1] fdegree=3 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[-1, 5, 4, -5, -1, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1/2, -3, -7/2, 31/2, 17/2, -57/2, -1/2, 35/2, -4, -3, 1] fdegree=10 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[3, 1, -4, 0, 1] fdegree=4 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[1/2, 2, 0, -21/2, 0, 25/2, -4, -5/2, 1] fdegree=8 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[1, -6, 1, 3, -7, 9, -1, -3, 1] fdegree=8 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[1, 4, -12, -13, 49, -16, -32, 21, 3, -5, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-2, -5, 6, 18, 2, -8, -1, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 2, -11, -19, 8, 14, -4, -3, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[5, -4, -29, 27, 44, -47, -15, 25, -2, -4, 1] fdegree=10 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, -3, 10, -4, -2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-2, -1, 14, 1, -28, 4, 18, -5, -3, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 2, -9, -10, 21, 25, -30, -19, 25, -2, -4, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -2, 3, -3, -1, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 6, -2, -6, 23, -16, -15, 17, 0, -4, 1] fdegree=10 descriptions=10 candidates=3 tables12=0
+  R 4408 g=[2, 1, -10, -1, 11, -2, -3, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -1, 7, -3, -2, 1] fdegree=5 descriptions=10 candidates=3 tables12=0
+  R 4408 g=[1, -6, 1, 23, -9, -37, 36, 9, -31, 13, 5, -5, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-2, 1, 5, -2, -2, 1] fdegree=5 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[1/2, 2, -8, -19/2, 81/2, -19, -23, 19, 3/2, -9/2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 0, 8, -2, -17, 6, 10, -4, -2, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 0, -14, 11, 32, -31, -15, 21, -1, -4, 1] fdegree=10 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[1, -6, 9, -1, -7, 7, 0, -3, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-2, 1, 6, 0, -5, 0, 1] fdegree=6 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, -6, 7, 40, -55, -3, 28, -7, -3, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 0, -4, 1, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 0, 18, -7, -79, 57, 85, -81, -23, 38, -5, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -2, -4, 25/2, 11, -27, -5/2, 18, -4, -3, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -4, -2, 28, -35, -25, 78, -26, -38, 26, 2, -5, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1/2, 1] fdegree=1 descriptions=14 candidates=3 tables12=0
+  R 4408 g=[-1, 2, 3, -6, 4, -13, 12, 1, -4, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -5/2, 6, -17/2, 5, 3, -4, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -3/2, -1, 1] fdegree=3 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, 2, 1, -4, 0, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 0, -14, 29, 11, -71, 48, 29, -49, 13, 9, -6, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -6, 5, 21, -31, 6, 10, -6, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 0, 6, -17, 13, 1, -4, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -3, -2, 6, -2, -2, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -2, -9, 27, -3, -50, 45, 19, -43, 12, 9, -6, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -4, -2, 20, -15, -7, 13, -6, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 5, 1, -11, 7, 3, -4, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -4, 4, 5, -5, -1, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -3, 21, -10, -22, 17, 3, -5, 1] fdegree=8 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, -3, 1] fdegree=2 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, 2, -3, 5, -26, 20, 34, -45, 5, 14, -7, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 5, -1, -3, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-3, 1, -1, -1, 7, -3, -2, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, -3, -12, 17, 19, -28, -6, 17, -3, -3, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 4, -4, 1, 2, 3, -44, 53, 14, -49, 17, 8, -6, 1] fdegree=13 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, -3, -4, 1, 5, 4, 11, -17, -11, 16, 0, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 0, 6, 1, 0, -23, -15, 55, -1, -42, 16, 8, -6, 1] fdegree=13 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -2, -7, 14, 11, -26, 0, 16, -4, -3, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 7, -15, 10, 0, -3, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 2, 7, -16, 0, 13, -7, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, 1, -13/2, -4, 53/2, -19/2, -23, 17, 2, -9/2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-2, 3, 12, -13, -21, 16, 12, -7, -2, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, -3, -4, 5, -1, -2, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 2, 3, -6, 4, 3, -4, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-2, -1, 12, 0, -23, 4, 15, -4, -3, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, 2, -1, -2, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 0, -4, -1, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -2, -3, 0, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, 1, -5/2, -1, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, 4, -6, 4, -7, -9, 14, 0, -4, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 1, -1, 1, -2, -1, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 0, 0, 0, -6, -5, 10, 1, -4, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 4, 2, -8, 1, 9, -4, -2, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 1, -11, 31, -35, 13, 17, -29, 12, 5, -5, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, -3, -6, 20, -10, -19, 36, -15, -19, 18, 0, -4, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -3, 3, -1, -2, 1] fdegree=5 descriptions=12 candidates=3 tables12=0
+  R 4408 g=[-1, 2, 5, -21, 13, 16, -41, 32, 18, -39, 11, 9, -6, 1] fdegree=13 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 4, -4, 5, -14, 10, 2, -4, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 0, 2, -3, 0, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 0, -2, 11, -11, -5, 12, -6, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -4, 8, -3, 4, -2, -14, 13, 1, -4, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1/2, -2, 1] fdegree=2 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, 5, 2, -2, -4, 0, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-5/2, -1/2, 1] fdegree=2 descriptions=12 candidates=3 tables12=0
+  R 4408 g=[-1/2, -2, -3, -1, 13/2, 1/2, -7/2, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 0, 4, 4, -5, -1, 1] fdegree=6 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 1/2, -3, -1/2, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -4, 0, -1, -3, 8, -1, -3, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -5, 1, 1] fdegree=3 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1/2, 1] fdegree=1 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[1, 5, -1, -3, 1] fdegree=4 descriptions=10 candidates=3 tables12=0
+  R 4408 g=[-1, -1, -1, 1] fdegree=3 descriptions=10 candidates=3 tables12=0
+  R 4408 g=[-1, 4, 8, -31, -7, 58, -20, -32, 21, 3, -5, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, -3, 4, -1, -2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 2, 5, -21, 21, 16, -75, 66, 19, -54, 18, 8, -6, 1] fdegree=13 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 4, 0, -3, -15, 24, -28, 22, 20, -39, 11, 9, -6, 1] fdegree=13 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -1, -1, 1, -6, 2, 7, -3, -2, 1] fdegree=9 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, -6, -3, 53, -39, -83, 111, 3, -62, 24, 7, -6, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -2, -1, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 0, -4, 8, -3, -2, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 5, -4, 1] fdegree=3 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, -5, 1, 5, -4, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, 3, 7, -4, -2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -2, -1, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -3/2, -3/2, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -4, -8, 21, 16, -32, -8, 19, -1, -4, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 1, 1] fdegree=2 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, -2, 5, 4, -5, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -4, -4, 9, 5, -6, -1, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -3, -2, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -3, 1, -10, -5, 13, 0, -4, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 8, -6, -37, 21, 61, -41, -31, 28, 1, -5, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 3, -4, 0, 1, 3, 3, -4, -1, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -2, 7, -1, -21, 16, -9, 31, -10, -30, 20, 3, -5, 1] fdegree=13 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 6, -3, 8, -12, 2, -5, 7, 2, -4, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, 1, 0, -2, -1, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -6, 20, -27/2, -25/2, 31/2, -1, -7/2, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-11/2, 5/2, 15/2, -9/2, -3/2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 2, -5, 6, -2, -2, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 7, -5, -1, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, 5, 13, -20, -10, 18, -1, -4, 1] fdegree=8 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1/2, -5, 13/2, 36, -6, -91/2, 17/2, 41/2, -11/2, -3, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, 1] fdegree=1 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -8, -16, 6, 16, -5, -3, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 10, -21, -28, 28, 13, -11, -1, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-4, -4, 2, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -3, -3, 1, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1/2, -4, 1, 47/2, 7/2, -63/2, -1, 35/2, -5/2, -7/2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[11, 5, -6, -2, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 6, 5, -12, -2, 9, -1, -3, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-11/2, 7/2, 6, -4, -3/2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1/2, -3/2, 1] fdegree=2 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -4, 7, -9/2, -8, 21/2, 0, -7/2, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3/2, 1] fdegree=1 descriptions=8 candidates=3 tables12=0
+  R 4408 g=[3, -11, 15, -9, -8, 13, -2, -3, 1] fdegree=8 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-3, -3, -4, -3, 1, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-3, -6, -8, -6, 10, 8, -5, -2, 1] fdegree=8 descriptions=5 candidates=3 tables12=0
+  R 4408 g=[3, 5, -1, -5, 0, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1/2, -1/2, -4, 4, 5, -4, -3/2, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, 1, -21/2, 5, 25, -37/2, -16, 31/2, 2, -9/2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 1, 6, -5, -1, 1] fdegree=5 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[3, -5, 6, -2, -2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -6, -2, 8, -9, 1, 9, -4, -2, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, -2, 32, -37, -9, 52, -37, -12, 24, -5, -3, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -13, 24, -25, 2, 15, -6, -2, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 1, -2, 0, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-3, 2, 12, -20, 7, 28, -32, -9, 23, -5, -3, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -6, -16, 29, -32, 37, 7, -44, 19, 7, -6, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 1, -6, -1, -1, 4, 6, -4, -2, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, 4, -3, -2, -9, 7, 5, -5, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, -2, 20, 3, -20, -13, 12, 11, -6, -2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -4, -14, 56, -18, -89, 87, 18, -58, 19, 8, -6, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 2, 7, -22, 13, 4, -5, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1/2, 2, 3, -14, 9, 7/2, -9/2, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 16, -7, -12, 16, -37, 34, 21, -43, 12, 9, -6, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[5, -2, -14, 27, -18, -4, 12, -6, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -16, 15, 0, -4, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-2, 1, 1, -2, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 8, -1, 7, -8, -36, 45, 15, -42, 12, 9, -6, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 2, -9, 16, -8, -9, 13, -6, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -1, 1] fdegree=2 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[3, -4, -31, 38, 27, -51, 10, 13, -7, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1/2, -1, 1] fdegree=2 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[5, -1, -45, 66, 4, -51, 21, 7, -6, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -3, 8, -1, -3, 1] fdegree=5 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[-5, 4, 37, -39, -64, 83, 25, -62, 13, 13, -7, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[5, -2, -14, 5, 11, -5, -2, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, 0, -6, 10, -5/2, -5/2, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -5, 4, 5, -5, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -8, 16, -12, 1, 17, -24, 8, 6, -5, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -2, -7, 6, 3, -4, 1] fdegree=6 descriptions=5 candidates=3 tables12=0
+  R 4408 g=[-5, 1, 1] fdegree=2 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -4, 0, 1] fdegree=3 descriptions=10 candidates=3 tables12=0
+  R 4408 g=[5, -2, 0, 2, -5, 6, 0, -3, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1/2, -5, -31/2, 5, 14, -4, -3, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3/2, 1] fdegree=1 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[-1/2, -3, -17/2, 0, 21/2, -1, -7/2, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, 1, 11/2, 3, -5, -1, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -6, -2, 12, -11, -5, 12, -2, -3, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -14, 28, -5, -77, 91, 7, -59, 23, 7, -6, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -6, 10, -14, -27, 54, 3, -43, 16, 8, -6, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 4, 5, -5, -1, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 3, 0, -3, 6, -7, -1, 8, -3, -2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 14, -16, 5, 4, -4, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -10, 2, 9, -6, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 6, 20, -43, 8, 40, -36, 3, 11, -6, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -2, 7, -1, -15, 7, 10, -5, -2, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, 0, -5, -2, -4, 5, 7, -4, -2, 1] fdegree=9 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-3, -8, 11, 5, -14, 7, 3, -4, 1] fdegree=8 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, -1, -2, 0, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-3, 2, 0, -2, 1] fdegree=4 descriptions=5 candidates=3 tables12=0
+  R 4408 g=[-3, 8, -5, -15, 34, -7, -27, 16, 4, -5, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-2, 6, -2, -2, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-5, 10, 32, -72, -27, 123, -46, -45, 32, 1, -5, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 11, -27, 35, 0, -32, 17, 4, -5, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-2, 0, 6, 1, -5, 0, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -11, 17, -22, 16, 10, -27, 12, 5, -5, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 8, -3, -2, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 1, -12, 12, 5, -16, 8, 3, -4, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, 1, 3, -2, -2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[5, 0, -3, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, 0, 0, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, -2, 4, 11, 6, -20, -7, 15, 0, -4, 1] fdegree=10 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 0, -8, 2, 7, -5, 1] fdegree=6 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-3, 1] fdegree=1 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[1, 2, -3, 1, 2, -3, 1] fdegree=6 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, -4, -1, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 4, 4, -5, -1, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, 6, -20, -6, 17, -1, -4, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 0, 13, -2, -2, -12, -2, 14, -3, -3, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-5/2, 9, 9, -93/2, -1, 159/2, -75/2, -71/2, 55/2, 3/2, -5, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3/2, 0, -5/2, -5, -17, 44, -4, -73/2, 18, 11/2, -11/2, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1/2, -1/2, 2, 5/2, -5/2, -3/2, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 4, 19, -20, -11, -6, 37, -5, -31, 17, 4, -5, 1] fdegree=12 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3/2, 5, -2, -2, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, 1/2, -6, 1, 7, -2, -5/2, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -2, 1, 18, 3, -30, 2, 17, -4, -3, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 2, -9, -6, 13, 0, -4, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, 3, 0, -3, -1, 1] fdegree=5 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[5, 2, -6, 0, 1] fdegree=4 descriptions=6 candidates=3 tables12=0
+  R 4408 g=[-3, -6, 10, 17, -8, -21, 4, 13, -3, -3, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 3, 9, 1, -7, 0, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, -10, 18, 0, -17, 11, 2, -4, 1] fdegree=8 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 2, -5, 4, 1, -3, 1] fdegree=6 descriptions=5 candidates=3 tables12=0
+  R 4408 g=[1, 4, -10, -10, 15, 6, -7, -1, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-7, 16, 0, -25, 33, -11, -20, 18, 0, -4, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 0, 5, 0, 2, 0, -4, 0, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-7, 4, 10, -5, 12, -14, -12, 16, 0, -4, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-7, -8, 28, 19, -29, -25, 18, 13, -7, -2, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 2, -19, 7, 43, -27, -27, 23, 2, -5, 1] fdegree=10 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[2, -2, -14, 35/2, 22, -63/2, -8, 39/2, -5/2, -7/2, 1] fdegree=10 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[2, 6, 2, -9/2, -1, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[4, 4, -24, -33, 22, 32, -8, -10, 1, 1] fdegree=9 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 0, -18, -15, 18, 11, -7, -2, 1] fdegree=8 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 0, -14, -23, 9, 25, -1, -9, 0, 1] fdegree=9 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, 6, -3, -2, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, 6, 3, -5, -1, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, 4, 12, -7, -24, 6, 15, -4, -3, 1] fdegree=9 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-7, 16, 2, -24, 22, -2, -18, 14, 1, -4, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, 1, -13/2, 8, -1/2, -3, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-7/2, 8, -3, -2, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 2, -11, 11, 11, -21, 13, -1, -15, 13, 1, -4, 1] fdegree=12 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1/2, -1/2, -3/2, 1] fdegree=3 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[9, -12, -4, 18, 1, -20, 0, 14, -3, -3, 1] fdegree=10 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[17, 16, -12, -8, 2, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[2, 2, -4, -1/2, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-4, 8, 0, -3, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[4, -4, -12, 3, 16, -3, -16, 11, 2, -4, 1] fdegree=10 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, 0, -6, -5, 14, -1, -14, 10, 2, -4, 1] fdegree=10 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, -4, 4, 21, -11, -22, 15, 4, -5, 1] fdegree=9 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-3, 0, -1, 0, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[7, -2, -3, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[7, -4, -2, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-7, 6, 1, -3, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 1, 8, 4, 2, 1, -4, -1, 1] fdegree=8 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1/2, 1/2, -2, 1] fdegree=3 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, -2, -5, -7, 17, 6, -22, 8, 6, -5, 1] fdegree=10 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, -4, -8, -9, -5, 6, 12, 2, -6, -1, 1] fdegree=10 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, 4, 4, -5, -1, 1] fdegree=5 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-1, 3, -5, 0, 1] fdegree=4 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[1, -6, 5, -1, -10, 11, 1, -4, 1] fdegree=8 descriptions=4 candidates=3 tables12=0
+  R 4408 g=[-7, -10, -1, 0, 6, 6, -4, -2, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -1, -11/2, 5, 3, -4, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-7, 4, 4, -4, 1] fdegree=4 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -2, 3, 0, -2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-7, -22, -7, 20, 15, -4, -7, 0, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, -6, -1, 0, 1, 8, -4, -2, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-7, -8, 22, 0, -20, 12, 2, -4, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, -2, 3, -1, -1, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-5, 4, 37, -47, -56, 101, -3, -57, 23, 7, -6, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -6, 10, -6, -43, 60, 9, -48, 17, 8, -6, 1] fdegree=11 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-5, 2, 36, 10, -44, -5, 22, -2, -4, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, 8, 17, 3, -29, -5, 18, -1, -4, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 4, 5, -23, 44, -23, -21, 22, -1, -4, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3/2, 0, 19/2, -33/2, 20, -7, -17, 31/2, 1/2, -4, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 5, -4, -5, 1, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 0, 12, 12, -7, -7, 1, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1, 0, -20, -16, 25, 8, -9, -1, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-1, 2, 11, -12, -5, 12, -6, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, -1, 4, -2, -2, 1] fdegree=5 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3/2, -8, -3/2, -1, 5, 13/2, -4, -2, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[5, -2, -2, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[5/2, -10, 15/2, 9/2, -13, 8, 5/2, -4, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[2, -1, 0, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, 4, 3, -2, 8, -10, -9, 12, 1, -4, 1] fdegree=10 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3/2, -5, -5, -2, 7, 6, -4, -2, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[1/2, -3, 3/2, 2, -7, 5, 3, -4, 1] fdegree=8 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, -6, 8, 6, -6, -1, 1] fdegree=6 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[-3, -4, 1, 1] fdegree=3 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, 6, -14, -7, 14, 0, -4, 1] fdegree=7 descriptions=2 candidates=3 tables12=0
+  R 4408 g=[3, 4, -13, 9, 14, -24, 4, 10, -6, 1] fdegree=9 descriptions=2 candidates=3 tables12=0
+4516 q=6 generic_count=2 descriptions=2195 roots=651 to_search=227 degree_sum=1291
+  R 4516 g=[1, 0, 4, -4, -5, 1, 1] fdegree=6 descriptions=11 candidates=2 tables12=0
+  R 4516 g=[-1, 3, 6, -4, -5, 1, 1] fdegree=6 descriptions=11 candidates=7 tables12=21 ext(colors,candidates)=7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345013242143510366442506603245606311536060563012555552413442214
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345013262143510362442506603245606301536061563016555552414441223
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345013262143510364442506601245606331536062563010555552412443210
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345013462143510362442506633245606101536001563026555552434421120
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345013462143510364442506631245606131536002563020555552432423116
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345013662143510324442506631245606031536012563060555552442413214
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345012462143510662442506033245603101536601563126555552134421430
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345012462143510664442506031245603131536602563120555552132423406
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345012662143510624442506031245603031536612563160555552142413304
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345014662143510624442506331245601031536012563260555552342213064
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345032462143513662442506033245663101530601560126555554134212430
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345032462143513664442506031245663131530602560120555554132211406
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345032662143513624442506031245663031530612560160555554142221304
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345034662143513624442506331245661031530012560260555554342121064
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345024662143516624442500331245631031536012561260555551342430064
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345132462143503662442566033245063101560601530126555554421212430
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345132462143503664442566031245063131560602530120555554423211406
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345132662143503624442566031245063031560612530160555554413221304
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345134662143503624442566331245061031560012530260555554213121064
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345124662143506624442560331245031031566012531260555554213430064
+  T 4516 g=[-1, 3, 6, -4, -5, 1, 1] words_by_id=012345324662143536624442560331245631031506012501260555552121430064
+  R 4516 g=[1, -3, -3, 1, 1] fdegree=4 descriptions=14 candidates=2 tables12=0
+  R 4516 g=[-3, -10, -2, 9, 6, 1] fdegree=5 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[1, -5, -1, 3, 1] fdegree=4 descriptions=17 candidates=2 tables12=0
+  R 4516 g=[1, -2, -1, 1] fdegree=3 descriptions=11 candidates=2 tables12=0
+  R 4516 g=[-1, 2, 1] fdegree=2 descriptions=47 candidates=2 tables12=0
+  R 4516 g=[-1/2, 1, 1] fdegree=2 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[1, 3, -3, -4, 1, 1] fdegree=5 descriptions=42 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 4516 g=[1, 3, -3, -4, 1, 1] words_by_id=012345012342143541320442510033245303011523010503102555552143442241
+  R 4516 g=[-3, 8, 5, -10, -5, 2, 1] fdegree=6 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[1, -1, -4, 0, 1] fdegree=4 descriptions=29 candidates=2 tables12=0
+  R 4516 g=[1, -3, -1, 1] fdegree=3 descriptions=23 candidates=2 tables12=0
+  R 4516 g=[-3, -16, -15, 0, 4, 1] fdegree=5 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[1, 2, -7, -22, -13, 4, 5, 1] fdegree=7 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[-3, -1, 1] fdegree=2 descriptions=39 candidates=2 tables12=0
+  R 4516 g=[-3/2, -5, -2, 2, 1] fdegree=4 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[-3, -8, -3, 2, 1] fdegree=4 descriptions=14 candidates=2 tables12=0
+  R 4516 g=[7, 12, -2, -7, 0, 1] fdegree=5 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[3, -1, -4, 0, 1] fdegree=4 descriptions=21 candidates=2 tables12=0
+  R 4516 g=[-3, -4, 1, 1] fdegree=3 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[-3/2, 1, 1] fdegree=2 descriptions=18 candidates=2 tables12=0
+  R 4516 g=[-3, -14, -16, -5, 4, 4, 1] fdegree=6 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[-1, -4, 0, 1] fdegree=3 descriptions=45 candidates=2 tables12=0
+  R 4516 g=[1, 4, -4, -5, 1, 1] fdegree=5 descriptions=8 candidates=2 tables12=0
+  R 4516 g=[5, -2, -6, 0, 1] fdegree=4 descriptions=8 candidates=2 tables12=0
+  R 4516 g=[-2, -1, 1, 2, 1] fdegree=4 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[1, 8, 8, -6, -6, 1, 1] fdegree=6 descriptions=17 candidates=4 tables12=0
+  R 4516 g=[-3, -5, -3, 1, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 4516 g=[-1, 3, -3, -1, 1] fdegree=4 descriptions=10 candidates=2 tables12=0
+  R 4516 g=[1, 2, -1, -4, 0, 1] fdegree=5 descriptions=8 candidates=2 tables12=0
+  R 4516 g=[1, -1, 1, 1] fdegree=3 descriptions=16 candidates=2 tables12=0
+  R 4516 g=[1, 5, -4, -5, 1, 1] fdegree=5 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[1/2, -1, 11/2, -3, -5, 1, 1] fdegree=6 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[1/2, 0, -6, -10, -5/2, 5/2, 1] fdegree=6 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[1, -4, 0, 1] fdegree=3 descriptions=41 candidates=3 tables12=0
+  R 4516 g=[5, 4, -5, -1, 1] fdegree=4 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[-3/2, 1] fdegree=1 descriptions=8 candidates=2 tables12=0
+  R 4516 g=[-1, -3, 1, 1] fdegree=3 descriptions=18 candidates=2 tables12=0
+  R 4516 g=[1, 7, 4, -6, -1, 1] fdegree=5 descriptions=8 candidates=2 tables12=0
+  R 4516 g=[1, -9, 12, 6, -7, -1, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1/2, -2, -1, 2, 1] fdegree=4 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[-1/2, -3, 1/2, 1] fdegree=3 descriptions=8 candidates=2 tables12=0
+  R 4516 g=[-1, -3, -3, 1, 1] fdegree=4 descriptions=14 candidates=2 tables12=0
+  R 4516 g=[3, 8, 3, -6, -1, 1] fdegree=5 descriptions=8 candidates=2 tables12=0
+  R 4516 g=[1/2, -1, -5/2, 1, 1] fdegree=4 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[1, 1, 1] fdegree=2 descriptions=8 candidates=2 tables12=0
+  R 4516 g=[-3, 1, 1] fdegree=2 descriptions=16 candidates=2 tables12=0
+  R 4516 g=[-3, -5, 1, 1] fdegree=3 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[-7, 12, 2, -7, 0, 1] fdegree=5 descriptions=8 candidates=2 tables12=0
+  R 4516 g=[-3, 8, -3, -6, 1, 1] fdegree=5 descriptions=8 candidates=2 tables12=0
+  R 4516 g=[-3, 0, 9, 0, -6, 0, 1] fdegree=6 descriptions=29 candidates=4 tables12=0
+  R 4516 g=[3, 4, -5, -5, 1, 1] fdegree=5 descriptions=6 candidates=2 tables12=0
+  R 4516 g=[1, 0, -16, 0, 20, 0, -8, 0, 1] fdegree=8 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[-1, 1, -4, -4, 1, 1] fdegree=5 descriptions=8 candidates=2 tables12=0
+  R 4516 g=[-1, 8, 0, -6, 0, 1] fdegree=5 descriptions=6 candidates=2 tables12=0
+  R 4516 g=[1, -9, 4, 18, -1, -8, 0, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, 0, -2, -3, 0, 1] fdegree=5 descriptions=10 candidates=2 tables12=0
+  R 4516 g=[3, -4, -5, 1, 1] fdegree=4 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[3/2, 13/2, -1/2, -11/2, 0, 1] fdegree=5 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[3, 5, -1, -5, 0, 1] fdegree=5 descriptions=13 candidates=2 tables12=0
+  R 4516 g=[1, 8, 0, -6, 0, 1] fdegree=5 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[5, 8, -5, -6, 1, 1] fdegree=5 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[1, 4, 0, 1, -3, -8, -1, 3, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-1, 2, -3, -4, 1, 1] fdegree=5 descriptions=9 candidates=2 tables12=0
+  R 4516 g=[-1/2, 3/2, 1] fdegree=2 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[3/2, 1] fdegree=1 descriptions=13 candidates=2 tables12=0
+  R 4516 g=[1, 3, 1] fdegree=2 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[7, 3, -5, -1, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-1, -8, -4, 2, 1] fdegree=4 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[-1, -1, 1, -4, -4, 1, 1] fdegree=6 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[1, -2, -3, -1, 2, 3, 1] fdegree=6 descriptions=8 candidates=2 tables12=0
+  R 4516 g=[-1, 4, -4, -5, 1, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-1, -2, 1] fdegree=2 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[1, -4, 8, 1, -6, 0, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[3, -8, 3, 18, -1, -8, 0, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, 0, -8, -4, 2, 1] fdegree=5 descriptions=9 candidates=2 tables12=0
+  R 4516 g=[1, -5, 12, 5, -7, -1, 1] fdegree=6 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[1, 4, 0, -5, 0, 1] fdegree=5 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-1, 5, 4, -5, -1, 1] fdegree=5 descriptions=11 candidates=2 tables12=0
+  R 4516 g=[1, 4, -4, -1, 1] fdegree=4 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[1, 1, -4, 0, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-3, 10, 18, 0, -17, -11, 2, 4, 1] fdegree=8 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[1, -2, -5, -4, 1, 3, 1] fdegree=6 descriptions=9 candidates=2 tables12=0
+  R 4516 g=[-1, 3, 21, 10, -22, -17, 3, 5, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-1, -7, -5, 1, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-1/2, 1/2, 6, 1, -7, -2, 5/2, 1] fdegree=7 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[3/2, -29/2, 2, 18, -5/2, -15/2, 1/2, 1] fdegree=7 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1, 2, 9, -6, -13, 0, 4, 1] fdegree=7 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-1, 1, -32, 12, 32, -7, -10, 1, 1] fdegree=8 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-1, -3, 9, -1, -7, 0, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[3, 7, -4, -6, 1, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[2, -3, -26, -4, 27, 5, -9, -1, 1] fdegree=8 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-2, -13, -14, 60, 19, -94, -20, 52, 8, -12, -1, 1] fdegree=11 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[3, 8, -1, -6, 0, 1] fdegree=5 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-1, -5, 13, 20, -10, -18, -1, 4, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-3, -4, 31, 38, -27, -51, -10, 13, 7, 1] fdegree=9 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-1, -5, -1, 3, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-3, -28, 83, 47, -164, -54, 112, 35, -31, -10, 3, 1] fdegree=11 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[5, 2, -14, -27, -18, 4, 12, 6, 1] fdegree=8 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[9, -28, -12, 27, 3, -9, 0, 1] fdegree=7 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1/2, 2, -3, -14, -9, 7/2, 9/2, 1] fdegree=7 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-1, -3/2, 1, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-1/2, 3/2, 17/2, -4, -6, 1, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-1, -5, -1, 5, 4, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, -2, -9, -16, -8, 9, 13, 6, 1] fdegree=8 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-3, -20, 7, 13, -5, -2, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-6, -7, 8, 5, -5, -1, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[2, 5, 2, -6, -4, 1, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-3, -6, 20, 43, 8, -40, -36, -3, 11, 6, 1] fdegree=10 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-7, -18, 23, 21, -13, -8, 2, 1] fdegree=7 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-3, 8, 11, -5, -14, -7, 3, 4, 1] fdegree=8 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[5, 0, -5, 0, 1] fdegree=4 descriptions=13 candidates=2 tables12=0
+  R 4516 g=[-3, -2, 0, 2, 1] fdegree=4 descriptions=9 candidates=2 tables12=0
+  R 4516 g=[7, -4, -2, 1] fdegree=3 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[-6, -7, 44, 33, -70, -80, 23, 66, 14, -20, -8, 2, 1] fdegree=12 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-3, -23/2, 2, 45/2, 12, -9, -7, 1, 1] fdegree=8 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-1, -3, -4, 1, 1] fdegree=4 descriptions=10 candidates=2 tables12=0
+  R 4516 g=[2, 5, -2, -2, 1] fdegree=4 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1/2, -5, 31/2, 5, -14, -4, 3, 1] fdegree=7 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1/2, -3, 17/2, 0, -21/2, -1, 7/2, 1] fdegree=7 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[9/2, -24, 57, -36, -77/2, 77/2, 8, -11, -1/2, 1] fdegree=9 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1, 8, 16, 12, 1, -17, -24, -8, 6, 5, 1] fdegree=10 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1/2, 1] fdegree=1 descriptions=16 candidates=2 tables12=0
+  R 4516 g=[-1, -5, -4, 5, 5, 1] fdegree=5 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[9, 18, -29, -48, 39, 35, -16, -10, 2, 1] fdegree=9 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[5, 2, 0, -2, -5, -6, 0, 3, 1] fdegree=8 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-5, -1, 1] fdegree=2 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-5/2, 1/2, 1] fdegree=2 descriptions=13 candidates=2 tables12=0
+  R 4516 g=[29/2, -30, 13/2, 31/2, -13/2, -2, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1, 2, -7, -6, 3, 4, 1] fdegree=6 descriptions=9 candidates=2 tables12=0
+  R 4516 g=[-1, 1, -1, 1, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, -5, -1, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-1/2, 1] fdegree=1 descriptions=9 candidates=2 tables12=0
+  R 4516 g=[-3, 8, -3, -2, 1] fdegree=4 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[2, 13, 2, -16, -4, -25, -19, 31, 25, -10, -9, 1, 1] fdegree=12 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-2, 3, 6, -28, -26, 27, 14, -9, -2, 1] fdegree=9 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-5/2, -7/2, 1/2, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-2, 3, 6, -4, -2, 1] fdegree=5 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-1, -4, 1, 1] fdegree=3 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-3, 6, 20, -6, -17, -1, 4, 1] fdegree=7 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[3, 9, -53, 10, 41, -7, -11, 1, 1] fdegree=8 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-1, 1, 12, 12, -5, -16, -8, 3, 4, 1] fdegree=9 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1, 5, 4, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-3/2, 2, 23/2, -5/2, -13/2, 1/2, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-2, 0, 0, 1] fdegree=3 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-5, 0, 3, 1] fdegree=3 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[9, -5, -2, 1] fdegree=3 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[3, 1] fdegree=1 descriptions=11 candidates=2 tables12=0
+  R 4516 g=[1, 0, -8, -2, 7, 5, 1] fdegree=6 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[3, -1, -20, -16, 13, 28, 10, -10, -7, 1, 1] fdegree=10 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-3/2, -2, -1/2, 1] fdegree=3 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-6, 1, 28, 11, -14, -7, 2, 1] fdegree=7 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[2, 5, -22, -42, 34, 66, 1, -26, -6, 3, 1] fdegree=10 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1, 10, -35, -47, 33, 39, -10, -11, 1, 1] fdegree=9 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-7, 4, 122, 51, -186, -89, 103, 51, -24, -12, 2, 1] fdegree=11 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-3, 7, 9, -6, -6, 1, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-1, 7, 1, -6, 0, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-3, 18, 74, 43, -94, -120, 15, 83, 21, -22, -9, 2, 1] fdegree=12 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-9, -35, -86, -75, 26, 89, 51, -13, -25, -5, 3, 1] fdegree=11 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-9/2, -7/2, 1, 1] fdegree=3 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[29, 12, -75, -75, 45, 82, 5, -28, -7, 3, 1] fdegree=10 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-5, 0, 13, 0, -7, 0, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[3, -7, -45, -42, 19, 67, 46, -10, -24, -5, 3, 1] fdegree=11 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-3/2, -11, 7, 61/2, 21/2, -13, -7, 3/2, 1] fdegree=8 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-7, -4, 2, 1] fdegree=3 descriptions=14 candidates=2 tables12=0
+  R 4516 g=[9, 0, -38, -36, 45, 65, -1, -26, -6, 3, 1] fdegree=10 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-3, -4, -3, 1, 1] fdegree=4 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[3/2, -7/2, -1/2, 1] fdegree=3 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[5, -4, -5, 1, 1] fdegree=4 descriptions=7 candidates=2 tables12=0
+  R 4516 g=[-3, 1] fdegree=1 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-3, 16, -15, -12, 20, 2, -8, 0, 1] fdegree=8 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1, 0, -8, 12, 2, -7, 0, 1] fdegree=7 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[3, -4, -1, 1] fdegree=3 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1, 12, -16, -11, 20, 2, -8, 0, 1] fdegree=8 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-3, 8, 1, -6, 0, 1] fdegree=5 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[5, -4, -9, 13, 2, -7, 0, 1] fdegree=7 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-3, 12, -11, -11, 19, 2, -8, 0, 1] fdegree=8 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-3, -4, 13, 1, -7, 0, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[-7, 8, 6, -6, -1, 1] fdegree=5 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1, -4, -4, 13, 1, -7, 0, 1] fdegree=7 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1, 6, 1, -3, -7, -9, -1, 3, 1] fdegree=8 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1, 2, -9, -9, 2, 4, 1] fdegree=6 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[7, 5, -6, -5, 1, 1] fdegree=5 descriptions=3 candidates=2 tables12=0
+  R 4516 g=[1, 0, 0, 0, -4, 0, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, 2, -1, 4, 0, -5, 0, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-1, -3, -4, -3, 1, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, 0, 2, 5, -1, -5, 0, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-1, -1, -3, 0, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, 0, 4, 0, -5, 0, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-1, 0, -2, -1, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-1, 0, -3, 0, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, -2, -1, 5, 0, -5, 0, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, -2, -1, -3, 0, 1] fdegree=5 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, -2, -3, 0, 1] fdegree=4 descriptions=6 candidates=2 tables12=0
+  R 4516 g=[1, -2, 1, 0, -4, 0, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, 12, 4, -11, -5, 2, 1] fdegree=6 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[5, 4, -9, -5, 2, 1] fdegree=5 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[1, 8, 4, -10, -5, 2, 1] fdegree=6 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[1, -8, -4, 2, 1] fdegree=4 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[5, 0, -9, -4, 2, 1] fdegree=5 descriptions=5 candidates=2 tables12=0
+  R 4516 g=[-3, 12, 9, -11, -6, 2, 1] fdegree=6 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[7, 0, -6, 0, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-6, 13, 12, -16, -30, 7, 27, -1, -9, 0, 1] fdegree=10 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[5/2, 10, 15/2, -9/2, -13, -8, 5/2, 4, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1/2, 3, 3/2, -2, -7, -5, 3, 4, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, 9/2, 3, -11/2, -49/2, 3, 26, -1/2, -9, 0, 1] fdegree=10 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-2, -1, 0, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[3, -5, -12, -3, 15, 5, -7, -1, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, -10, -31, -2, 28, 5, -9, -1, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[9, 58, 31, -67, -68, 25, 43, -3, -11, 0, 1] fdegree=10 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-3, 6, 14, -7, -14, 0, 4, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, 1/2, -3, -1/2, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, -7/2, -9, 9/2, 33/2, -1, -15/2, 0, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[3, 21, -41, -97, 18, 91, 14, -29, -8, 3, 1] fdegree=10 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-3, 4, 13, 9, -14, -24, -4, 10, 6, 1] fdegree=9 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, 2, -11, -12, 5, 12, 6, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-6, 5, 0, -2, 1] fdegree=4 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-7, 12, 38, 5, -85, -38, 67, 33, -20, -10, 2, 1] fdegree=11 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[5, 0, -41, -4, 50, 17, -18, -8, 2, 1] fdegree=9 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-5, -2, 2, 1] fdegree=3 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[2, 1, -22, 3, 22, -1, -8, 0, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[29, 24, -63, -26, 42, 9, -11, -1, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[9, 0, -38, 4, 33, -1, -10, 0, 1] fdegree=8 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[3, 5, -13, -41, 19, 66, 8, -26, -7, 3, 1] fdegree=10 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-3, 14, 42, 8, -22, -7, 3, 1] fdegree=7 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[-9/2, 1/2, 1] fdegree=2 descriptions=4 candidates=2 tables12=0
+  R 4516 g=[1, -2, -23, 12, 42, 9, -17, -7, 2, 1] fdegree=9 descriptions=4 candidates=2 tables12=0

@@ -1,0 +1,19 @@
+  T 17 0 type3 h=[-1/8, 1/2, 1] words_by_id=000011111223100130414011034041121453651243556100201020101100615513 final(colors,cand10,cand7,subsets4,cand6,pairs)=(7, 0, 0, 0, 0, 0)
+  T 17 0 type3 h=[655847/8, 1369/2, 1] words_by_id=000011111223100130414011034041121453651243556100201020101100615513 final(colors,cand10,cand7,subsets4,cand6,pairs)=(7, 0, 0, 0, 0, 0)
+  T 17 0 type3 h=[655847/8, 1369/2, 1] words_by_id=000011111223100130414011034041121453651243556100201020101100615513 final(colors,cand10,cand7,subsets4,cand6,pairs)=(7, 0, 0, 0, 0, 0)
+  T 17 0 type3 h=[655847/8, 1369/2, 1] words_by_id=000011111223100130414011034041121453651243556100201020101100615513 final(colors,cand10,cand7,subsets4,cand6,pairs)=(7, 0, 0, 0, 0, 0)
+  T 17 0 type3 h=[655847/8, 1369/2, 1] words_by_id=000011111223100130414011034041121453651243556100201020101100615513 final(colors,cand10,cand7,subsets4,cand6,pairs)=(7, 0, 0, 0, 0, 0)
+17 comp=0 q=4 fdegree=2 real=1 type1=7 (old_only=1) type2=0 subsets5_old_field=1 axes=4 quadratic_equations=112 points_type3=29 tables12_with_type3=5
+  T 17 0 type12 f=[81972, 684, 1] words_by_id=000011112123100130144011034401121456351243556100021021001010165531 final(colors,cand10,cand7,subsets4,cand6,pairs)=(7, 0, 0, 0, 0, 0)
+363 comp=0 q=4 fdegree=2 real=1 type1=1 (old_only=1) type2=0 subsets5_old_field=0 axes=8 quadratic_equations=224 points_type3=136 tables12_with_type3=0
+758 comp=0 q=3 fdegree=3 real=1 any_deletion_keeps_3_colors=True points_old_only=0 points_at_budget_4=1
+761 comp=0 q=4 fdegree=3 real=1 type1=3 (old_only=2) type2=0 subsets5_old_field=0 axes=9 quadratic_equations=252 points_type3=74 tables12_with_type3=0
+880 comp=0 q=4 fdegree=3 real=1 type1=3 (old_only=2) type2=0 subsets5_old_field=0 axes=9 quadratic_equations=252 points_type3=76 tables12_with_type3=0
+1874 comp=0 q=4 fdegree=3 real=1 type1=4 (old_only=1) type2=0 subsets5_old_field=0 axes=7 quadratic_equations=196 points_type3=29 tables12_with_type3=0
+  T 3701 0 type3 h=[-1/8, -1/2, 1] words_by_id=012320313232123033132023342556323452652324342323424222112233605502 final(colors,cand10,cand7,subsets4,cand6,pairs)=(7, 0, 0, 0, 0, 0)
+  T 3701 0 type3 h=[-1/8, -1/2, 1] words_by_id=012320313232123033132023342556323452652324342323424222112233605502 final(colors,cand10,cand7,subsets4,cand6,pairs)=(7, 0, 0, 0, 0, 0)
+  T 3701 0 type3 h=[245199/8, 759/2, 1] words_by_id=012320313232123033132023342556323452652324342323424222112233605502 final(colors,cand10,cand7,subsets4,cand6,pairs)=(7, 0, 0, 0, 0, 0)
+  T 3701 0 type3 h=[245199/8, 759/2, 1] words_by_id=012320313232123033132023342556323452652324342323424222112233605502 final(colors,cand10,cand7,subsets4,cand6,pairs)=(7, 0, 0, 0, 0, 0)
+  T 3701 0 type3 h=[-1/8, -1/2, 1] words_by_id=012320313232123033132023342556323452652324342323424222112233605502 final(colors,cand10,cand7,subsets4,cand6,pairs)=(7, 0, 0, 0, 0, 0)
+3701 comp=0 q=4 fdegree=2 real=1 type1=17 (old_only=0) type2=0 subsets5_old_field=1 axes=2 quadratic_equations=56 points_type3=38 tables12_with_type3=5
+  T 3701 0 type12 f=[30808, 380, 1] words_by_id=012320133322123031233023324564323424652363226336622221215420024323 final(colors,cand10,cand7,subsets4,cand6,pairs)=(7, 0, 0, 0, 0, 0)

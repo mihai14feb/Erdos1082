@@ -1,0 +1,17 @@
+149 q=6 b=2 generic_count=13 generic_subsets=0 descriptions=7595 roots=1034 roots_with_enough_points=1033 max_points=23 components_with_tables=0 table_list=0 sec=34
+551 q=6 b=2 generic_count=7 generic_subsets=0 descriptions=7595 roots=979 roots_with_enough_points=971 max_points=13 components_with_tables=0 table_list=0 sec=11
+738 q=6 b=2 generic_count=9 generic_subsets=0 descriptions=7595 roots=1003 roots_with_enough_points=999 max_points=17 components_with_tables=0 table_list=0 sec=33
+917 q=6 b=2 generic_count=5 generic_subsets=None descriptions=7595 roots=1087 roots_with_enough_points=14 max_points=11 components_with_tables=0 table_list=0 sec=7
+982 q=6 b=2 generic_count=0 generic_subsets=None descriptions=7595 roots=977 roots_with_enough_points=0 max_points=6 components_with_tables=0 table_list=0 sec=3
+1308 q=6 b=2 generic_count=12 generic_subsets=0 descriptions=7595 roots=945 roots_with_enough_points=945 max_points=24 components_with_tables=0 table_list=0 sec=38
+1641 q=6 b=2 generic_count=6 generic_subsets=None descriptions=7595 roots=718 roots_with_enough_points=28 max_points=13 components_with_tables=0 table_list=0 sec=7
+2210 q=6 b=2 generic_count=10 generic_subsets=0 descriptions=7595 roots=908 roots_with_enough_points=905 max_points=14 components_with_tables=0 table_list=0 sec=24
+2928 q=6 b=2 generic_count=11 generic_subsets=0 descriptions=7595 roots=1016 roots_with_enough_points=1016 max_points=23 components_with_tables=0 table_list=0 sec=24
+3133 q=6 b=2 generic_count=12 generic_subsets=0 descriptions=7595 roots=902 roots_with_enough_points=899 max_points=18 components_with_tables=0 table_list=0 sec=34
+4408 q=6 b=2 generic_count=5 generic_subsets=None descriptions=7595 roots=839 roots_with_enough_points=115 max_points=12 components_with_tables=5 table_list=194 sec=83
+  R 4408 elem_key=x^4+x^3+(-4)*x^2+(-4)*x+1 fdegree=4 point_list=9 table_list=36 ext(colors,candidates)=8:2,8:2,8:2,8:2,8:2,8:2,7:2,7:2,7:2,7:2,8:2,8:2,8:2,8:2,7:2,8:2,8:2,8:2,8:2,7:2,8:2,8:2,8:2,8:2,8:2,7:2,8:2,8:2,8:2,8:2,8:2,8:2,7:2,8:2,8:2,8:2
+  R 4408 elem_key=x^3+x^2+(-2)*x+(-1) fdegree=3 point_list=9 table_list=1 ext(colors,candidates)=7:0
+  R 4408 elem_key=x^6+(-1)*x^5+(-5)*x^4+4*x^3+6*x^2+(-3)*x+(-1) fdegree=6 point_list=7 table_list=1 ext(colors,candidates)=7:0
+  R 4408 elem_key=x^4+(-4)*x^2+2 fdegree=4 point_list=11 table_list=36 ext(colors,candidates)=8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2,8:2
+  R 4408 elem_key=x^8+(-1)*x^7+(-7)*x^6+6*x^5+15*x^4+(-10)*x^3+(-10)*x^2+4*x+1 fdegree=8 point_list=11 table_list=120 ext(colors,candidates)=8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4,8:4
+417 q=6 b=2 generic_count=3 generic_subsets=None descriptions=7595 roots=1076 roots_with_enough_points=7 max_points=11 components_with_tables=0 table_list=0 sec=14

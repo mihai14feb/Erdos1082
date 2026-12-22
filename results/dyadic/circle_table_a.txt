@@ -1,0 +1,13 @@
+u= 8: A,B,C = (3, 2, 1)  Zhou's note: (3, 2, 1)  same   conditions (2B+C<=J, 2J+1-2B>u/2, 2B+A<=J): (False, True, False)
+u= 9: A,B,C = (2, 2, 1)  Zhou's note: (2, 2, 1)  same   conditions (2B+C<=J, 2J+1-2B>u/2, 2B+A<=J): (False, True, False)
+u=10: A,B,C = (3, 2, 1)  Zhou's note: (3, 2, 1)  same   conditions (2B+C<=J, 2J+1-2B>u/2, 2B+A<=J): (True, True, False)
+u=11: A,B,C = (2, 1, 1)  Zhou's note: (2, 1, 1)  same   conditions (2B+C<=J, 2J+1-2B>u/2, 2B+A<=J): (True, True, True)
+u=12: A,B,C = (4, 3, 2)  Zhou's note: (4, 3, 2)  same   conditions (2B+C<=J, 2J+1-2B>u/2, 2B+A<=J): (False, True, False)
+u=13: A,B,C = (2, 1, 1)  Zhou's note: (2, 1, 1)  same   conditions (2B+C<=J, 2J+1-2B>u/2, 2B+A<=J): (True, True, True)
+u=14: A,B,C = (3, 2, 1)  Zhou's note: (3, 2, 1)  same   conditions (2B+C<=J, 2J+1-2B>u/2, 2B+A<=J): (True, True, True)
+u=15: A,B,C = (2, 2, 1)  Zhou's note: (2, 2, 1)  same   conditions (2B+C<=J, 2J+1-2B>u/2, 2B+A<=J): (True, True, True)
+u=16: A,B,C = (3, 2, 1)  Zhou's note: (3, 2, 1)  same   conditions (2B+C<=J, 2J+1-2B>u/2, 2B+A<=J): (True, True, True)
+u=17: A,B,C = (2, 1, 1)  Zhou's note: (2, 1, 1)  same   conditions (2B+C<=J, 2J+1-2B>u/2, 2B+A<=J): (True, True, True)
+u=18: A,B,C = (4, 3, 2)  Zhou's note: (4, 3, 2)  same   conditions (2B+C<=J, 2J+1-2B>u/2, 2B+A<=J): (True, True, False)
+u=19: A,B,C = (2, 1, 1)  Zhou's note: (2, 1, 1)  same   conditions (2B+C<=J, 2J+1-2B>u/2, 2B+A<=J): (True, True, True)
+TABLE CONFIRMED

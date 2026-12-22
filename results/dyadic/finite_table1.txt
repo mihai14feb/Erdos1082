@@ -1,0 +1,10 @@
+closed_mode n=7 s=5 K=8 +extra: table_list=624 unresolved_count=624
+closed_mode n=8 s=5 K=8 +extra: table_list=7793 unresolved_count=6393
+closed_mode n=9 s=4 K=8 +extra: table_list=2 unresolved_count=2
+closed_mode n=10 s=4 K=8 +extra: table_list=565 unresolved_count=2
+closed_mode n=9 s=5 K=9 +extra: table_list=80 unresolved_count=80
+closed_mode n=10 s=5 K=9 +extra: table_list=3122 unresolved_count=88
+closed_mode n=11 s=4 K=9 +extra: table_list=0 unresolved_count=0
+closed_mode n=12 s=4 K=9 +extra: table_list=304 unresolved_count=3
+closed_mode n=13 s=4 K=10: table_list=70 unresolved_count=0
+closed_mode n=14 s=4 K=10: table_list=12061 unresolved_count=72

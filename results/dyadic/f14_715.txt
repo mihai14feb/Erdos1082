@@ -1,0 +1,2 @@
+715 q=6 b=2 generic_count=8 generic_subsets=0 descriptions=7595 roots=1348 roots_with_enough_points=1345 max_points=13 components_with_tables=1 table_list=1 sec=82
+  R 715 elem_key=x+1 fdegree=3 point_list=8 table_list=1 ext(colors,candidates)=7:0

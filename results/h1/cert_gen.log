@@ -1,0 +1,3 @@
+degree_shapes {'with_tail': (3, 2, 1), 'projection4': (3, 2, 2), 'projection6': (5, 3, 3), 'hankel2_0': (3, 2, 2), 'hankel2_1': (5, 3, 3), 'hankel2_2': (7, 4, 4), 'hankel2_3': (9, 5, 5), 'hankel2_4': (11, 6, 6), 'hankel3_0': (7, 4, 4), 'hankel3_1': (10, 5, 5), 'hankel3_2': (13, 7, 7)}
+interval 3/10 2/3 leaves 1623 elapsed_time 4s
+interval 2/3 4/3 leaves 44 elapsed_time 4s

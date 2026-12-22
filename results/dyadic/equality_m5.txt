@@ -1,0 +1,4 @@
+m=5 pool=231 points, 250 distances, 2214 lines with at least 3 points
+  D=2 n=5: FEASIBLE, 400 solutions found, 400 on a circle, 0 others
+  D=4 n=9: UNKNOWN, 0 solutions found, 0 on a circle, 0 others
+  D=5 n=11: UNKNOWN, 0 solutions found, 0 on a circle, 0 others

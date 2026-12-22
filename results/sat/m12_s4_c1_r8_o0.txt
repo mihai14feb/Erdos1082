@@ -1,0 +1,7 @@
+m=12 s=4 coef=1 norm_in_t<=8.0 orbits=27 points=108 distances=79 collinear_clauses=455 [0.0s]
+  t=2 n>=8 D<=3: engine tau=unsat (0.5s, LRAT verified_flag=True)  cadical=UNSAT (0.0s)
+  t=3 n>=12 D<=5: engine tau=unsat (0.0s, LRAT verified_flag=True)  cadical=UNSAT (0.1s)
+  t=4 n>=16 D<=7: engine tau=unsat (0.0s, LRAT verified_flag=True)  cadical=UNSAT (0.0s)
+  t=5 n>=20 D<=9: engine tau=unsat (0.0s, LRAT verified_flag=True)  cadical=UNSAT (0.0s)
+  t=6 n>=24 D<=11: engine tau=unsat (0.0s, LRAT verified_flag=True)  cadical=UNSAT (0.0s)
+  t=7: there are no 7 orbits without a collinear triple -> STOP. Pool excluded COMPLETELY (steps without LRAT, CaDiCaL only: 0) [1.0s]

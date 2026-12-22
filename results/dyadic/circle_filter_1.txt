@@ -1,0 +1,2 @@
+TOTAL lists=597 pairs=1108944
+SUMMARY num_lists=199 pairs=369648 trivial_count=231 constant_count=6162 missed_count=363255 identities=0 open_count=0 factors_removed=860553 polynomials=0

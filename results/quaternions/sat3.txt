@@ -1,0 +1,8 @@
+2T_2_oblique C_1  orbits= 24 OPTIMAL    max(n-2D)=-8.0 bound<=-8 n=8 D=8 radius_set=[0.3273, 0.9449] [1.5s] 
+2O_2_oblique C_2  orbits= 24 OPTIMAL    max(n-2D)=-8.0 bound<=-8 n=8 D=8 radius_set=[0.537, 0.8436] [0.3s] 
+2O_3_oblique C_3  orbits= 16 OPTIMAL    max(n-2D)=-7.0 bound<=-7 n=9 D=8 radius_set=[0.3759, 0.8255, 0.9316] [0.1s] 
+2I_2_oblique C_2  orbits= 60 OPTIMAL    max(n-2D)=-8.0 bound<=-8 n=8 D=8 radius_set=[0.5839, 0.8747] [2.3s] 
+2O_4_oblique C_1  orbits= 48 FEASIBLE   max(n-2D)=-0.0 bound<=44 n=8 D=4 radius_set=[0.8157] [14.0s] 
+2I_2_2     C_1  orbits= 45 FEASIBLE   max(n-2D)=-4.0 bound<=16 n=8 D=6 radius_set=[0.5878] [14.0s] 
+2I_3_2     C_1  orbits=120 FEASIBLE   max(n-2D)=-0.0 bound<=114 n=12 D=6 radius_set=[0.7071] [14.0s] 
+2I_5_2     C_1  orbits=120 FEASIBLE   max(n-2D)=-0.0 bound<=118 n=20 D=10 radius_set=[0.9619] [14.0s] 

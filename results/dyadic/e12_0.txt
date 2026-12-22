@@ -1,0 +1,788 @@
+5 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+11 comp=0 q=6 fdegree=2 real=0 candidates=4 tables12=0
+17 comp=0 q=4 fdegree=2 real=1 (q<5: treated separately)
+21 comp=0 q=6 fdegree=4 real=1 candidates=0 tables12=0
+27 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+35 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+41 comp=0 q=6 fdegree=1 real=0 candidates=1 tables12=0
+57 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=1 ext(colors,candidates)=7:0
+  T 57 0 f=[128596, 764, 1] words_by_id=000101012121340125066201100120104166505510410514141010042001603356
+60 comp=0 q=6 fdegree=3 real=1 candidates=6 tables12=0
+65 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+68 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+83 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+90 comp=0 q=6 fdegree=2 real=0 candidates=1 tables12=0
+106 comp=0 q=6 fdegree=2 real=1 candidates=10 tables12=2 ext(colors,candidates)=7:0,7:0
+  T 106 0 f=[91972, 860, 1] words_by_id=000122022210231223456422025045502005422063204220100110024353622230
+  T 106 0 f=[91972, 860, 1] words_by_id=000122345560231212230422020420502301652004605210303000442022202501
+113 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+126 comp=0 q=5 fdegree=2 real=1 candidates=3 tables12=0
+137 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+146 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+156 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+177 comp=0 q=6 fdegree=4 real=1 candidates=4 tables12=0
+181 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+191 comp=0 q=6 fdegree=2 real=0 candidates=6 tables12=0
+197 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+210 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+217 comp=0 q=6 fdegree=2 real=0 candidates=5 tables12=0
+222 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+227 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+238 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+246 comp=0 q=6 fdegree=4 real=1 candidates=0 tables12=0
+257 comp=0 q=6 fdegree=2 real=1 candidates=11 tables12=0
+266 comp=0 q=6 fdegree=5 real=1 candidates=4 tables12=0
+273 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+289 comp=0 q=6 fdegree=3 real=1 candidates=2 tables12=0
+299 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+306 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+313 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+318 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+327 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+332 comp=0 q=5 fdegree=2 real=1 candidates=10 tables12=0
+340 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=1 ext(colors,candidates)=7:0
+  T 340 0 f=[30136, 388, 1] words_by_id=001122133330321331123233132311450116530515316134156356416161103311
+340 comp=1 q=6 fdegree=2 real=1 candidates=7 tables12=1 ext(colors,candidates)=7:0
+  T 340 1 f=[28944, 360, 1] words_by_id=001122233330321331223233132132450315620535126124536254636644032234
+343 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=1 ext(colors,candidates)=7:0
+  T 343 0 f=[131908, 1316, 1] words_by_id=001122122330322121312231223121442156052416550662141612144422045546
+348 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+353 comp=0 q=6 fdegree=3 real=1 candidates=0 tables12=0
+358 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+361 comp=0 q=6 fdegree=3 real=1 candidates=3 tables12=0
+367 comp=0 q=6 fdegree=6 real=1 candidates=0 tables12=0
+371 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+371 comp=1 q=6 fdegree=4 real=1 candidates=1 tables12=0
+374 comp=0 q=6 fdegree=8 real=1 candidates=0 tables12=0
+379 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+383 comp=0 q=5 fdegree=2 real=1 candidates=17 tables12=0
+389 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+392 comp=0 q=6 fdegree=4 real=1 candidates=0 tables12=0
+396 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+399 comp=0 q=6 fdegree=5 real=1 candidates=0 tables12=0
+404 comp=0 q=6 fdegree=3 real=1 candidates=3 tables12=0
+407 comp=0 q=6 fdegree=3 real=1 candidates=2 tables12=0
+410 comp=0 q=6 fdegree=4 real=1 candidates=4 tables12=0
+416 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+420 comp=0 q=6 fdegree=6 real=1 candidates=2 tables12=0
+430 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+435 comp=0 q=5 fdegree=1 real=1 candidates=10 tables12=0
+439 comp=0 q=6 fdegree=6 real=1 candidates=7 tables12=21 ext(colors,candidates)=7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,6:2,6:2,6:2,6:2,6:2,6:2
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122344552456031615540636151656340026530420432514352413333162260
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122344562456031612540636154656340026530421432511352403333165206
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122344562456031614540636152656340016530422432510352413333160254
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122344562456031652540636114656340226530401432541352103333125604
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122344562456031654540636112656340216530402432540352113333120656
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122344552465031524640535142565340215630412432610362013333160066
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122345562456031152540636514656340226530201432141354103333625064
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122345562456031154540636512656340216530202432140354113333620046
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122345662456031124540636542656340216530212432110354013333650645
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122345662456031524540636142656342216530012432410351013333250465
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122345562456036152540631514656300226534201435141324103333260064
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122345562456036154540631512656300216534202435140324113333265046
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122345662456036124540631542656300216534212435110324013333205645
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122345662456036524540631142656302216534012435410321013333605465
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122344552645031426460534162545302215432012631610361013333056654
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122334452345015142430551413545300225403201324131423101524250053
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122334452345015143430551412545300215403202324130423111520254035
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122334552345015123430551432545300215403212324110423011540204534
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122334552345015423430551132545302215403012324310421011240504354
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122344552345011423430554132545302215402012321310431015240053354
+  T 439 0 f=[125989631384384, 4619967815872, 64926095600, 442059872, 1499916, 2268, 1] words_by_id=001122344552345051423430514132545002215432012341310231012504053354
+442 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+446 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+451 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+455 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+458 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+465 comp=0 q=5 fdegree=3 real=1 candidates=6 tables12=0
+470 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+473 comp=0 q=6 fdegree=3 real=1 candidates=0 tables12=0
+479 comp=0 q=6 fdegree=5 real=1 candidates=0 tables12=0
+484 comp=0 q=6 fdegree=5 real=1 candidates=0 tables12=0
+487 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+491 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+496 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+505 comp=0 q=6 fdegree=3 real=1 candidates=0 tables12=0
+508 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+516 comp=0 q=6 fdegree=8 real=1 candidates=0 tables12=0
+520 comp=0 q=5 fdegree=4 real=1 candidates=16 tables12=0
+528 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+533 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+539 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+543 comp=0 q=6 fdegree=3 real=0 candidates=1 tables12=0
+548 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+553 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+558 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+562 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+571 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+577 comp=0 q=5 fdegree=2 real=1 candidates=3 tables12=0
+580 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+590 comp=0 q=6 fdegree=1 real=1 candidates=2 tables12=0
+590 comp=1 q=6 fdegree=1 real=1 candidates=2 tables12=0
+596 comp=0 q=6 fdegree=2 real=1 candidates=10 tables12=1 ext(colors,candidates)=7:0
+  T 596 0 f=[129364, 2596, 13] words_by_id=001123123221425131246321245164122650411211255251112013012214221103
+621 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+633 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+648 comp=0 q=6 fdegree=2 real=0 candidates=7 tables12=0
+665 comp=0 q=6 fdegree=2 real=1 candidates=0 tables12=0
+672 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+677 comp=0 q=5 fdegree=2 real=1 candidates=6 tables12=0
+681 comp=0 q=6 fdegree=2 real=0 candidates=8 tables12=0
+690 comp=0 q=6 fdegree=4 real=1 candidates=4 tables12=0
+697 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+703 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+711 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+718 comp=0 q=5 fdegree=2 real=1 candidates=7 tables12=0
+725 comp=0 q=6 fdegree=2 real=0 candidates=10 tables12=0
+731 comp=0 q=6 fdegree=6 real=1 candidates=7 tables12=0
+739 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+753 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+758 comp=0 q=3 fdegree=3 real=1 (q<5: treated separately)
+765 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+768 comp=0 q=6 fdegree=2 real=0 candidates=1 tables12=0
+773 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+773 comp=1 q=6 fdegree=2 real=1 candidates=7 tables12=0
+777 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+798 comp=0 q=6 fdegree=4 real=1 candidates=4 tables12=0
+803 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+810 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+816 comp=0 q=6 fdegree=5 real=1 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 816 0 f=[2706222864608, 89719715184, 1092201968, 5923192, 13750, 11] words_by_id=001223144551241302545014325254053451425354021300412333331524201100
+833 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+843 comp=0 q=6 fdegree=1 real=0 candidates=2 tables12=0
+854 comp=0 q=6 fdegree=3 real=1 candidates=3 tables12=0
+864 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+870 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+877 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=1 ext(colors,candidates)=7:0
+  T 877 0 f=[164260, 884, 1] words_by_id=001231245660042421212025252323122366450422001253002001200230651146
+880 comp=0 q=4 fdegree=3 real=1 (q<5: treated separately)
+883 comp=0 q=6 fdegree=2 real=0 candidates=5 tables12=1 ext(colors,candidates)=7:0
+  T 883 0 f=[11086, 187, 1] words_by_id=001231222330211323322332231212435336025330236063243643322525356653
+887 comp=0 q=6 fdegree=2 real=0 candidates=4 tables12=0
+895 comp=0 q=6 fdegree=1 real=1 candidates=1 tables12=0
+900 comp=0 q=5 fdegree=4 real=1 candidates=11 tables12=0
+903 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+908 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+920 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+926 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+944 comp=0 q=6 fdegree=3 real=1 candidates=4 tables12=0
+958 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+970 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+974 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+983 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+1009 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+1015 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+1022 comp=0 q=6 fdegree=6 real=1 candidates=1 tables12=0
+1026 comp=0 q=6 fdegree=1 real=1 candidates=2 tables12=0
+1031 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+1035 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+1045 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+1052 comp=0 q=5 fdegree=2 real=1 candidates=8 tables12=0
+1059 comp=0 q=6 fdegree=6 real=1 candidates=7 tables12=21 ext(colors,candidates)=7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,6:2,6:2,6:2,6:2,6:2,6:2
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234512342661453043304356614406532124152163251660523005555406412
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234512362661453041304356612406532144152160251663523065555400432
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234512362661453042304356611406532104152163251662523015555404403
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234512462661453031304356642406532244152130251603523065555460131
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234512462661453032304356641406532204152133251602523015555464106
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234512662661453012304356621406532404152103251632523615555404304
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234513462661453431304356142406531244152630251603520065555060221
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234513462661453432304356141406531204152633251602520015555064236
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234513662661453412304356121406531404152603251632520615555004234
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234514662661453312304356421406532404152303251032520615555604164
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234523462661450431304356142406521244151630256603530065555413221
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234523462661450432304356141406521204151633256602530015555410236
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234523662661450412304356121406521404151603256632530615555430234
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234524662661450312304356421406522404151303256032530615555130164
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234534662661454312304351421406512404156303256032500615555223164
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234123452551430431304355142405321244121530215503230054050413221
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234123452551430432304355141405321204121533215502230014054410235
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234123552551430412304355121405321404121503215532230514004430234
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234124552551430312304355421405322404121303215032230514504130154
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234134552551434312304351421405312404125303215032200510504223154
+  T 1059 0 f=[125386149902144, 4641448270912, 65285058416, 443332064, 1495980, 2244, 1] words_by_id=001234234552551404312304351421405212404115303255032300514130223154
+1062 comp=0 q=6 fdegree=1 real=0 candidates=1 tables12=0
+1067 comp=0 q=6 fdegree=4 real=1 candidates=5 tables12=0
+1079 comp=0 q=6 fdegree=1 real=1 candidates=1 tables12=0
+1092 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+1096 comp=0 q=6 fdegree=2 real=0 candidates=4 tables12=0
+1108 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+1118 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+1131 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+1145 comp=0 q=6 fdegree=3 real=1 candidates=4 tables12=0
+1160 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+1163 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+1169 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+1183 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+1190 comp=0 q=6 fdegree=3 real=1 candidates=0 tables12=0
+1198 comp=0 q=6 fdegree=3 real=1 candidates=4 tables12=0
+1202 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+1211 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 1211 0 f=[145924, 772, 1] words_by_id=010122344553104512425015402524354142524505242321001201105544031130
+1217 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+1221 comp=0 q=6 fdegree=3 real=1 candidates=4 tables12=0
+1228 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+1231 comp=0 q=6 fdegree=1 real=0 candidates=1 tables12=0
+1237 comp=0 q=5 fdegree=4 real=1 candidates=4 tables12=0
+1241 comp=0 q=5 fdegree=2 real=1 candidates=9 tables12=0
+1247 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+1257 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+1260 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+1266 comp=0 q=6 fdegree=6 real=1 candidates=2 tables12=0
+1271 comp=0 q=6 fdegree=3 real=1 candidates=2 tables12=0
+1284 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+1288 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+1295 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+1302 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+1312 comp=0 q=6 fdegree=8 real=1 candidates=0 tables12=0
+1319 comp=0 q=6 fdegree=2 real=0 candidates=8 tables12=0
+1330 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+1334 comp=0 q=6 fdegree=8 real=1 candidates=0 tables12=0
+1348 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+1356 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+1359 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 1359 0 f=[22308, 300, 1] words_by_id=010223144552014541235450130542415221535403012450321122005024514410
+1365 comp=0 q=6 fdegree=2 real=0 candidates=8 tables12=1 ext(colors,candidates)=7:0
+  T 1365 0 f=[40636, 112, 1] words_by_id=010223033132413500306003534060313065202330031031300636005635002534
+1370 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+1377 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+1386 comp=0 q=5 fdegree=6 real=1 candidates=8 tables12=0
+1389 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+1394 comp=0 q=6 fdegree=4 real=1 candidates=5 tables12=0
+1397 comp=0 q=6 fdegree=2 real=0 candidates=4 tables12=0
+1404 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+1411 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+1424 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+1427 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+1434 comp=0 q=6 fdegree=6 real=1 candidates=8 tables12=0
+1447 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+1451 comp=0 q=5 fdegree=2 real=1 candidates=10 tables12=0
+1470 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+1485 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+1488 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+1492 comp=0 q=6 fdegree=3 real=1 candidates=3 tables12=0
+1497 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+1501 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+1505 comp=0 q=6 fdegree=3 real=1 candidates=2 tables12=0
+1513 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+1517 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+1521 comp=0 q=6 fdegree=2 real=0 candidates=3 tables12=0
+1531 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+1541 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=1 ext(colors,candidates)=7:0
+  T 1541 0 f=[181012, 3076, 13] words_by_id=010234145463014241465444114413411236541551421144341542141142134000
+1549 comp=0 q=6 fdegree=1 real=0 candidates=2 tables12=0
+1555 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+1558 comp=0 q=6 fdegree=1 real=0 candidates=1 tables12=0
+1564 comp=0 q=5 fdegree=2 real=1 candidates=12 tables12=1 ext(colors,candidates)=7:0
+  T 1564 0 f=[17908, 268, 1] words_by_id=010234343564034213635344355134423415633343324334243444325413341000
+1571 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+1576 comp=0 q=6 fdegree=3 real=1 candidates=3 tables12=0
+1582 comp=0 q=6 fdegree=2 real=1 candidates=9 tables12=1 ext(colors,candidates)=7:0
+  T 1582 0 f=[160996, 2972, 13] words_by_id=010234452465034214462432400642423516244424224443422322420426264555
+1588 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+1593 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+1602 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+1611 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+1619 comp=0 q=6 fdegree=2 real=0 candidates=7 tables12=0
+1630 comp=0 q=6 fdegree=2 real=0 candidates=6 tables12=0
+1635 comp=0 q=5 fdegree=2 real=1 candidates=7 tables12=0
+1642 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+1646 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+1654 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+1654 comp=1 q=6 fdegree=2 real=1 candidates=7 tables12=0
+1660 comp=0 q=6 fdegree=6 real=1 candidates=1 tables12=0
+1667 comp=0 q=6 fdegree=3 real=1 candidates=2 tables12=0
+1671 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+1676 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+1683 comp=0 q=6 fdegree=3 real=1 candidates=3 tables12=0
+1690 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+1732 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+1737 comp=0 q=6 fdegree=1 real=1 candidates=5 tables12=0
+1740 comp=0 q=6 fdegree=2 real=0 candidates=8 tables12=0
+1748 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+1755 comp=0 q=6 fdegree=3 real=1 candidates=3 tables12=0
+1767 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+1772 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+1782 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+1792 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+1802 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+1811 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+1817 comp=0 q=6 fdegree=2 real=1 candidates=9 tables12=0
+1826 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+1831 comp=0 q=6 fdegree=1 real=1 candidates=4 tables12=0
+1858 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+1866 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+1874 comp=0 q=4 fdegree=3 real=1 (q<5: treated separately)
+1883 comp=0 q=6 fdegree=6 real=1 candidates=0 tables12=0
+1891 comp=0 q=6 fdegree=3 real=1 candidates=4 tables12=0
+1911 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+1921 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+1926 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+1946 comp=0 q=5 fdegree=2 real=0 candidates=14 tables12=0
+1961 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+1974 comp=0 q=6 fdegree=2 real=0 candidates=1 tables12=0
+1978 comp=0 q=6 fdegree=1 real=1 candidates=1 tables12=0
+1983 comp=0 q=6 fdegree=2 real=0 candidates=5 tables12=0
+1988 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+2003 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+2016 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+2021 comp=0 q=5 fdegree=2 real=1 candidates=3 tables12=0
+2031 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+2041 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 2041 0 f=[10833, 210, 1] words_by_id=011233244552213315544124503534054253434514353052112412213435201102
+2066 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+2069 comp=0 q=6 fdegree=6 real=1 candidates=7 tables12=21 ext(colors,candidates)=7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,6:2,6:2,6:2,6:2,6:2,6:2
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234502340632451462364256413413506423154600156026520605555324311
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234502360632451461364256410413506423154601156024520635555323320
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234502360632451463364256412413506403154602156020520665555321314
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234502460632451421364256430413506223154601156064520035555343126
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234502460632451423364256432413506203154602156060520065555341113
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234502660632451413364256402413506203154612156040520365555331214
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234503460632451621364256130413504223154001156264526035555243106
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234503460632451623364256132413504203154002156260526065555241143
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234503660632451613364256102413504203154012156240526365555231044
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234504660632451213364256302413502203154012156640520365555431634
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234523460632454621364254130413564223156001150264506035555312106
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234523460632454623364254132413564203156002150260506065555311143
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234523660632454613364254102413564203156012150240506365555321044
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234524660632454213364254302413562203156012150640500365555121634
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234534660632456213364251302413542203150012152640560365555104634
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234023450532414521354254130413054223145001150254205033243312105
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234023450532414523354254132413054203145002150250205053241311143
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234023550532414513354254102413054203145012150240205353231321044
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234024550532414213354254302413052203145012150540200353431121534
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234034550532415213354251302413042203140012152540250352431104534
+  T 2069 0 f=[125995187663552, 4626830319744, 64807203632, 438703872, 1479684, 2232, 1] words_by_id=011234234550532445213354241302413542203150012102540050353121104534
+2087 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+2091 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+2099 comp=0 q=6 fdegree=4 real=1 candidates=0 tables12=0
+2105 comp=0 q=6 fdegree=3 real=1 candidates=2 tables12=0
+2112 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+2115 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+2119 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+2122 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+2128 comp=0 q=6 fdegree=2 real=1 candidates=9 tables12=1 ext(colors,candidates)=7:0
+  T 2128 0 f=[186628, 3116, 13] words_by_id=011234455562551150121115505120553515133564104515511461022315314555
+2132 comp=0 q=6 fdegree=2 real=1 candidates=9 tables12=1 ext(colors,candidates)=7:0
+  T 2132 0 f=[26944, 368, 1] words_by_id=011234235363132451263141333413333616005321061304216131114313331310
+2137 comp=0 q=6 fdegree=2 real=0 candidates=1 tables12=0
+2148 comp=0 q=6 fdegree=6 real=1 candidates=3 tables12=0
+2164 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+2169 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+2173 comp=0 q=5 fdegree=3 real=1 candidates=7 tables12=0
+2184 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+2194 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+2199 comp=0 q=6 fdegree=3 real=1 candidates=4 tables12=0
+2208 comp=0 q=5 fdegree=2 real=1 candidates=12 tables12=0
+2214 comp=0 q=5 fdegree=5 real=1 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 2214 0 f=[818392352416, 22445347664, 224330576, 985640, 1794, 1] words_by_id=012013423550312241535523140523103450210543253545132402014444312100
+2222 comp=0 q=6 fdegree=2 real=0 candidates=5 tables12=0
+2228 comp=0 q=5 fdegree=1 real=1 candidates=4 tables12=0
+2237 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+2242 comp=0 q=6 fdegree=1 real=1 candidates=1 tables12=0
+2250 comp=0 q=6 fdegree=2 real=0 candidates=4 tables12=0
+2257 comp=0 q=6 fdegree=3 real=1 candidates=3 tables12=0
+2267 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+2285 comp=0 q=6 fdegree=1 real=1 candidates=3 tables12=0
+2292 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+2298 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+2305 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+2309 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+2324 comp=0 q=5 fdegree=1 real=1 candidates=1 tables12=0
+2332 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+2336 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+2345 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+2350 comp=0 q=6 fdegree=2 real=0 candidates=4 tables12=0
+2359 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+2359 comp=1 q=6 fdegree=2 real=1 candidates=3 tables12=0
+2362 comp=0 q=6 fdegree=8 real=1 candidates=0 tables12=0
+2372 comp=0 q=6 fdegree=1 real=1 candidates=1 tables12=0
+2380 comp=0 q=6 fdegree=3 real=1 candidates=3 tables12=0
+2384 comp=0 q=6 fdegree=6 real=1 candidates=0 tables12=0
+2387 comp=0 q=6 fdegree=8 real=1 candidates=0 tables12=0
+2392 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+2398 comp=0 q=6 fdegree=2 real=0 candidates=4 tables12=0
+2405 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+2413 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+2418 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+2423 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+2426 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+2436 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+2447 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+2459 comp=0 q=6 fdegree=4 real=1 candidates=0 tables12=0
+2465 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+2476 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+2489 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+2496 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+2500 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+2510 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+2520 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+2526 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+2531 comp=0 q=5 fdegree=2 real=1 candidates=13 tables12=1 ext(colors,candidates)=7:0
+  T 2531 0 f=[74446, 993, 3] words_by_id=012112333032143313456031334546332110331065423356635301111365243311
+2536 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+2551 comp=0 q=6 fdegree=1 real=1 candidates=2 tables12=0
+2557 comp=0 q=6 fdegree=5 real=1 candidates=0 tables12=0
+2564 comp=0 q=6 fdegree=2 real=0 candidates=9 tables12=0
+2572 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+2579 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+2583 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+2594 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+2605 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+2608 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+2612 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+2617 comp=0 q=6 fdegree=4 real=0 candidates=1 tables12=0
+2627 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+2631 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+2646 comp=0 q=6 fdegree=4 real=1 candidates=0 tables12=0
+2650 comp=0 q=6 fdegree=3 real=1 candidates=0 tables12=0
+2655 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+2663 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+2666 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+2673 comp=0 q=5 fdegree=2 real=1 candidates=9 tables12=0
+2682 comp=0 q=6 fdegree=2 real=0 candidates=4 tables12=0
+2693 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+2698 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+2703 comp=0 q=6 fdegree=4 real=1 candidates=0 tables12=0
+2708 comp=0 q=5 fdegree=2 real=1 candidates=5 tables12=0
+2723 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+2728 comp=0 q=6 fdegree=4 real=1 candidates=0 tables12=0
+2732 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 2732 0 f=[68452, 524, 1] words_by_id=012133024452131342054450430231054203134024321034212151221504133400
+2740 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 2740 0 f=[68452, 524, 1] words_by_id=012133024453223141054450420321054101334034231014122352122504313400
+2745 comp=0 q=5 fdegree=2 real=1 candidates=7 tables12=0
+2751 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+2761 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+2769 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+2779 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+2783 comp=0 q=6 fdegree=5 real=1 candidates=0 tables12=0
+2789 comp=0 q=6 fdegree=2 real=0 candidates=4 tables12=0
+2795 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+2799 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+2805 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+2808 comp=0 q=6 fdegree=2 real=1 candidates=10 tables12=0
+2817 comp=0 q=6 fdegree=2 real=0 candidates=4 tables12=0
+2823 comp=0 q=6 fdegree=2 real=0 candidates=1 tables12=0
+2833 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+2841 comp=0 q=6 fdegree=2 real=0 candidates=5 tables12=0
+2855 comp=0 q=6 fdegree=2 real=1 candidates=10 tables12=0
+2861 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+2866 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+2881 comp=0 q=5 fdegree=1 real=0 candidates=3 tables12=0
+2886 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+2890 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+2893 comp=0 q=5 fdegree=4 real=1 candidates=10 tables12=0
+2896 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+2901 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+2906 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+2910 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+2918 comp=0 q=6 fdegree=6 real=1 candidates=7 tables12=0
+2933 comp=0 q=6 fdegree=2 real=1 candidates=9 tables12=0
+2943 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+2953 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+2958 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+2969 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+2972 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+2975 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+2978 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+2983 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+2988 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+2997 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+3005 comp=0 q=6 fdegree=2 real=0 candidates=6 tables12=0
+3009 comp=0 q=6 fdegree=5 real=1 candidates=1 tables12=0
+3016 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+3023 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+3033 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+3040 comp=0 q=6 fdegree=3 real=1 candidates=3 tables12=0
+3048 comp=0 q=6 fdegree=2 real=0 candidates=5 tables12=0
+3060 comp=0 q=6 fdegree=2 real=0 candidates=1 tables12=0
+3064 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3070 comp=0 q=6 fdegree=2 real=1 candidates=9 tables12=0
+3075 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+3083 comp=0 q=6 fdegree=2 real=0 candidates=4 tables12=0
+3086 comp=0 q=5 fdegree=4 real=1 candidates=6 tables12=0
+3098 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+3104 comp=0 q=6 fdegree=1 real=1 candidates=8 tables12=0
+3113 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+3124 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3145 comp=0 q=6 fdegree=4 real=1 candidates=4 tables12=0
+3151 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3164 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3169 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+3175 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+3178 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+3183 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+3188 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+3195 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3195 comp=1 q=6 fdegree=3 real=1 candidates=5 tables12=0
+3201 comp=0 q=6 fdegree=4 real=1 candidates=4 tables12=0
+3211 comp=0 q=6 fdegree=2 real=0 candidates=3 tables12=0
+3219 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+3226 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+3230 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+3236 comp=0 q=6 fdegree=3 real=1 candidates=0 tables12=0
+3249 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=1 ext(colors,candidates)=7:0
+  T 3249 0 f=[96772, 764, 1] words_by_id=012234005365125202120200423063200201554002004026231002224240513020
+3258 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+3264 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3282 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+3286 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=1 ext(colors,candidates)=7:0
+  T 3286 0 f=[32344, 388, 1] words_by_id=012301233312310311233433104156513146103111315332112355116454031143
+3296 comp=0 q=6 fdegree=2 real=0 candidates=2 tables12=0
+3300 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3306 comp=0 q=6 fdegree=2 real=0 candidates=6 tables12=0
+3312 comp=0 q=6 fdegree=3 real=1 candidates=2 tables12=0
+3316 comp=0 q=6 fdegree=2 real=1 candidates=0 tables12=0
+3320 comp=0 q=6 fdegree=3 real=1 candidates=4 tables12=0
+3335 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+3340 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+3347 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+3347 comp=1 q=6 fdegree=4 real=1 candidates=2 tables12=0
+3354 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+3360 comp=0 q=6 fdegree=3 real=1 candidates=4 tables12=0
+3363 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+3381 comp=0 q=6 fdegree=3 real=1 candidates=0 tables12=0
+3386 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+3392 comp=0 q=6 fdegree=6 real=1 candidates=4 tables12=0
+3397 comp=0 q=6 fdegree=5 real=1 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 3397 0 f=[3803069865376, 122547003568, 1444774320, 7490472, 15994, 11] words_by_id=012304123552103453215135420503534050232450121421051444441330532120
+3400 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+3403 comp=0 q=6 fdegree=6 real=1 candidates=2 tables12=0
+3406 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=1 ext(colors,candidates)=7:0
+  T 3406 0 f=[285388, 3576, 9] words_by_id=012304245062103454260540003246040230641041340031404646550140000045
+3412 comp=0 q=6 fdegree=4 real=1 candidates=0 tables12=0
+3415 comp=0 q=6 fdegree=2 real=0 candidates=5 tables12=0
+3419 comp=0 q=6 fdegree=2 real=0 candidates=8 tables12=0
+3423 comp=0 q=6 fdegree=3 real=1 candidates=2 tables12=0
+3430 comp=0 q=6 fdegree=5 real=1 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 3430 0 f=[3846382243936, 125253156336, 1462551024, 7447000, 16126, 11] words_by_id=012304123553211405523320455012354501015401250432132444443221310053
+3434 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+3439 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+3451 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+3457 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+3464 comp=0 q=6 fdegree=6 real=1 candidates=2 tables12=0
+3469 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+3480 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=1 ext(colors,candidates)=7:0
+  T 3480 0 f=[38658, 447, 1] words_by_id=012310122323112021223401222546253612402241564216625321115204652112
+3487 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3490 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+3493 comp=0 q=6 fdegree=1 real=1 candidates=1 tables12=0
+3500 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+3503 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+3519 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3522 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+3530 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+3535 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+3539 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+3542 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+3547 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+3551 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+3578 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+3593 comp=0 q=6 fdegree=3 real=1 candidates=2 tables12=0
+3602 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+3606 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+3611 comp=0 q=6 fdegree=7 real=1 candidates=0 tables12=0
+3619 comp=0 q=6 fdegree=2 real=1 candidates=10 tables12=1 ext(colors,candidates)=7:0
+  T 3619 0 f=[27352, 380, 1] words_by_id=012314235162113453261534101236431210631113431143113313336131600130
+3634 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+3639 comp=0 q=6 fdegree=2 real=0 candidates=6 tables12=0
+3644 comp=0 q=6 fdegree=1 real=1 candidates=2 tables12=0
+3649 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+3656 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3666 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3676 comp=0 q=6 fdegree=6 real=1 candidates=7 tables12=21 ext(colors,candidates)=7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,6:2,6:2,6:2,6:2,6:2,6:2
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314502344341156623320651260026561146052143054326534325555341060
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314502364341156620320651263026561146052141054324534315555342006
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314502364341156622320651264026561106052146054323534325555340041
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314502464341156630320651203026561446052131054364534215555312602
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314502464341156632320651204026561406052136054363534225555310641
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314502664341156602320651234026561406052116054343534125555320043
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314503464341156230320651603026561446052431054264533215555412062
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314503464341156232320651604026561406052436054263533225555410011
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314503664341156202320651634026561406052416054243533125555420613
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314504664341156302320651034026564406052316054643532125555120213
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314523464341156230320652603026511446051431053264543215555060062
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314523464341156232320652604026511406051436053263543225555064011
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314523664341156202320652634026511406051416053243543125555004613
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314524664341156302320652034026514406051316053643542125555604213
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314534664341152302320656034026514406054316052643532125555061213
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314023454341155230320512503025511445021431043254343213412050052
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314023454341155232320512504025511405021435043253343223410054011
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314023554341155202320512534025511405021415043243343123420004513
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314024554341155302320512034025514405021315043543342123120504213
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314034554341152302320515034025514405024315042543332124120051213
+  T 3676 0 f=[123207438641600, 4639554537600, 67804983472, 481428096, 1681972, 2520, 1] words_by_id=012314234554341152302320525034025114405014315032543432120504051213
+3680 comp=0 q=6 fdegree=2 real=0 candidates=9 tables12=0
+3684 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=0
+3690 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+3701 comp=0 q=4 fdegree=2 real=1 (q<5: treated separately)
+3705 comp=0 q=6 fdegree=4 real=1 candidates=0 tables12=0
+3711 comp=0 q=6 fdegree=1 real=1 candidates=1 tables12=0
+3725 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3735 comp=0 q=6 fdegree=5 real=1 candidates=0 tables12=0
+3740 comp=0 q=5 fdegree=2 real=1 candidates=7 tables12=0
+3744 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+3755 comp=0 q=6 fdegree=4 real=1 candidates=0 tables12=0
+3767 comp=0 q=5 fdegree=2 real=1 candidates=4 tables12=0
+3770 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+3775 comp=0 q=6 fdegree=6 real=1 candidates=0 tables12=0
+3779 comp=0 q=5 fdegree=2 real=1 candidates=8 tables12=0
+3786 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3791 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+3794 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+3802 comp=0 q=6 fdegree=4 real=1 candidates=4 tables12=0
+3807 comp=0 q=6 fdegree=5 real=1 candidates=0 tables12=0
+3810 comp=0 q=6 fdegree=4 real=0 candidates=1 tables12=0
+3816 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+3829 comp=0 q=6 fdegree=3 real=1 candidates=4 tables12=0
+3833 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+3843 comp=0 q=6 fdegree=3 real=1 candidates=3 tables12=0
+3854 comp=0 q=6 fdegree=2 real=1 candidates=10 tables12=1 ext(colors,candidates)=7:0
+  T 3854 0 f=[27352, 356, 1] words_by_id=012324335563253412365013202232323023112324605323434233223123243503
+3858 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+3870 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=1 ext(colors,candidates)=7:0
+  T 3870 0 f=[321436, 3408, 9] words_by_id=012324003565153301003350130030025346001003310065043026236434320046
+3874 comp=0 q=6 fdegree=3 real=1 candidates=2 tables12=0
+3878 comp=0 q=5 fdegree=6 real=1 candidates=16 tables12=0
+3890 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+3895 comp=0 q=5 fdegree=4 real=1 candidates=5 tables12=0
+3902 comp=0 q=6 fdegree=1 real=1 candidates=1 tables12=0
+3912 comp=0 q=6 fdegree=3 real=1 candidates=2 tables12=0
+3916 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3925 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+3929 comp=0 q=6 fdegree=3 real=1 candidates=0 tables12=0
+3933 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+3936 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+3951 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+3956 comp=0 q=6 fdegree=6 real=1 candidates=7 tables12=21 ext(colors,candidates)=7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,7:2,6:2,6:2,6:2,6:2,6:2,6:2
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334501243114652203060252644621504364354020051663534615555316021
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334501263114652204060252643621504344354022051661534625555316013
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334501263114652206060252641621504334354021051662534605555314034
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334501463114652234060252643621504644354002051631534125555366210
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334501463114652236060252641621504634354001051632534105555364232
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334501663114652246060252631621504434354021051612534205555364130
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334502463114652034060252443621503644354202051631536125555166130
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334502463114652036060252441621503634354201051632536105555164142
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334502663114652046060252431621503434354221051612536205555164340
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334504663114652346060252431621506434354021051312531205555664020
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334512463114652034060256443621543644350202056631546125555021130
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334512463114652036060256441621543634350201056632546105555023142
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334512663114652046060256431621543434350221056612546205555013340
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334514663114652346060256431621546434350021056312541205555213020
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334524663114650346060254431621536434352021056312561205555134020
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334012453114522034050225443521043544340202015531345123155021130
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334012453114522035050225441521043534340201015532345103154023142
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334012553114522045050225431521043434340221015512345203154013340
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334014553114522345050225431521045434340021015312341203554213020
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334024553114520345050224431521035434342021015312351201554134020
+  T 3956 0 f=[120355704686528, 4285289669632, 59102593712, 395282112, 1307860, 1936, 1] words_by_id=012334124553114520345050254431521435434302021055312451200213134020
+3964 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=0
+3973 comp=0 q=6 fdegree=1 real=1 candidates=4 tables12=0
+3977 comp=0 q=6 fdegree=2 real=0 candidates=7 tables12=0
+3984 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+3991 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+3996 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+4003 comp=0 q=6 fdegree=7 real=1 candidates=0 tables12=0
+4006 comp=0 q=6 fdegree=2 real=1 candidates=0 tables12=0
+4009 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+4019 comp=0 q=6 fdegree=4 real=1 candidates=6 tables12=0
+4022 comp=0 q=6 fdegree=8 real=1 candidates=0 tables12=0
+4028 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+4028 comp=1 q=6 fdegree=4 real=1 candidates=2 tables12=0
+4039 comp=0 q=6 fdegree=3 real=1 candidates=2 tables12=0
+4046 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=1 ext(colors,candidates)=7:0
+  T 4046 0 f=[119652, 756, 1] words_by_id=012340135364032032403523310360133341064050163302000606334203330303
+4062 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+4067 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+4072 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+4083 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+4087 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+4094 comp=0 q=6 fdegree=4 real=1 candidates=4 tables12=0
+4099 comp=0 q=6 fdegree=8 real=1 candidates=0 tables12=0
+4102 comp=0 q=6 fdegree=5 real=1 candidates=0 tables12=0
+4109 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+4113 comp=0 q=6 fdegree=6 real=1 candidates=0 tables12=0
+4117 comp=0 q=6 fdegree=7 real=1 candidates=0 tables12=0
+4125 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 4125 0 f=[11661, 216, 1] words_by_id=012341234552143214355021435534123455430553412554321021431234021120
+4130 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=0
+4145 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 4145 0 f=[176388, 1668, 1] words_by_id=012341024554411355202402535021205531105012544021435442124120001534
+4151 comp=0 q=6 fdegree=2 real=0 candidates=2 tables12=0
+4158 comp=0 q=6 fdegree=1 real=1 candidates=3 tables12=0
+4171 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+4176 comp=0 q=6 fdegree=6 real=1 candidates=0 tables12=0
+4179 comp=0 q=6 fdegree=2 real=1 candidates=0 tables12=0
+4185 comp=0 q=6 fdegree=2 real=0 candidates=8 tables12=0
+4191 comp=0 q=5 fdegree=2 real=1 candidates=5 tables12=0
+4206 comp=0 q=6 fdegree=3 real=1 candidates=0 tables12=0
+4215 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=1 ext(colors,candidates)=7:0
+  T 4215 0 f=[41176, 436, 1] words_by_id=012342124564242422204523410262324604115544224524443324324025242201
+4225 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+4236 comp=0 q=6 fdegree=4 real=1 candidates=3 tables12=0
+4245 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+4255 comp=0 q=6 fdegree=3 real=1 candidates=2 tables12=0
+4262 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 4262 0 f=[126100, 2220, 9] words_by_id=012343012552533405112015253304521134030042125035211315522521040303
+4274 comp=0 q=6 fdegree=2 real=0 candidates=3 tables12=0
+4283 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+4290 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+4293 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+4300 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=1 ext(colors,candidates)=7:0
+  T 4300 0 f=[67318, 987, 3] words_by_id=012344255562102551255045355246550215251562542460235526125323502635
+4303 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+4315 comp=0 q=5 fdegree=2 real=1 candidates=5 tables12=0
+4319 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+4326 comp=0 q=6 fdegree=1 real=1 candidates=4 tables12=0
+4332 comp=0 q=6 fdegree=1 real=1 candidates=3 tables12=0
+4343 comp=0 q=6 fdegree=2 real=1 candidates=4 tables12=0
+4350 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+4359 comp=0 q=6 fdegree=2 real=0 candidates=5 tables12=0
+4366 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+4370 comp=0 q=6 fdegree=1 real=1 candidates=1 tables12=0
+4375 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+4396 comp=0 q=6 fdegree=6 real=1 candidates=0 tables12=0
+4400 comp=0 q=6 fdegree=8 real=1 candidates=0 tables12=0
+4406 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+4411 comp=0 q=6 fdegree=4 real=1 candidates=0 tables12=0
+4411 comp=1 q=6 fdegree=4 real=1 candidates=0 tables12=0
+4416 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+4421 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+4421 comp=1 q=6 fdegree=3 real=1 candidates=3 tables12=0
+4432 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+4448 comp=0 q=6 fdegree=4 real=1 candidates=0 tables12=0
+4455 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+4459 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+4462 comp=0 q=6 fdegree=8 real=1 candidates=0 tables12=0
+4472 comp=0 q=6 fdegree=4 real=1 candidates=2 tables12=0
+4476 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+4480 comp=0 q=6 fdegree=2 real=1 candidates=8 tables12=1 ext(colors,candidates)=7:0
+  T 4480 0 f=[58896, 696, 1] words_by_id=012345145462135441564453410654543016454444455453545355542465456000
+4483 comp=0 q=6 fdegree=8 real=1 candidates=0 tables12=0
+4486 comp=0 q=6 fdegree=1 real=1 candidates=2 tables12=0
+4493 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+4498 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+4502 comp=0 q=6 fdegree=3 real=1 candidates=3 tables12=0
+4507 comp=0 q=6 fdegree=4 real=1 candidates=1 tables12=0
+4514 comp=0 q=6 fdegree=4 real=1 candidates=0 tables12=0
+4526 comp=0 q=6 fdegree=2 real=1 candidates=10 tables12=1 ext(colors,candidates)=7:0
+  T 4526 0 f=[248116, 3324, 9] words_by_id=012345155462143551564553410654354016455545454554445335442465456222
+4531 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=1 ext(colors,candidates)=6:0
+  T 4531 0 f=[10593, 210, 1] words_by_id=012345123452154321543253410453435013541143220155202340222534435111
+4560 comp=0 q=6 fdegree=2 real=1 candidates=5 tables12=1 ext(colors,candidates)=7:0
+  T 4560 0 f=[74650, 1065, 3] words_by_id=012345345563013555135405452536514653535330155264035310655522363532
+4566 comp=0 q=6 fdegree=2 real=1 candidates=0 tables12=0
+4574 comp=0 q=6 fdegree=2 real=1 candidates=7 tables12=1 ext(colors,candidates)=7:0
+  T 4574 0 f=[44026, 735, 3] words_by_id=012345112463322112110310201122011212011542164162543166225234651151
+4582 comp=0 q=6 fdegree=1 real=0 candidates=2 tables12=0
+4585 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+4596 comp=0 q=6 fdegree=3 real=1 candidates=4 tables12=0
+4599 comp=0 q=6 fdegree=3 real=1 candidates=1 tables12=0
+4606 comp=0 q=6 fdegree=2 real=1 candidates=3 tables12=0
+4613 comp=0 q=6 fdegree=1 real=1 candidates=1 tables12=0
+4619 comp=0 q=6 fdegree=2 real=0 candidates=7 tables12=0
+4628 comp=0 q=6 fdegree=2 real=1 candidates=2 tables12=0
+4634 comp=0 q=6 fdegree=2 real=1 candidates=1 tables12=0
+4642 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0
+4648 comp=0 q=6 fdegree=3 real=1 candidates=5 tables12=0
+4654 comp=0 q=6 fdegree=2 real=1 candidates=6 tables12=0

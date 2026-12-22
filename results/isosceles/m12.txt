@@ -1,0 +1,13 @@
+m=12 pool=67 points, 49 distances
+  n=7 2T=70 rho=1.667 2T-n(n-1)=+28 D=4 (n/2=3) max_circle=4 restarts=44
+  n=8 2T=112 rho=2.000 2T-n(n-1)=+56 D=4 (n/2=4) max_circle=4 restarts=40
+  n=9 2T=112 rho=1.556 2T-n(n-1)=+40 D=7 (n/2=4) max_circle=5 restarts=31
+  n=10 2T=148 rho=1.644 2T-n(n-1)=+58 D=7 (n/2=5) max_circle=5 restarts=44
+  n=11 2T=182 rho=1.655 2T-n(n-1)=+72 D=7 (n/2=5) max_circle=5 restarts=46
+  n=12 2T=228 rho=1.727 2T-n(n-1)=+96 D=7 (n/2=6) max_circle=6 restarts=30
+  n=13 2T=-1 rho=-0.006 2T-n(n-1)=-157 D=0 (n/2=6) max_circle=0 restarts=28
+  n=14 2T=-1 rho=-0.005 2T-n(n-1)=-183 D=0 (n/2=7) max_circle=0 restarts=32
+  n=16 2T=-1 rho=-0.004 2T-n(n-1)=-241 D=0 (n/2=8) max_circle=0 restarts=31
+  n=18 2T=-1 rho=-0.003 2T-n(n-1)=-307 D=0 (n/2=9) max_circle=0 restarts=29
+  n=20 2T=-1 rho=-0.003 2T-n(n-1)=-381 D=0 (n/2=10) max_circle=0 restarts=19
+  n=24 2T=-1 rho=-0.002 2T-n(n-1)=-553 D=0 (n/2=12) max_circle=0 restarts=17
