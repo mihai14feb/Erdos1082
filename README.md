@@ -146,3 +146,8 @@ The exact commands and running times are in `docs/REPORT.md`.
 - "Verified by exact computation" means re-computed with independent code, not formally proved.
 - Priority and novelty were not checked systematically. The reformulation through isosceles triangles and the
   direction bound are essentially classical.
+
+## License
+
+The contents of this repository are released under the [Apache License 2.0](LICENSE). External material that the
+programs can read (Zhou's repository, the table `L7.json`) is not included and is not covered by this license.
